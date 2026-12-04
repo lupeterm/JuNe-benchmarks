@@ -1,0 +1,119 @@
+/storage/home/lupeterm/NeoFOAM/test/catch2/test_main.cpp:25
+Initializing NeoN
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : /storage/home/lupeterm/NeoFOAM/build/julia-gpu-nvidia-h200-3-gpu/bin/tests/cavity
+Date   : Dec 04 2026
+Time   : 16:54:20
+Host   : gpu-nvidia-h200-3.int.coma-cluster.de
+PID    : 2409168
+I/O    : uncollated
+Case   : /storage/home/lupeterm/nobackup/julia/view/base/mesh/100/case
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+profiling initialized
+Create mesh for time = 0
+Randomness seeded to: 4270678367
+Creating NeoFOAM runTime
+Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(rho,U)'
+Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(U)'
+Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(rho,T)'
+cells: 1000000
+matrix: scalar
+operators: div,lap
+Assembly time (JuNe batched 0) = 14463974 [us]
+Assembly time (JuNe batched 1) = 1085 [us]
+Assembly time (JuNe batched 2) = 766 [us]
+Assembly time (JuNe batched 3) = 736 [us]
+Assembly time (JuNe batched 4) = 725 [us]
+batches: 6
+nnz: 6940000
+Assembly time (NeoN face-based 0) = 5198 [us]
+Assembly time (NeoN face-based 1) = 1270 [us]
+Assembly time (NeoN face-based 2) = 1244 [us]
+Assembly time (NeoN face-based 3) = 1230 [us]
+Assembly time (NeoN face-based 4) = 1220 [us]
+Assembly time (NeoN cell-based 0) = 62839 [us]
+Assembly time (NeoN cell-based 1) = 1261 [us]
+Assembly time (NeoN cell-based 2) = 1215 [us]
+Assembly time (NeoN cell-based 3) = 1205 [us]
+Assembly time (NeoN cell-based 4) = 1214 [us]
+Assembly time (NeoN batched 0) = 1879 [us]
+Assembly time (NeoN batched 1) = 1744 [us]
+Assembly time (NeoN batched 2) = 1712 [us]
+Assembly time (NeoN batched 3) = 1707 [us]
+Assembly time (NeoN batched 4) = 1707 [us]
+Assembly time (NeoN fused face-based 0) = 1495 [us]
+Assembly time (NeoN fused face-based 1) = 257 [us]
+Assembly time (NeoN fused face-based 2) = 257 [us]
+Assembly time (NeoN fused face-based 3) = 256 [us]
+Assembly time (NeoN fused face-based 4) = 259 [us]
+Assembly time (NeoN fused cell-based 0) = 396 [us]
+Assembly time (NeoN fused cell-based 1) = 328 [us]
+Assembly time (NeoN fused cell-based 2) = 332 [us]
+Assembly time (NeoN fused cell-based 3) = 341 [us]
+Assembly time (NeoN fused cell-based 4) = 329 [us]
+Assembly time (NeoN fused batched 0) = 590 [us]
+Assembly time (NeoN fused batched 1) = 522 [us]
+Assembly time (NeoN fused batched 2) = 524 [us]
+Assembly time (NeoN fused batched 3) = 522 [us]
+Assembly time (NeoN fused batched 4) = 523 [us]
+Assembly time (JuNe face-based 0) = 1387193 [us]
+Assembly time (JuNe face-based 1) = 744 [us]
+Assembly time (JuNe face-based 2) = 461 [us]
+Assembly time (JuNe face-based 3) = 448 [us]
+Assembly time (JuNe face-based 4) = 432 [us]
+Assembly time (JuNe cell-based 0) = 490396 [us]
+Assembly time (JuNe cell-based 1) = 805 [us]
+Assembly time (JuNe cell-based 2) = 582 [us]
+Assembly time (JuNe cell-based 3) = 572 [us]
+Assembly time (JuNe cell-based 4) = 536 [us]
+Assembly time (JuNe unfused face-based 0) = 1140175 [us]
+Assembly time (JuNe unfused face-based 1) = 1021 [us]
+Assembly time (JuNe unfused face-based 2) = 705 [us]
+Assembly time (JuNe unfused face-based 3) = 694 [us]
+Assembly time (JuNe unfused face-based 4) = 693 [us]
+Assembly time (JuNe unfused cell-based 0) = 629751 [us]
+Assembly time (JuNe unfused cell-based 1) = 1142 [us]
+Assembly time (JuNe unfused cell-based 2) = 831 [us]
+Assembly time (JuNe unfused cell-based 3) = 812 [us]
+Assembly time (JuNe unfused cell-based 4) = 816 [us]
+Assembly time (JuNe unfused batched 0) = 1252378 [us]
+Assembly time (JuNe unfused batched 1) = 1596 [us]
+Assembly time (JuNe unfused batched 2) = 1264 [us]
+Assembly time (JuNe unfused batched 3) = 1236 [us]
+Assembly time (JuNe unfused batched 4) = 1219 [us]
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cavity is a Catch2 v3.4.0 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Lid-driven cavity assembly strategies
+-------------------------------------------------------------------------------
+/storage/home/lupeterm/NeoFOAM/test/test_cavity.cpp:325
+...............................................................................
+
+/storage/home/lupeterm/NeoFOAM/test/test_cavity.cpp:305: FAILED:
+  REQUIRE( reference.matrixEquals(ls) )
+with expansion:
+  false
+
+===============================================================================
+test cases:  1 |  0 passed | 1 failed
+assertions: 12 | 11 passed | 1 failed
+
+Finalizing NeoN

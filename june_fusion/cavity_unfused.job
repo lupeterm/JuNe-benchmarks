@@ -1,0 +1,37 @@
+#!/bin/bash
+#SBATCH --job-name=june-unfused
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:nvidia:1
+#SBATCH --cpus-per-task=32
+#SBATCH --time=03:00:00
+#SBATCH --output=/storage/home/lupeterm/NeoFOAM/benchmarks/june/unfused/%x-%N-%j.out
+#
+# What fusing gains on the Julia side: JuNe "unfused" (test_cavity.cpp: one june::assemble per
+# operator, div alone then laplacian alone, into the same system, so every operator runs its own
+# kernels) against JuNe fused (all operators in one kernel per loop), next to NeoN unfused and fused,
+# all in one run: div + laplacian on the lid-driven cavity 100^3 to 400^3, scalar matrix, fp64,
+# face-based, cell-based and batched (JuNe batched fused is the reference, always timed).
+#   sbatch --exclude=<non-H200-2/3 nodes> benchmarks/june/unfused/cavity_unfused.job
+CASES_DIR=${CASES_DIR:-/storage/home/lupeterm/nobackup/julia/view/base/mesh}
+CASES=${CASES:-"100 200 300 400"}
+cd /storage/home/lupeterm/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+case $(hostname -s) in *h200*) gpu=h200 ;; *) gpu=$(hostname -s) ;; esac
+out="benchmarks/june/unfused/results/$gpu${TAG:-}"  # TAG: a suffix for a partial rerun
+mkdir -p "$out"
+./xbuild.sh gpu
+bin="$PWD/build/julia-$(hostname -s)-gpu/bin/tests/cavity"
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv | tee "$out/gpu.txt"
+(cd /storage/home/lupeterm/JuNe.jl && git log -1 --format='JuNe %h %s (%D)' && ~/.julia/juliaup/julia-1.11.9+0.x64.linux.gnu/bin/julia --project=. -e 'using Pkg; Pkg.status(["CUDA", "KernelAbstractions"])') | tee "$out/june_version.txt"
+export JUNE_MODULE_INIT=/storage/home/lupeterm/JuNe.jl/init.jl JULIA_NUM_THREADS=1
+export CAVITY_MATRIX=scalar CAVITY_OPERATORS=div,lap
+# ONLY overrides the selection (CAVITY_ONLY), e.g. ONLY="JuNe batched KA,JuNe unfused batched KA"
+export CAVITY_ONLY="${ONLY:-NeoN face-based,NeoN cell-based,NeoN batched,NeoN fused face-based,NeoN fused cell-based,NeoN fused batched,JuNe face-based,JuNe cell-based,JuNe unfused,JuNe batched KA}"
+for n in $CASES; do
+    case_dir="$CASES_DIR/$n/case"
+    [ -f "$case_dir/constant/polyMesh/owner" ] || { echo "skip $n: no mesh"; continue; }
+    echo "=== ${n}^3, $(date)"
+    (cd "$case_dir" && "$bin") > "$out/cavity_${n}.log" 2>&1 || echo "case $n failed, see $out/cavity_${n}.log"
+    grep -E "All tests|FAILED" "$out/cavity_${n}.log"
+done
+echo "done $(date)"

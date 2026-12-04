@@ -1,0 +1,7 @@
+JuNe 762dc4c Merge feat/batchedFace: JuNe 0.2.0 (HEAD -> enh/cleanup-fusing, origin/main, origin/HEAD, main)
+Project JuNe v0.2.0
+Status `~/JuNe.jl/Project.toml`
+⌃ [052768ef] CUDA v6.4.2
+⌅ [63c18a36] KernelAbstractions v0.9.45
+Info Packages marked with ⌃ and ⌅ have new versions available. Those with ⌃ may be upgradable, but those with ⌅ are restricted by compatibility constraints from upgrading. To see why use `status --outdated`
+Warning The project dependencies or compat requirements have changed since the manifest was last resolved. It is recommended to `Pkg.resolve()` or consider `Pkg.update()` if necessary.

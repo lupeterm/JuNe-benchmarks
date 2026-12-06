@@ -1,0 +1,30 @@
+#!/bin/bash
+#SBATCH --job-name=amd-drivaer-cell
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:amd:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=200G  # the cluster default is 1920M per CPU
+#SBATCH --time=03:00:00
+#SBATCH --output=/storage/home/lupeterm/nobackup/amd/NeoFOAM/benchmarks/june/amd/%x-%N-%j.out
+#
+# DrivAer cell-based on the AMD MI210 without the reference system (CAVITY_NO_REFERENCE=1): with it,
+# NeoN fused and JuNe cell-based ran out of the MI210's 64 GB even one strategy per process. The
+# strategies are known to agree (H200 and the AMD smoke test), so only the mesh and one system are
+# on the GPU and there is no comparison. Rebuilds test_cavity for the option first.
+cd /storage/home/lupeterm/nobackup/amd/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+# OpenFOAM traps floating-point exceptions; ROCm initialising in the same process trips them
+export FOAM_SIGFPE=false
+out=benchmarks/june/amd/results/mi210-drivaer; mkdir -p $out
+echo "=== build, $(date)"; ./xbuild.sh hip > $out/build_noref.log 2>&1; rc=$?; echo "build exit $rc"; grep -E "error:" $out/build_noref.log | head -5; [ $rc -eq 0 ] || exit 1
+bin=$PWD/build/julia-$(hostname -s)-hip/bin/tests/cavity
+export JUNE_MODULE_INIT=/storage/home/lupeterm/nobackup/amd/JuNe.jl/init.jl JULIA_NUM_THREADS=1
+export CAVITY_DDT=1 CAVITY_NU=1.507e-05 CAVITY_MATRIX=scalar CAVITY_NO_REFERENCE=1
+case_dir=/storage/home/lupeterm/nobackup/driveAerLukas/occDrivAerStaticMesh
+for s in "NeoN fused cell-based" "JuNe cell-based"; do
+    log="$out/drivaer_${s// /_}_noref.log"
+    echo "=== $s, $(date)"
+    (cd "$case_dir" && CAVITY_ONLY="$s" "$bin") > "$log" 2>&1 || echo "$s failed, see $log"
+    grep -E "^nnz|Assembly time \(.* [1-4]\)|All tests|FAILED|failed to allocate" "$log" | head -8
+done
+echo "done $(date)"

@@ -1,0 +1,13 @@
+log,strategy,time_median_ms,runs,throughput_gbs,reference
+drivaer_JuNe_cell-based.log,JuNe batched,303.825,4,12.11,yes
+drivaer_JuNe_cell-based.log,JuNe cell-based,,0,,yes
+drivaer_JuNe_cell-based_noref.log,JuNe cell-based,200.392,4,18.37,no
+drivaer_JuNe_face-based.log,JuNe batched,301.983,4,12.19,yes
+drivaer_JuNe_face-based.log,JuNe face-based,60.453,4,60.88,yes
+drivaer_NeoN_fused_batched.log,JuNe batched,302.998,4,12.15,yes
+drivaer_NeoN_fused_batched.log,NeoN fused batched,313.188,4,11.75,yes
+drivaer_NeoN_fused_cell-based.log,JuNe batched,303.707,4,12.12,yes
+drivaer_NeoN_fused_cell-based.log,NeoN fused cell-based,,0,,yes
+drivaer_NeoN_fused_cell-based_noref.log,NeoN fused cell-based,,0,,no
+drivaer_NeoN_fused_face-based.log,JuNe batched,305.697,4,12.04,yes
+drivaer_NeoN_fused_face-based.log,NeoN fused face-based,65.212,4,56.44,yes

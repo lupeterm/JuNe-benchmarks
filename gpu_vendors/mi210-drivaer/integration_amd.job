@@ -1,0 +1,30 @@
+#!/bin/bash
+#SBATCH --job-name=amd-integration
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:amd:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=200G  # the cluster default is 1920M per CPU
+#SBATCH --time=06:00:00
+#SBATCH --output=/storage/home/lupeterm/nobackup/amd/NeoFOAM/benchmarks/june/amd/%x-%N-%j.out
+#
+# Integration benchmark on the AMD MI210: the whole momentum equation ddt + div - laplacian as the
+# scalar matrix on the occDrivAer mesh (65M cells), NeoN fused against JuNe, face-based, cell-based
+# and batched (as drivaer_assembly.job on the H200). One strategy per process: with all of them in one
+# process the 64 GB of the MI210 ran out at the third strategy (attempt 1). Every process also times
+# JuNe batched (KernelAbstractions), the reference the others are checked against.
+cd /storage/home/lupeterm/nobackup/amd/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+# OpenFOAM traps floating-point exceptions; ROCm initialising in the same process trips them
+export FOAM_SIGFPE=false
+bin=$PWD/build/julia-$(hostname -s)-hip/bin/tests/cavity
+export JUNE_MODULE_INIT=/storage/home/lupeterm/nobackup/amd/JuNe.jl/init.jl JULIA_NUM_THREADS=1
+export CAVITY_DDT=1 CAVITY_NU=1.507e-05 CAVITY_MATRIX=scalar
+case_dir=/storage/home/lupeterm/nobackup/driveAerLukas/occDrivAerStaticMesh
+out=benchmarks/june/amd/results/mi210-drivaer; mkdir -p $out
+for s in "NeoN fused face-based" "NeoN fused cell-based" "NeoN fused batched" "JuNe face-based" "JuNe cell-based"; do
+    log="$out/drivaer_${s// /_}.log"
+    echo "=== $s, $(date)"
+    (cd "$case_dir" && CAVITY_ONLY="$s" "$bin") > "$log" 2>&1 || echo "$s failed, see $log"
+    grep -E "All tests|FAILED|failed to allocate" "$log" | head -3
+done
+echo "done $(date)"

@@ -1,0 +1,53 @@
+/storage/home/lupeterm/nobackup/amd/NeoFOAM/test/catch2/test_main.cpp:25
+Initializing NeoN
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : /storage/home/lupeterm/nobackup/amd/NeoFOAM/build/julia-gpu-amd-hip/bin/tests/cavity
+Date   : Dec 06 2026
+Time   : 21:01:28
+Host   : gpu-amd.int.coma-cluster.de
+PID    : 76977
+I/O    : uncollated
+Case   : /storage/home/lupeterm/nobackup/driveAerLukas/occDrivAerStaticMesh
+nProcs : 1
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+Randomness seeded to: 3154256014
+Creating NeoFOAM runTime
+Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(U)'
+Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(omega)'
+Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(k)'
+Replacing ddt scheme 'Euler' → 'BDF1' for entry 'default'
+cells: 65334765
+matrix: scalar
+operators: ddt,div,lap
+Assembly time (JuNe batched 0) = 10858948 [us]
+Assembly time (JuNe batched 1) = 302114 [us]
+Assembly time (JuNe batched 2) = 301967 [us]
+Assembly time (JuNe batched 3) = 303883 [us]
+Assembly time (JuNe batched 4) = 304169 [us]
+batches: 21
+nnz: 460041233
+Assembly time (NeoN fused batched 0) = 321104 [us]
+Assembly time (NeoN fused batched 1) = 312837 [us]
+Assembly time (NeoN fused batched 2) = 313346 [us]
+Assembly time (NeoN fused batched 3) = 313391 [us]
+Assembly time (NeoN fused batched 4) = 313030 [us]
+  Activating project at `~/nobackup/amd/JuNe.jl/env/amd`
+julia options: opt_level=2 check_bounds=0 fast_math=0
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+Finalizing NeoN

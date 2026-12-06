@@ -1,0 +1,34 @@
+#!/bin/bash
+#SBATCH --job-name=amd-sweep
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:amd:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=120G  # the cluster default is 1920M per CPU
+#SBATCH --time=12:00:00
+#SBATCH --output=/storage/home/lupeterm/nobackup/amd/NeoFOAM/benchmarks/june/amd/%x-%N-%j.out
+#
+# GPU scaling on the AMD MI210: div + laplacian on the lid-driven cavity 100^3 to 400^3, scalar
+# matrix, fp64, NeoN fused against JuNe, face-based, cell-based and batched; five fenced assemblies
+# each, first dropped. Same test (test_cavity.cpp) as the H200 scaling study.
+CASES_DIR=${CASES_DIR:-/storage/home/lupeterm/nobackup/julia/view/base/mesh}
+CASES=${CASES:-"100 200 300 400"}
+cd /storage/home/lupeterm/nobackup/amd/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+# OpenFOAM traps floating-point exceptions; ROCm initialising in the same process trips them
+export FOAM_SIGFPE=false
+out=benchmarks/june/amd/results/mi210.scalar; mkdir -p $out
+bin=$PWD/build/julia-$(hostname -s)-hip/bin/tests/cavity
+/opt/rocm/bin/rocm-smi --showproductname 2>/dev/null | grep -iE "card series|gfx" | head -2 > $out/gpu.txt
+export JUNE_MODULE_INIT=/storage/home/lupeterm/nobackup/amd/JuNe.jl/init.jl JULIA_NUM_THREADS=1
+export CAVITY_MATRIX=scalar CAVITY_OPERATORS=div,lap
+# fused only: NeoN fused and JuNe (its normal, fused assembly), face-based, cell-based, batched (JuNe
+# batched with the KernelAbstractions kernels is the reference and always timed)
+export CAVITY_ONLY="NeoN fused face-based,NeoN fused cell-based,NeoN fused batched,JuNe face-based,JuNe cell-based"
+for n in $CASES; do
+    case_dir="$CASES_DIR/$n/case"
+    [ -f "$case_dir/constant/polyMesh/owner" ] || { echo "skip $n: no mesh"; continue; }
+    echo "=== ${n}^3, $(date)"
+    (cd "$case_dir" && "$bin") > "$out/cavity_$n.log" 2>&1 || echo "case $n failed, see $out/cavity_$n.log"
+    grep -E "All tests|FAILED" "$out/cavity_$n.log"
+done
+echo "done $(date)"

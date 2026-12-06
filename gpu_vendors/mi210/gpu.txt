@@ -1,0 +1,2 @@
+GPU[0]		: Card Series: 		N/A
+GPU[0]		: GFX Version: 		gfx90a

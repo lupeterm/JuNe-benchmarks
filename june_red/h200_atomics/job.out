@@ -1,0 +1,108 @@
+[2026-12-07T22:43:17.862] error: Unable to create TMPDIR [/scratch/lupeterm/tmp]: No such file or directory
+[2026-12-07T22:43:17.862] error: Setting TMPDIR to /tmp
+=== build, Mon Dec  7 22:43:18 CET 2026
+build exit 0
+binary loads /storage/home/lupeterm/nobackup/june-atomics-v2/init.jl
+name, memory.total [MiB], driver_version
+NVIDIA H200 NVL, 143771 MiB, 610.57.04
+=== original: SASS, Mon Dec  7 22:49:29 CET 2026
+original: MEMBAR.ALL.CTA MEMBAR.ALL.GPU ATOMG.E.ADD.F64.RN.STRONG.GPU CCTL.IVALL ATOM.E.CAS.STRONG.GPU MEMBAR.SC.GPU MEMBAR.SC.SYS  sum of 16384 adds 16384.0
+=== original 100^3, Mon Dec  7 22:49:53 CET 2026
+Assembly time (NeoN fused face-based 1) = 256 [us]
+Assembly time (NeoN fused face-based 19) = 256 [us]
+Assembly time (JuNe face-based 1) = 826 [us]
+Assembly time (JuNe face-based 19) = 479 [us]
+All tests passed (3 assertions in 1 test case)
+=== original 200^3, Mon Dec  7 22:50:17 CET 2026
+Assembly time (NeoN fused face-based 1) = 1702 [us]
+Assembly time (NeoN fused face-based 19) = 1698 [us]
+Assembly time (JuNe face-based 1) = 2590 [us]
+Assembly time (JuNe face-based 19) = 2247 [us]
+All tests passed (3 assertions in 1 test case)
+=== original 300^3, Mon Dec  7 22:51:10 CET 2026
+Assembly time (NeoN fused face-based 1) = 5639 [us]
+Assembly time (NeoN fused face-based 19) = 5606 [us]
+Assembly time (JuNe face-based 1) = 7444 [us]
+Assembly time (JuNe face-based 19) = 7136 [us]
+All tests passed (3 assertions in 1 test case)
+=== original 400^3, Mon Dec  7 22:53:24 CET 2026
+Assembly time (NeoN fused face-based 1) = 13569 [us]
+Assembly time (NeoN fused face-based 19) = 13522 [us]
+Assembly time (JuNe face-based 1) = 16884 [us]
+Assembly time (JuNe face-based 19) = 16558 [us]
+All tests passed (3 assertions in 1 test case)
+=== atom: SASS, Mon Dec  7 22:58:55 CET 2026
+atom: REDG.E.ADD.F64.RN.STRONG.GPU  sum of 16384 adds 16384.0
+=== atom 100^3, Mon Dec  7 23:00:03 CET 2026
+Assembly time (NeoN fused face-based 1) = 256 [us]
+Assembly time (NeoN fused face-based 19) = 259 [us]
+Assembly time (JuNe face-based 1) = 826 [us]
+Assembly time (JuNe face-based 19) = 463 [us]
+All tests passed (3 assertions in 1 test case)
+=== atom 200^3, Mon Dec  7 23:00:30 CET 2026
+Assembly time (NeoN fused face-based 1) = 1700 [us]
+Assembly time (NeoN fused face-based 19) = 1700 [us]
+Assembly time (JuNe face-based 1) = 2456 [us]
+Assembly time (JuNe face-based 19) = 2140 [us]
+All tests passed (3 assertions in 1 test case)
+=== atom 300^3, Mon Dec  7 23:01:21 CET 2026
+Assembly time (NeoN fused face-based 1) = 5636 [us]
+Assembly time (NeoN fused face-based 19) = 5613 [us]
+Assembly time (JuNe face-based 1) = 7029 [us]
+Assembly time (JuNe face-based 19) = 6722 [us]
+All tests passed (3 assertions in 1 test case)
+=== atom 400^3, Mon Dec  7 23:03:35 CET 2026
+Assembly time (NeoN fused face-based 1) = 13576 [us]
+Assembly time (NeoN fused face-based 19) = 13517 [us]
+Assembly time (JuNe face-based 1) = 15913 [us]
+Assembly time (JuNe face-based 19) = 15603 [us]
+All tests passed (3 assertions in 1 test case)
+=== red: SASS, Mon Dec  7 23:08:16 CET 2026
+red: REDG.E.ADD.F64.RN.STRONG.GPU  sum of 16384 adds 16384.0
+=== red 100^3, Mon Dec  7 23:09:07 CET 2026
+Assembly time (NeoN fused face-based 1) = 258 [us]
+Assembly time (NeoN fused face-based 19) = 255 [us]
+Assembly time (JuNe face-based 1) = 807 [us]
+Assembly time (JuNe face-based 19) = 428 [us]
+All tests passed (3 assertions in 1 test case)
+=== red 200^3, Mon Dec  7 23:09:30 CET 2026
+Assembly time (NeoN fused face-based 1) = 1706 [us]
+Assembly time (NeoN fused face-based 19) = 1702 [us]
+Assembly time (JuNe face-based 1) = 2192 [us]
+Assembly time (JuNe face-based 19) = 1840 [us]
+All tests passed (3 assertions in 1 test case)
+=== red 300^3, Mon Dec  7 23:10:22 CET 2026
+Assembly time (NeoN fused face-based 1) = 5634 [us]
+Assembly time (NeoN fused face-based 19) = 5604 [us]
+Assembly time (JuNe face-based 1) = 6071 [us]
+Assembly time (JuNe face-based 19) = 5744 [us]
+All tests passed (3 assertions in 1 test case)
+=== red 400^3, Mon Dec  7 23:13:11 CET 2026
+Assembly time (NeoN fused face-based 1) = 13580 [us]
+Assembly time (NeoN fused face-based 19) = 13531 [us]
+Assembly time (JuNe face-based 1) = 13578 [us]
+Assembly time (JuNe face-based 19) = 13275 [us]
+All tests passed (3 assertions in 1 test case)
+=== nonatomic: SASS, Mon Dec  7 23:18:41 CET 2026
+nonatomic:   sum of 16384 adds 1.0
+=== nonatomic 100^3, Mon Dec  7 23:21:22 CET 2026
+case nonatomic 100: test failed (expected only for nonatomic), see benchmarks/june/red/results_atomics_v2/h200/nonatomic/cavity_100.log
+Assembly time (JuNe face-based 1) = 844 [us]
+Assembly time (JuNe face-based 19) = 437 [us]
+/storage/home/lupeterm/NeoFOAM/test/test_cavity.cpp:305: FAILED:
+=== nonatomic 200^3, Mon Dec  7 23:22:06 CET 2026
+case nonatomic 200: test failed (expected only for nonatomic), see benchmarks/june/red/results_atomics_v2/h200/nonatomic/cavity_200.log
+Assembly time (JuNe face-based 1) = 2212 [us]
+Assembly time (JuNe face-based 19) = 1830 [us]
+/storage/home/lupeterm/NeoFOAM/test/test_cavity.cpp:305: FAILED:
+=== nonatomic 300^3, Mon Dec  7 23:22:59 CET 2026
+case nonatomic 300: test failed (expected only for nonatomic), see benchmarks/june/red/results_atomics_v2/h200/nonatomic/cavity_300.log
+Assembly time (JuNe face-based 1) = 5848 [us]
+Assembly time (JuNe face-based 19) = 5421 [us]
+/storage/home/lupeterm/NeoFOAM/test/test_cavity.cpp:305: FAILED:
+=== nonatomic 400^3, Mon Dec  7 23:26:22 CET 2026
+case nonatomic 400: test failed (expected only for nonatomic), see benchmarks/june/red/results_atomics_v2/h200/nonatomic/cavity_400.log
+Assembly time (JuNe face-based 1) = 12940 [us]
+Assembly time (JuNe face-based 19) = 12614 [us]
+/storage/home/lupeterm/NeoFOAM/test/test_cavity.cpp:305: FAILED:
+done Mon Dec  7 23:31:07 CET 2026

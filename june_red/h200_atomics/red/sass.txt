@@ -1,0 +1,1 @@
+red: REDG.E.ADD.F64.RN.STRONG.GPU  sum of 16384 adds 16384.0

@@ -9,11 +9,11 @@ Initializing NeoN
 \*---------------------------------------------------------------------------*/
 Build  : v2412 OPENFOAM=2412 version=v2412
 Arch   : "LSB;label=32;scalar=64"
-Exec   : /storage/home/lupeterm/NeoFOAM/build/julia-gpu-nvidia-h200-3-gpu/bin/tests/cavity
-Date   : Nov 20 2026
-Time   : 15:09:37
+Exec   : /storage/home/lupeterm/NeoFOAM/build/julia-gpu-nvidia-h200-3-atomics/bin/tests/cavity
+Date   : Dec 07 2026
+Time   : 22:51:11
 Host   : gpu-nvidia-h200-3.int.coma-cluster.de
-PID    : 64071
+PID    : 2194930
 I/O    : uncollated
 Case   : /storage/home/lupeterm/nobackup/julia/view/base/mesh/300/case
 nProcs : 1
@@ -26,7 +26,7 @@ Create time
 
 profiling initialized
 Create mesh for time = 0
-Randomness seeded to: 1779809640
+Randomness seeded to: 1839210973
 Creating NeoFOAM runTime
 Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(rho,U)'
 Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(U)'
@@ -34,49 +34,69 @@ Replacing ddt scheme 'Euler' → 'BDF1' for entry 'ddt(rho,T)'
 cells: 27000000
 matrix: scalar
 operators: div,lap
-Assembly time (JuNe batched 0) = 15199588 [us]
-Assembly time (JuNe batched 1) = 12079 [us]
-Assembly time (JuNe batched 2) = 11735 [us]
-Assembly time (JuNe batched 3) = 11681 [us]
-Assembly time (JuNe batched 4) = 11692 [us]
+Assembly time (JuNe batched 0) = 15553753 [us]
+Assembly time (JuNe batched 1) = 12077 [us]
+Assembly time (JuNe batched 2) = 11722 [us]
+Assembly time (JuNe batched 3) = 11750 [us]
+Assembly time (JuNe batched 4) = 11728 [us]
+Assembly time (JuNe batched 5) = 11723 [us]
+Assembly time (JuNe batched 6) = 11690 [us]
+Assembly time (JuNe batched 7) = 11757 [us]
+Assembly time (JuNe batched 8) = 11705 [us]
+Assembly time (JuNe batched 9) = 11750 [us]
+Assembly time (JuNe batched 10) = 11717 [us]
+Assembly time (JuNe batched 11) = 11710 [us]
+Assembly time (JuNe batched 12) = 11686 [us]
+Assembly time (JuNe batched 13) = 11709 [us]
+Assembly time (JuNe batched 14) = 11698 [us]
+Assembly time (JuNe batched 15) = 11694 [us]
+Assembly time (JuNe batched 16) = 11708 [us]
+Assembly time (JuNe batched 17) = 11726 [us]
+Assembly time (JuNe batched 18) = 11742 [us]
+Assembly time (JuNe batched 19) = 11737 [us]
 batches: 6
 nnz: 188460000
-Assembly time (NeoN fused face-based 0) = 5770 [us]
-Assembly time (NeoN fused face-based 1) = 5627 [us]
-Assembly time (NeoN fused face-based 2) = 5603 [us]
-Assembly time (NeoN fused face-based 3) = 5601 [us]
-Assembly time (NeoN fused face-based 4) = 5605 [us]
-Assembly time (NeoN fused global face-based 0) = 5713 [us]
-Assembly time (NeoN fused global face-based 1) = 5642 [us]
-Assembly time (NeoN fused global face-based 2) = 5621 [us]
-Assembly time (NeoN fused global face-based 3) = 5612 [us]
-Assembly time (NeoN fused global face-based 4) = 5627 [us]
-Assembly time (NeoN fused cell-based 0) = 1632276 [us]
-Assembly time (NeoN fused cell-based 1) = 8308 [us]
-Assembly time (NeoN fused cell-based 2) = 8083 [us]
-Assembly time (NeoN fused cell-based 3) = 8280 [us]
-Assembly time (NeoN fused cell-based 4) = 8293 [us]
-Assembly time (NeoN fused batched 0) = 12528 [us]
-Assembly time (NeoN fused batched 1) = 11844 [us]
-Assembly time (NeoN fused batched 2) = 11852 [us]
-Assembly time (NeoN fused batched 3) = 11726 [us]
-Assembly time (NeoN fused batched 4) = 11810 [us]
-Assembly time (JuNe face-based 0) = 1396759 [us]
-Assembly time (JuNe face-based 1) = 7419 [us]
-Assembly time (JuNe face-based 2) = 7138 [us]
-Assembly time (JuNe face-based 3) = 7117 [us]
-Assembly time (JuNe face-based 4) = 7106 [us]
-Assembly time (JuNe global face-based 0) = 485941 [us]
-Assembly time (JuNe global face-based 1) = 8098 [us]
-Assembly time (JuNe global face-based 2) = 7830 [us]
-Assembly time (JuNe global face-based 3) = 7811 [us]
-Assembly time (JuNe global face-based 4) = 7801 [us]
-Assembly time (JuNe cell-based 0) = 496954 [us]
-Assembly time (JuNe cell-based 1) = 10142 [us]
-Assembly time (JuNe cell-based 2) = 9949 [us]
-Assembly time (JuNe cell-based 3) = 9974 [us]
-Assembly time (JuNe cell-based 4) = 9922 [us]
-  Activating project at `~/JuNe.jl`
+Assembly time (NeoN fused face-based 0) = 5797 [us]
+Assembly time (NeoN fused face-based 1) = 5639 [us]
+Assembly time (NeoN fused face-based 2) = 5611 [us]
+Assembly time (NeoN fused face-based 3) = 5599 [us]
+Assembly time (NeoN fused face-based 4) = 5609 [us]
+Assembly time (NeoN fused face-based 5) = 5607 [us]
+Assembly time (NeoN fused face-based 6) = 5612 [us]
+Assembly time (NeoN fused face-based 7) = 5609 [us]
+Assembly time (NeoN fused face-based 8) = 5611 [us]
+Assembly time (NeoN fused face-based 9) = 5609 [us]
+Assembly time (NeoN fused face-based 10) = 5609 [us]
+Assembly time (NeoN fused face-based 11) = 5613 [us]
+Assembly time (NeoN fused face-based 12) = 5611 [us]
+Assembly time (NeoN fused face-based 13) = 5613 [us]
+Assembly time (NeoN fused face-based 14) = 5609 [us]
+Assembly time (NeoN fused face-based 15) = 5605 [us]
+Assembly time (NeoN fused face-based 16) = 5610 [us]
+Assembly time (NeoN fused face-based 17) = 5602 [us]
+Assembly time (NeoN fused face-based 18) = 5609 [us]
+Assembly time (NeoN fused face-based 19) = 5606 [us]
+Assembly time (JuNe face-based 0) = 1405884 [us]
+Assembly time (JuNe face-based 1) = 7444 [us]
+Assembly time (JuNe face-based 2) = 7141 [us]
+Assembly time (JuNe face-based 3) = 7123 [us]
+Assembly time (JuNe face-based 4) = 11850 [us]
+Assembly time (JuNe face-based 5) = 7120 [us]
+Assembly time (JuNe face-based 6) = 7112 [us]
+Assembly time (JuNe face-based 7) = 7107 [us]
+Assembly time (JuNe face-based 8) = 7112 [us]
+Assembly time (JuNe face-based 9) = 7112 [us]
+Assembly time (JuNe face-based 10) = 7111 [us]
+Assembly time (JuNe face-based 11) = 7123 [us]
+Assembly time (JuNe face-based 12) = 7113 [us]
+Assembly time (JuNe face-based 13) = 7113 [us]
+Assembly time (JuNe face-based 14) = 7108 [us]
+Assembly time (JuNe face-based 15) = 7108 [us]
+Assembly time (JuNe face-based 16) = 7119 [us]
+Assembly time (JuNe face-based 17) = 7112 [us]
+Assembly time (JuNe face-based 18) = 7120 [us]
+Assembly time (JuNe face-based 19) = 7136 [us]
+  Activating project at `~/nobackup/june-atomics-v2/original`
 ┌ Warning: CUDA runtime library `libcudart.so.12` was loaded from a system path, `/storage/apps/opt/spack/opt/spack/__spack_path_placeholder__/__spack_path_placeholder__/__spack_path_placeholder__/__spack_path_placeholder__/__spack_path_placeholder__/__spack_path_placeholder__/__spack_path_placeholder__/__spack_path_placeholder__/__spac/linux-x86_64_v3/cuda-12.5.1-3qn57icowfxzh7tqp6i3ed2syfz5m4ex/lib64/libcudart.so.12`.
 │ This may cause errors.
 │ 
@@ -142,6 +162,6 @@ Assembly time (JuNe cell-based 4) = 9922 [us]
 └ @ CUDACore ~/.julia/packages/CUDACore/6N8AA/src/initialization.jl:203
 julia options: opt_level=2 check_bounds=0 fast_math=0
 ===============================================================================
-All tests passed (8 assertions in 1 test case)
+All tests passed (3 assertions in 1 test case)
 
 Finalizing NeoN

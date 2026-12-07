@@ -1,0 +1,1 @@
+nonatomic:   sum of 16384 adds 1.0

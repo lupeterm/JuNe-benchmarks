@@ -1,0 +1,56 @@
+#!/bin/bash
+#SBATCH --job-name=june-atomics-v2
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:nvidia:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=128G  # the cluster default is 1920M per CPU
+#SBATCH --time=06:00:00
+#SBATCH --output=/storage/home/lupeterm/NeoFOAM/benchmarks/june/red/%x-%N-%j.out
+#
+# Rerun of JuNe's atomics comparison (cavity_atomics.job, cavity_nonatomic.job) with 20 timed
+# assemblies instead of 5: at 1M cells the five runs were still warming up (job 638925, 641554). The
+# variants are copies of JuNe main 762dc4c (0.2.0) in nobackup/june-atomics-v2/<variant>, differing
+# only in src/types.jl relaxed_add!:
+#   original   Atomix.@atomic: acquire-release on CUDA, MEMBAR.GPU + ATOMG + CCTL.IVALL
+#   atom       relaxed UnsafeAtomics.modify!: ATOMG without barriers
+#   red        relaxed, fp64 as inline PTX red.relaxed.gpu.global.add.f64: REDG (JuNe 0.2.0 as it is)
+#   nonatomic  a plain read-modify-write (racy, the matrix is wrong): the cost without any atomic
+# A build of its own (NEON_DEVICE <node>-atomics) has nobackup/june-atomics-v2/init.jl compiled in,
+# which loads the variant named by JUNE_ATOMICS_VARIANT: ~/JuNe.jl is not touched.
+# div + laplacian, scalar matrix, fp64, all in one job on one GPU; NeoN fused face-based in every
+# atomic variant's run as a check that the node behaves the same (not with nonatomic: its JuNe batched
+# reference is wrong, so only JuNe face-based is timed there, then its check fails, as it should).
+#   sbatch --nodelist=gpu-nvidia-h200-3 benchmarks/june/red/cavity_atomics_v2.job
+CASES_DIR=${CASES_DIR:-/storage/home/lupeterm/nobackup/julia/view/base/mesh}
+CASES=${CASES:-"100 200 300 400"}
+VARIANTS=${VARIANTS:-"original atom red nonatomic"}
+V=/storage/home/lupeterm/nobackup/june-atomics-v2
+
+cd /storage/home/lupeterm/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+case $(hostname -s) in *h200*) gpu=h200 ;; *) gpu=$(hostname -s) ;; esac
+out="benchmarks/june/red/results_atomics_v2/$gpu"; mkdir -p "$out"
+
+echo "=== build, $(date)"
+NEON_DEVICE=$(hostname -s)-atomics ./xbuild.sh gpu -DJUNE_MODULE_INIT=$V/init.jl > "$out/build.log" 2>&1; rc=$?
+echo "build exit $rc"; [ $rc -eq 0 ] || { tail -20 "$out/build.log"; exit 1; }
+bin="$PWD/build/julia-$(hostname -s)-atomics/bin/tests/cavity"
+strings "$bin" | grep -q "$V/init.jl" && echo "binary loads $V/init.jl" || { echo "binary does not load $V/init.jl"; exit 1; }
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv | tee "$out/gpu.txt"
+
+julia=$(julialauncher +1.11 --startup-file=no -e 'print(Base.julia_cmd()[1])')
+export JULIA_NUM_THREADS=1 CAVITY_MATRIX=scalar CAVITY_OPERATORS=div,lap CAVITY_RUNS=20
+for variant in $VARIANTS; do
+    echo "=== $variant: SASS, $(date)"
+    $julia --startup-file=no --project=$V/$variant $V/sass_variant.jl 2>&1 | tail -1 | tee "$out/sass_$variant.txt"
+    mkdir -p "$out/$variant"
+    if [ $variant = nonatomic ]; then only="JuNe face-based"; else only="NeoN fused face-based,JuNe face-based"; fi
+    for n in $CASES; do
+        case_dir="$CASES_DIR/$n/case"
+        echo "=== $variant ${n}^3, $(date)"
+        (cd "$case_dir" && JUNE_ATOMICS_VARIANT=$variant CAVITY_ONLY="$only" "$bin") > "$out/$variant/cavity_${n}.log" 2>&1 \
+            || echo "case $variant $n: test failed (expected only for nonatomic), see $out/$variant/cavity_${n}.log"
+        grep -E "Assembly time \((NeoN fused|JuNe) face-based (1|19)\)|All tests|FAILED" "$out/$variant/cavity_${n}.log"
+    done
+done
+echo "done $(date)"

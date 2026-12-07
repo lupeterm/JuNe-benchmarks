@@ -1,15 +1,22 @@
 """JuNe's three implementations of the matrix atomics, measured one after another on the same node
-(NeoFOAM benchmarks/june/red/cavity_atomics.job): div + laplacian (no ddt) of the momentum equation on
-the lid-driven cavity, scalar matrix, fp64, H200, five fenced assemblies including the reset, the first
-dropped, median reported; throughput = nnz * 8 B / median time. NeoN fused is measured in every
-variant's run as a check that the node behaves the same, it is in the csv but not plotted.
+(NeoFOAM benchmarks/june/red/cavity_atomics_v2.job, job 675662 on gpu-nvidia-h200-3, JuNe 0.2.0):
+div + laplacian (no ddt) of the momentum equation on the lid-driven cavity, scalar matrix, fp64, H200,
+20 fenced assemblies including the reset, the first dropped, median of 19 reported; throughput =
+nnz * 8 B / median time. NeoN fused is measured in every atomic variant's run as a check that the node
+behaves the same, it is in the csv but not plotted.
 
     original  Atomix.@atomic, acquire-release on CUDA: MEMBAR.GPU + ATOMG + CCTL.IVALL per update
     atom      relaxed UnsafeAtomics.modify!: ATOMG without barriers
     red       relaxed, fp64 on the GPU as inline PTX red.relaxed.gpu.global.add.f64: REDG
-    nonatomic every atomic update replaced by a plain read-modify-write: the upper bound for any
-              atomic implementation, the matrix itself is wrong (lost updates). Run separately
-              (cavity_nonatomic.job, job 641554 on the same node), JuNe face-based only.
+    nonatomic every atomic update replaced by a plain read-modify-write, JuNe face-based only: the
+              matrix is wrong (lost updates, its check fails). A reference, not an upper bound: at
+              1M cells the matrix (55 MB) fits in the H200's L2, and red, which does not wait for the
+              old value, is about 2% faster than the plain load and store.
+
+The variants (atomics_sources/v2/types_<variant>.jl) differ only in relaxed_add!; <variant>/sass.txt
+is the SASS of relaxed_add! compiled on its own (atomics_sources/v2/sass_variant.jl).
+h200_atomics/2026-11_5runs holds the first measurement (jobs 638925 and 641554, 5 assemblies each,
+atomics_sources/types_<variant>.jl), whose 1M point had not converged.
 
     python3 plot_atomics.py [log_dir]   reads <log_dir>/<variant>/cavity_<n>.log (default
                                         ./h200_atomics), writes h200_atomics/cavity_atomics.csv and
@@ -30,7 +37,7 @@ VARIANTS = {  # variant -> (label, colour, marker)
     "original": ("Atomix (acquire-release)", "0.55", "v"),
     "atom": ("relaxed, ATOMG", "#e6550d", "D"),
     "red": ("relaxed, REDG", "#08519c", "s"),
-    "nonatomic": ("non-atomic (upper bound)", "#2ca02c", "o"),
+    "nonatomic": ("non-atomic (reference)", "#2ca02c", "o"),
 }
 STRATEGIES = {"face-based": "Face-Based"}  # cell-based and batched barely use atomics, see the csv
 

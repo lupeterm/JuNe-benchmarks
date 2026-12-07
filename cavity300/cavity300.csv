@@ -1,0 +1,13 @@
+gpu,group,kind,strategy,cells,nnz,runs,time_median_ms,throughput_gbs
+mi210,NeoN fused,face-based,NeoN fused face-based,27000000,188460000,4,36.4845,41.323849854047616
+mi210,NeoN fused,cell-based,NeoN fused cell-based,27000000,188460000,4,77.4255,19.47265435806033
+mi210,NeoN fused,batched,NeoN fused batched,27000000,188460000,4,98.8835,15.247033124838826
+mi210,JuNe,face-based,JuNe face-based,27000000,188460000,4,34.8485,43.2638420591991
+mi210,JuNe,cell-based,JuNe cell-based,27000000,188460000,4,78.32900000000001,19.248043508789845
+mi210,JuNe,batched,JuNe batched,27000000,188460000,4,98.6115,15.28908900077577
+pvc,NeoN fused,face-based,NeoN fused face-based,27000000,188460000,4,27.234,55.360211500330465
+pvc,NeoN fused,cell-based,NeoN fused cell-based,27000000,188460000,4,28.2605,53.34937456874436
+pvc,NeoN fused,batched,NeoN fused batched,27000000,188460000,4,58.4015,25.815775279744525
+pvc,JuNe,face-based,JuNe face-based,27000000,188460000,4,27.4715,54.88160457201099
+pvc,JuNe,cell-based,JuNe cell-based,27000000,188460000,4,24.566000000000003,61.37262883660343
+pvc,JuNe,batched,JuNe batched,27000000,188460000,4,58.2295,25.892030671738553

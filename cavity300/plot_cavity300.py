@@ -5,11 +5,12 @@ NVIDIA H200, the AMD MI210 and the Intel Data Center GPU Max 1100 (which does no
 ../gpu_vendors/pvc/out_of_memory_400). Five fenced assemblies per strategy, the first dropped, median
 reported; every strategy checked against the JuNe batched reference; throughput = nnz * 8 B / median.
 
-    h200/cavity300.log    NeoFOAM benchmarks/june/drivaer_assembly.job (NAME=cavity300), JuNe main
+    h200/cavity300.log    NeoFOAM benchmarks/june/drivaer_assembly.job (NAME=cavity300; job 675282 on
+                          gpu-nvidia-h200-3, H200 NVL), JuNe main
                           (KernelAbstractions 0.9); JuNe batched is "JuNe batched KA", the
                           KernelAbstractions kernels as on the other GPUs
-    mi210/cavity300.log   cavity300_amd.job (HIP build, JuNe feat/amd-gpu, AMDGPU.jl)
-    pvc/cavity300.log     cavity300_intel.job (SYCL build, JuNe feat/amd-gpu, oneAPI.jl)
+    mi210/cavity300.log   cavity300_amd.job (job 675281; HIP build, JuNe feat/amd-gpu, AMDGPU.jl)
+    pvc/cavity300.log     cavity300_intel.job (job 675280; SYCL build, JuNe feat/amd-gpu, oneAPI.jl)
     h200-icofoam-64/      ../icofoam/cavity300_icofoam.job: OpenFOAM's assembly on 64 MPI ranks of
                           the H200 node's CPUs, drawn as a reference line (slowest rank per run)
 

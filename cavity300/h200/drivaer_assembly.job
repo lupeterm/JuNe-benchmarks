@@ -1,0 +1,41 @@
+#!/bin/bash
+#SBATCH --job-name=june-drivaer
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:nvidia:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=250G  # the cluster default is 1920M per CPU
+#SBATCH --time=05:00:00
+#SBATCH --output=/storage/home/lupeterm/NeoFOAM/benchmarks/june/results/%x-%N-%j.out
+#
+# Integration benchmark: assembly of the whole momentum equation ddt(U) + div(phi,U) - laplacian(nu,U)
+# as a scalar matrix on the 65M cell occDrivAer mesh, every NeoN, fused NeoN and JuNe strategy
+# (test/test_cavity.cpp with CAVITY_DDT=1 CAVITY_MATRIX=scalar; the case's div(phi,U) scheme is
+# upwind so that every strategy assembles the same matrix). One GPU on an H200 node:
+#
+#   sbatch --exclude=<non-H200 nodes> benchmarks/june/drivaer_assembly.job
+# Any other case with the same schemes runs the same way, e.g. the 400^3 lid-driven cavity:
+#   NAME=cavity400 CASE_DIR=.../mesh/400/case sbatch --export=ALL ... drivaer_assembly.job
+
+CASE_DIR=${CASE_DIR:-/storage/home/lupeterm/nobackup/driveAerLukas/occDrivAerStaticMesh}
+NAME=${NAME:-drivaer}
+
+cd /storage/home/lupeterm/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+case $(hostname -s) in
+    *h100*) gpu=h100 ;;
+    *h200*) gpu=h200 ;;
+    *) gpu=$(hostname -s) ;;
+esac
+out="benchmarks/june/results/$gpu-$NAME${RESULTS_SUFFIX:-}"
+mkdir -p "$out"
+
+./xbuild.sh gpu
+bin="build/julia-$(hostname -s)-gpu/bin/tests/cavity"
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv | tee "$out/gpu.txt"
+
+export JUNE_MODULE_INIT=/storage/home/lupeterm/JuNe.jl/init.jl JULIA_NUM_THREADS=1
+export CAVITY_DDT=1 CAVITY_NU=1.507e-05 CAVITY_MATRIX=${CAVITY_MATRIX:-scalar}
+echo "=== $NAME momentum assembly ($CAVITY_MATRIX matrix) in $CASE_DIR on $gpu, $(date)"
+(cd "$CASE_DIR" && "$OLDPWD/$bin") > "$out/$NAME.log" 2>&1 || echo "run failed, see $out/$NAME.log"
+grep -E "^(cells|matrix|operators|nnz|Assembly time|All tests)" "$out/$NAME.log"
+echo "done $(date)"

@@ -1,0 +1,5 @@
+=== 300^3 cavity, ddt + div + laplacian on 64 ranks of h200, Mon Dec  7 19:03:51 CET 2026
+cells: 27000000
+momentum: ddt(U) + div(phi,U) - laplacian(nu,U), 5 runs
+Momentum lines: 320
+done Mon Dec  7 19:03:54 CET 2026

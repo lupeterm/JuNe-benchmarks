@@ -1,0 +1,370 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : icoFoamMomentumAssembly -case /storage/home/lupeterm/nobackup/june-icofoam/300/case -parallel
+Date   : Dec 07 2026
+Time   : 19:03:51
+Host   : gpu-nvidia-h200-2.int.coma-cluster.de
+PID    : 3681678
+I/O    : uncollated
+Case   : /storage/home/lupeterm/nobackup/june-icofoam/300/case
+nProcs : 64
+Hosts  :
+(
+    (gpu-nvidia-h200-2.int.coma-cluster.de 64)
+)
+Pstream initialized with:
+    floatTransfer      : false
+    maxCommsSize       : 0
+    nProcsSimpleSum    : 0
+    nonBlockingExchange: 0 (tuning: 0)
+    exchange algorithm : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+profiling initialized
+Create mesh for time = 0
+
+Reading transportProperties
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+cells: 27000000
+momentum: ddt(U) + div(phi,U) - laplacian(nu,U), 5 runs
+Momentum 0 0.115401245
+Momentum 0 0.115409185
+Momentum 0 0.115404048
+Momentum 0 0.115399973
+Momentum 0 0.115413862
+Momentum 0 0.115403198
+Momentum 0 0.115399933
+Momentum 0 0.115402487
+Momentum 0 0.115398702
+Momentum 0 0.115410027
+Momentum 0 0.115408045
+Momentum 0 0.115416105
+Momentum 0 0.115418078
+Momentum 0 0.11540428
+Momentum 0 0.115413963
+Momentum 0 0.115405871
+Momentum 0 0.115405781
+Momentum 0 0.115402587
+Momentum 0 0.115402707
+Momentum 0 0.115417387
+Momentum 0 0.115399953
+Momentum 0 0.115408855
+Momentum 0 0.115421914
+Momentum 0 0.115416686
+Momentum 0 0.115415415
+Momentum 0 0.115399422
+Momentum 0 0.115417327
+Momentum 0 0.115420061
+Momentum 0 0.115415184
+Momentum 0 0.115413632
+Momentum 0 0.115404789
+Momentum 0 0.115402306
+Momentum 0 0.115400764
+Momentum 0 0.115421062
+Momentum 0 0.115410818
+Momentum 0 0.115402396
+Momentum 0 0.115402156
+Momentum 0 0.115410698
+Momentum 0 0.115401535
+Momentum 0 0.115423025
+Momentum 0 0.115407243
+Momentum 0 0.115407694
+Momentum 0 0.115402186
+Momentum 0 0.115408585
+Momentum 0 0.115403558
+Momentum 0 0.11540482
+Momentum 0 0.115414593
+Momentum 0 0.11541218
+Momentum 0 0.115410358
+Momentum 0 0.115399062
+Momentum 0 0.115419169
+Momentum 0 0.115415845
+Momentum 0 0.115414924
+Momentum 0 0.1154052
+Momentum 0 0.115417067
+Momentum 0 0.115416777
+Momentum 0 0.115422704
+Momentum 0 0.115416806
+Momentum 0 0.115410097
+Momentum 0 0.115409156
+Momentum 0 0.115398441
+Momentum 0 0.115404289
+Momentum 0 0.115401836
+Momentum 0 0.115414413
+Momentum 1 0.079422258
+Momentum 1 0.07942354
+Momentum 1 0.07942194800000001
+Momentum 1 0.079421768
+Momentum 1 0.079422399
+Momentum 1 0.079424281
+Momentum 1 0.07942362
+Momentum 1 0.07943328400000001
+Momentum 1 0.07942392099999999
+Momentum 1 0.079422829
+Momentum 1 0.079421327
+Momentum 1 0.079423199
+Momentum 1 0.079420827
+Momentum 1 0.079422839
+Momentum 1 0.079422759
+Momentum 1 0.07942278899999999
+Momentum 1 0.079421437
+Momentum 1 0.07942049599999999
+Momentum 1 0.079435677
+Momentum 1 0.079435636
+Momentum 1 0.079421668
+Momentum 1 0.079432923
+Momentum 1 0.07943457600000001
+Momentum 1 0.079422089
+Momentum 1 0.07943381400000001
+Momentum 1 0.079421307
+Momentum 1 0.07942128699999999
+Momentum 1 0.079435166
+Momentum 1 0.079422539
+Momentum 1 0.079434385
+Momentum 1 0.079433433
+Momentum 1 0.079435887
+Momentum 1 0.07943170200000001
+Momentum 1 0.07942210800000001
+Momentum 1 0.079422879
+Momentum 1 0.079431691
+Momentum 1 0.079436037
+Momentum 1 0.079432713
+Momentum 1 0.079420486
+Momentum 1 0.079434646
+Momentum 1 0.079434175
+Momentum 1 0.079422058
+Momentum 1 0.07943262199999999
+Momentum 1 0.079434716
+Momentum 1 0.07942320999999999
+Momentum 1 0.079433243
+Momentum 1 0.079431841
+Momentum 1 0.079432082
+Momentum 1 0.079433894
+Momentum 1 0.07942244800000001
+Momentum 1 0.079422008
+Momentum 1 0.07942286899999999
+Momentum 1 0.079433794
+Momentum 1 0.07942335
+Momentum 1 0.07942440200000001
+Momentum 1 0.07943165100000001
+Momentum 1 0.07943586699999999
+Momentum 1 0.079434685
+Momentum 1 0.079434485
+Momentum 1 0.079433243
+Momentum 1 0.079435837
+Momentum 1 0.079432883
+Momentum 1 0.079432953
+Momentum 1 0.079435036
+Momentum 2 0.080310352
+Momentum 2 0.080306317
+Momentum 2 0.080305615
+Momentum 2 0.080313306
+Momentum 2 0.080304203
+Momentum 2 0.08031205499999999
+Momentum 2 0.080304604
+Momentum 2 0.08030646600000001
+Momentum 2 0.080311514
+Momentum 2 0.080306717
+Momentum 2 0.08031026199999999
+Momentum 2 0.080303873
+Momentum 2 0.080310082
+Momentum 2 0.080314017
+Momentum 2 0.08031160399999999
+Momentum 2 0.08030646700000001
+Momentum 2 0.080306277
+Momentum 2 0.080306988
+Momentum 2 0.08031105299999999
+Momentum 2 0.080309991
+Momentum 2 0.080303662
+Momentum 2 0.080306396
+Momentum 2 0.08030575600000001
+Momentum 2 0.080305055
+Momentum 2 0.08031276499999999
+Momentum 2 0.080311854
+Momentum 2 0.080306948
+Momentum 2 0.08030950100000001
+Momentum 2 0.08030496400000001
+Momentum 2 0.080310252
+Momentum 2 0.080309992
+Momentum 2 0.080304894
+Momentum 2 0.08031081299999999
+Momentum 2 0.08031295500000001
+Momentum 2 0.08030556599999999
+Momentum 2 0.08031147399999999
+Momentum 2 0.080312064
+Momentum 2 0.080306196
+Momentum 2 0.08031218499999999
+Momentum 2 0.080311454
+Momentum 2 0.080310902
+Momentum 2 0.080305074
+Momentum 2 0.080305295
+Momentum 2 0.080306206
+Momentum 2 0.080305776
+Momentum 2 0.08031068299999999
+Momentum 2 0.080311855
+Momentum 2 0.08031387700000001
+Momentum 2 0.080311334
+Momentum 2 0.080311724
+Momentum 2 0.080305526
+Momentum 2 0.080306197
+Momentum 2 0.080311353
+Momentum 2 0.080305896
+Momentum 2 0.080306557
+Momentum 2 0.080306106
+Momentum 2 0.080311745
+Momentum 2 0.08030651699999999
+Momentum 2 0.080313416
+Momentum 2 0.080306216
+Momentum 2 0.08031208400000001
+Momentum 2 0.080305666
+Momentum 2 0.080312996
+Momentum 2 0.080306507
+Momentum 3 0.08063688199999999
+Momentum 3 0.080639206
+Momentum 3 0.080651272
+Momentum 3 0.080653434
+Momentum 3 0.080648548
+Momentum 3 0.080639085
+Momentum 3 0.08064992999999999
+Momentum 3 0.08065015
+Momentum 3 0.080638574
+Momentum 3 0.08063822399999999
+Momentum 3 0.080638654
+Momentum 3 0.080650491
+Momentum 3 0.080636812
+Momentum 3 0.080639426
+Momentum 3 0.080651943
+Momentum 3 0.080637352
+Momentum 3 0.080637022
+Momentum 3 0.08064732600000001
+Momentum 3 0.08065120200000001
+Momentum 3 0.080649809
+Momentum 3 0.08064017699999999
+Momentum 3 0.080638554
+Momentum 3 0.080648488
+Momentum 3 0.08065070100000001
+Momentum 3 0.080638554
+Momentum 3 0.080639396
+Momentum 3 0.08063696200000001
+Momentum 3 0.080639295
+Momentum 3 0.080640327
+Momentum 3 0.080647416
+Momentum 3 0.080652003
+Momentum 3 0.08064220900000001
+Momentum 3 0.080649399
+Momentum 3 0.080638294
+Momentum 3 0.080640436
+Momentum 3 0.080639846
+Momentum 3 0.080648438
+Momentum 3 0.080650681
+Momentum 3 0.080640056
+Momentum 3 0.08064075800000001
+Momentum 3 0.080652524
+Momentum 3 0.080641137
+Momentum 3 0.08065117099999999
+Momentum 3 0.080639685
+Momentum 3 0.08065112200000001
+Momentum 3 0.080653445
+Momentum 3 0.08065141200000001
+Momentum 3 0.08063791300000001
+Momentum 3 0.080652504
+Momentum 3 0.080648808
+Momentum 3 0.08065062100000001
+Momentum 3 0.080639356
+Momentum 3 0.080650161
+Momentum 3 0.080639766
+Momentum 3 0.080648888
+Momentum 3 0.080638814
+Momentum 3 0.08064948
+Momentum 3 0.080651322
+Momentum 3 0.080652113
+Momentum 3 0.080650931
+Momentum 3 0.08064987
+Momentum 3 0.080638744
+Momentum 3 0.080640427
+Momentum 3 0.080641438
+Momentum 4 0.080462652
+Momentum 4 0.080468
+Momentum 4 0.08046855999999999
+Momentum 4 0.080460669
+Momentum 4 0.080467078
+Momentum 4 0.08046439399999999
+Momentum 4 0.080469402
+Momentum 4 0.080464124
+Momentum 4 0.08046158
+Momentum 4 0.080463964
+Momentum 4 0.080466367
+Momentum 4 0.08046852
+Momentum 4 0.080466247
+Momentum 4 0.080467098
+Momentum 4 0.080465175
+Momentum 4 0.080465146
+Momentum 4 0.08046734899999999
+Momentum 4 0.080465786
+Momentum 4 0.08046821899999999
+Momentum 4 0.080466808
+Momentum 4 0.080469241
+Momentum 4 0.080466947
+Momentum 4 0.08046894
+Momentum 4 0.08046879999999999
+Momentum 4 0.08046700699999999
+Momentum 4 0.080463122
+Momentum 4 0.080464624
+Momentum 4 0.080466617
+Momentum 4 0.08046884
+Momentum 4 0.080464484
+Momentum 4 0.080465446
+Momentum 4 0.08046801000000001
+Momentum 4 0.080465126
+Momentum 4 0.080461701
+Momentum 4 0.080465445
+Momentum 4 0.080469081
+Momentum 4 0.080467649
+Momentum 4 0.08046539599999999
+Momentum 4 0.080468179
+Momentum 4 0.08046800899999999
+Momentum 4 0.08046726799999999
+Momentum 4 0.080462372
+Momentum 4 0.080465275
+Momentum 4 0.08046865
+Momentum 4 0.080469371
+Momentum 4 0.08046595600000001
+Momentum 4 0.080466237
+Momentum 4 0.080465626
+Momentum 4 0.080468861
+Momentum 4 0.080466577
+Momentum 4 0.08046729900000001
+Momentum 4 0.080463012
+Momentum 4 0.080467469
+Momentum 4 0.08046534499999999
+Momentum 4 0.08046666800000001
+Momentum 4 0.080465536
+Momentum 4 0.08046832
+Momentum 4 0.080466918
+Momentum 4 0.080464254
+Momentum 4 0.080467909
+Momentum 4 0.080460349
+Momentum 4 0.080466517
+Momentum 4 0.080465776
+Momentum 4 0.080464654
+Finalising parallel run

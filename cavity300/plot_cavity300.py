@@ -68,7 +68,7 @@ def table() -> pd.DataFrame:
         ms = pd.Series([v for run, v in sorted(per_run.items()) if run > 0])
         nnz = int(data["nnz"].iloc[0])  # same mesh
         data = pd.concat([data, pd.DataFrame([{
-            "gpu": f"{node} CPUs", "group": "icoFoam", "kind": "", "strategy": f"icoFoam {ranks} ranks",
+            "gpu": f"{node.upper()} node CPUs", "group": "icoFoam", "kind": "", "strategy": f"icoFoam {ranks} ranks",
             "cells": 300**3, "nnz": nnz, "runs": len(ms), "time_median_ms": ms.median(),
             "throughput_gbs": nnz * 8 / (ms.median() / 1e3) / 1e9}])], ignore_index=True)
     return data

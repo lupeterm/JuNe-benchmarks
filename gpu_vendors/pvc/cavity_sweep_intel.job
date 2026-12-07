@@ -1,0 +1,44 @@
+#!/bin/bash
+#SBATCH --job-name=intel-sweep
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:intel:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=160G  # the cluster default is 1920M per CPU
+#SBATCH --time=12:00:00
+#SBATCH --output=/storage/home/lupeterm/nobackup/amd/NeoFOAM/benchmarks/june/intel/%x-%N-%j.out
+#
+# GPU scaling on the Intel Data Center GPU Max 1100 (PVC, 48 GB): div + laplacian on the lid-driven
+# cavity 100^3 to 400^3, scalar matrix, fp64, NeoN fused against JuNe, face-based, cell-based and
+# batched; five fenced assemblies each, first dropped. Same test (test_cavity.cpp) and selection as
+# the H200 and MI210 runs (amd/cavity_sweep_amd.job). Rebuilds test_cavity first (JuNe batched as a
+# strategy without reference). A size that runs out of device memory with the reference system is
+# rerun without it (CAVITY_NO_REFERENCE=1; the strategies agree, smoke test and juneStrategies).
+CASES_DIR=${CASES_DIR:-/storage/home/lupeterm/nobackup/julia/view/base/mesh}
+CASES=${CASES:-"100 200 300 400"}
+cd /storage/home/lupeterm/nobackup/amd/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+source benchmarks/june/intel/env_sycl.sh
+out=benchmarks/june/intel/results/pvc.scalar; mkdir -p $out
+echo "=== build, $(date)"; ./xbuild.sh sycl > $out/build.log 2>&1; rc=$?; echo "build exit $rc"; grep -E " error:" $out/build.log | head -5; [ $rc -eq 0 ] || exit 1
+bin=$PWD/build/julia-$(hostname -s)-sycl/bin/tests/cavity
+$oneapi/compiler/2025.3/bin/sycl-ls > $out/gpu.txt 2>&1
+export JUNE_MODULE_INIT=/storage/home/lupeterm/nobackup/amd/JuNe.jl/init.jl JULIA_NUM_THREADS=1
+export CAVITY_MATRIX=scalar CAVITY_OPERATORS=div,lap
+# fused only: NeoN fused and JuNe (its normal, fused assembly), face-based, cell-based, batched (JuNe
+# batched with the KernelAbstractions kernels is the reference and always timed)
+export CAVITY_ONLY="NeoN fused face-based,NeoN fused cell-based,NeoN fused batched,JuNe face-based,JuNe cell-based"
+for n in $CASES; do
+    case_dir="$CASES_DIR/$n/case"
+    [ -f "$case_dir/constant/polyMesh/owner" ] || { echo "skip $n: no mesh"; continue; }
+    echo "=== ${n}^3, $(date)"
+    log="$out/cavity_$n.log"
+    (cd "$case_dir" && "$bin") > "$log" 2>&1 || echo "case $n failed, see $log"
+    grep -E "All tests|FAILED" "$log"
+    if grep -qiE "failed to allocate|out of memory|OUT_OF_DEVICE_MEMORY" "$log"; then
+        echo "--- ${n}^3 out of device memory with the reference: rerun without it"
+        mv "$log" "$out/cavity_${n}_oom.log"
+        (cd "$case_dir" && CAVITY_NO_REFERENCE=1 CAVITY_ONLY="$CAVITY_ONLY,JuNe batched" "$bin") > "$log" 2>&1 || echo "case $n (no reference) failed, see $log"
+        grep -E "All tests|FAILED|failed to allocate" "$log" | head -3
+    fi
+done
+echo "done $(date)"

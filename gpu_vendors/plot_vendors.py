@@ -1,4 +1,4 @@
-"""NeoN fused against JuNe on two GPU vendors: div + laplacian on the lid-driven cavity 100^3 to 400^3,
+"""NeoN fused against JuNe on three GPU vendors: div + laplacian on the lid-driven cavity 100^3 to 400^3,
 scalar matrix, fp64, face-based, cell-based and batched, each run five times with the first dropped,
 median reported; throughput = nnz * 8 B / median time.
 
@@ -7,10 +7,17 @@ median reported; throughput = nnz * 8 B / median time.
     AMD Instinct MI210  mi210/ (job 672737, gfx90a, ROCm 7.2), NeoN/Kokkos built for HIP and JuNe's
                         AMDGPU.jl extension (JuNe.jl feat/amd-gpu), cavity_sweep_amd.job; batched JuNe
                         is the KernelAbstractions version there anyway
+    Intel Data Center   pvc/ (job 674942, cavity_sweep_intel.job, PVC, 48 GB), NeoN/Kokkos built for
+    GPU Max 1100        SYCL by icpx 2025.3.2 (ahead of time for PVC) and JuNe's oneAPI.jl extension
+                        (JuNe.jl feat/amd-gpu, env/intel on the system Level Zero runtime); batched JuNe
+                        is the KernelAbstractions version. NeoN copies to the host in pieces of at most
+                        256 MiB there (a driver bug loses data of larger copies, which only the
+                        correctness checks make). 400^3 does not fit into the 48 GB, not even without
+                        the reference system: pvc/out_of_memory_400/
 
 Both run test_cavity.cpp with the same meshes and selection; JuNe is fused (its normal assembly).
-Note that the AMD run uses the newer package stack (KernelAbstractions 0.10, which AMDGPU.jl needs),
-the H200 runs the older one (KernelAbstractions 0.9).
+Note that the AMD and Intel runs use the newer package stack (KernelAbstractions 0.10, which AMDGPU.jl
+and oneAPI.jl need), the H200 runs the older one (KernelAbstractions 0.9).
 
     python3 plot_vendors.py   writes vendors.csv and cavity_vendors_gbs.pdf
 """
@@ -27,7 +34,9 @@ HERE = Path(__file__).resolve().parent
 FUSION = HERE.parent / "june_fusion"
 TAB10 = plt.get_cmap("tab10").colors
 KINDS = {"face-based": "Face-Based", "cell-based": "Cell-Based", "batched": "Batched Face-Based"}
-VENDORS = {"H200": ("NVIDIA H200", TAB10[4]), "MI210": ("AMD MI210", TAB10[1])}
+VENDORS = {"H200": ("NVIDIA H200", TAB10[4]), "MI210": ("AMD MI210", TAB10[1]),
+           "PVC": ("Intel Max 1100", TAB10[0])}
+OWN_RUN = {"MI210": "mi210", "PVC": "pvc"}  # vendors whose sweep is in this directory
 IMPLS = {"NeoN": ("NeoN fused", "o", "--"), "JuNe": ("JuNe", "s", "-")}
 TIME = re.compile(r"Assembly time \((.+) (\d+)\) = (\d+) \[us\]")
 
@@ -49,8 +58,8 @@ def medians(directory: Path) -> dict:
 
 def source(vendor: str, impl: str, kind: str) -> tuple[Path, str]:
     """the log directory and the strategy name of one curve"""
-    if vendor == "MI210":
-        return HERE / "mi210", (f"NeoN fused {kind}" if impl == "NeoN" else f"JuNe {kind}")
+    if vendor in OWN_RUN:
+        return HERE / OWN_RUN[vendor], (f"NeoN fused {kind}" if impl == "NeoN" else f"JuNe {kind}")
     if impl == "NeoN":
         return FUSION / "h200", f"NeoN fused {kind}"
     if kind == "batched":
@@ -92,7 +101,7 @@ def plot(d: pd.DataFrame):
     handles = [Line2D([], [], color=c, linewidth=6, label=label) for label, c in VENDORS.values()]
     handles += [Line2D([], [], color="0.3", marker=m, linestyle=ls, markersize=8, label=label)
                 for label, m, ls in IMPLS.values()]
-    fig.legend(handles=handles, loc="outside upper center", ncols=4, frameon=False,
+    fig.legend(handles=handles, loc="outside upper center", ncols=len(handles), frameon=False,
                title="div + laplacian, scalar matrix")
     fig.savefig(HERE / "cavity_vendors_gbs.pdf", bbox_inches="tight")
     plt.close(fig)

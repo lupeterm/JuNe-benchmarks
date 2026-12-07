@@ -1,0 +1,154 @@
+=== build, Mon Dec  7 11:31:36 CET 2026
+build exit 0
+5.14.0-570.60.1+29.1.el9_6_ciq.x86_64
+i915                 2293760  4
+intel_vsec             20480  1 i915
+backported to 5.14.0-570.60.1+29.1 from (cf4485ae45763) using backports I915_25.2.57_PSB_250224.65
+intel-level-zero-gpu-1.6.33578.95-1146.el9_6.x86_64
+intel-i915-dkms-1.25.2.57.250224.65-1.x86_64
+[always] madvise never
+=== ./build/copy_repro nofree 2, Mon Dec  7 11:31:42 CET 2026
+mode nofree, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 44295840 doubles (648 MB)
+round 0
+  rhs A     host 0x7fc1cc6040c0,    648 MB: ok
+  rhs B     host 0x7fc1a5c080c0,    648 MB: ok
+  matrix A  host 0x7fc14be310c0,   1508 MB: ok
+  matrix B  host 0x7fc0f205a0c0,   1508 MB: ok
+  rhs A     host 0x7fc0cb65e0c0,    648 MB: 54001640 WRONG (52953064 zero), entries 0..54001639 (bytes 0..432013120); [29999972] = buffer 0 element 35242852 (shift 41943040 B);
+  rhs B     host 0x7fc0a4c620c0,    648 MB: ok
+round 1
+  rhs A     host 0x7fc07e2660c0,    648 MB: ok
+  rhs B     host 0x7fc05786a0c0,    648 MB: ok
+  matrix A  host 0x7fbffda930c0,   1508 MB: ok
+  matrix B  host 0x7fbfa3cbc0c0,   1508 MB: ok
+  rhs A     host 0x7fbf7d2c00c0,    648 MB: 54001640 WRONG (54001640 zero), entries 0..54001639 (bytes 0..432013120);
+  rhs B     host 0x7fbf568c40c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+=== ./build/copy_repro reuse 2, Mon Dec  7 11:31:45 CET 2026
+mode reuse, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 61593248 doubles (648 MB)
+round 0
+  rhs A     host 0x7f36c06040c0,    648 MB: ok
+  rhs B     host 0x7f36c06040c0,    648 MB: ok
+  matrix A  host 0x7f366682d0c0,   1508 MB: ok
+  matrix B  host 0x7f366682d0c0,   1508 MB: ok
+  rhs A     host 0x7f36c06040c0,    648 MB: 54001640 WRONG (54001640 zero), entries 0..54001639 (bytes 0..432013120);
+  rhs B     host 0x7f36c06040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f36c06040c0,    648 MB: ok
+  rhs B     host 0x7f36c06040c0,    648 MB: ok
+  matrix A  host 0x7f366682d0c0,   1508 MB: ok
+  matrix B  host 0x7f366682d0c0,   1508 MB: ok
+  rhs A     host 0x7f36c06040c0,    648 MB: 54001640 WRONG (54001640 zero), entries 0..54001639 (bytes 0..432013120);
+  rhs B     host 0x7f36c06040c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+=== MALLOC_MMAP_MAX_=0 MALLOC_TRIM_THRESHOLD_=1000000000000 MALLOC_TOP_PAD_=0 ./build/copy_repro kokkos 2, Mon Dec  7 11:31:48 CET 2026
+mode kokkos, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 65664624 doubles (648 MB)
+round 0
+  rhs A     host 0x3f2c440,    648 MB: ok
+  rhs B     host 0x2a927740,    648 MB: ok
+  matrix A  host 0x51322a40,   1508 MB: ok
+  matrix B  host 0xab0f8a40,   1508 MB: ok
+  rhs A     host 0xab0f8a40,    648 MB: 54001336 WRONG (53477048 zero), entries 0..54001335 (bytes 0..432010688);
+  rhs B     host 0xd1af3d40,    648 MB: ok
+round 1
+  rhs A     host 0x51322a40,    648 MB: ok
+  rhs B     host 0x77d1dd40,    648 MB: ok
+  matrix A  host 0x104ecea40,   1508 MB: ok
+  matrix B  host 0x15eca4a40,   1508 MB: ok
+  rhs A     host 0x77d1dd40,    648 MB: 54001240 WRONG (54001240 zero), entries 0..54001239 (bytes 0..432009920);
+  rhs B     host 0x77d1dd40,    648 MB: ok
+FAILED: 108002576 wrong entries in total
+exit 0
+=== CHUNK_MB=128 ./build/copy_repro chunk 2, Mon Dec  7 11:31:51 CET 2026
+mode chunk, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 62465696 doubles (648 MB)
+round 0
+  rhs A     host 0x7f3506c040c0,    648 MB: ok
+  rhs B     host 0x7f3506c040c0,    648 MB: ok
+  matrix A  host 0x7f34d38290c0,   1508 MB: ok
+  matrix B  host 0x7f34d38290c0,   1508 MB: ok
+  rhs A     host 0x7f3506c040c0,    648 MB: ok
+  rhs B     host 0x7f3506c040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f3506c040c0,    648 MB: ok
+  rhs B     host 0x7f3506c040c0,    648 MB: ok
+  matrix A  host 0x7f34d38290c0,   1508 MB: ok
+  matrix B  host 0x7f34d38290c0,   1508 MB: ok
+  rhs A     host 0x7f3506c040c0,    648 MB: ok
+  rhs B     host 0x7f3506c040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+exit 0
+=== CHUNK_MB=256 ./build/copy_repro chunk 2, Mon Dec  7 11:31:54 CET 2026
+mode chunk, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 54838944 doubles (648 MB)
+round 0
+  rhs A     host 0x7f98946040c0,    648 MB: ok
+  rhs B     host 0x7f98946040c0,    648 MB: ok
+  matrix A  host 0x7f98612290c0,   1508 MB: ok
+  matrix B  host 0x7f98612290c0,   1508 MB: ok
+  rhs A     host 0x7f98946040c0,    648 MB: ok
+  rhs B     host 0x7f98946040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f98946040c0,    648 MB: ok
+  rhs B     host 0x7f98946040c0,    648 MB: ok
+  matrix A  host 0x7f98612290c0,   1508 MB: ok
+  matrix B  host 0x7f98612290c0,   1508 MB: ok
+  rhs A     host 0x7f98946040c0,    648 MB: ok
+  rhs B     host 0x7f98946040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+exit 0
+=== CHUNK_MB=384 ./build/copy_repro chunk 2, Mon Dec  7 11:31:57 CET 2026
+mode chunk, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 49838240 doubles (648 MB)
+round 0
+  rhs A     host 0x7f781bc040c0,    648 MB: ok
+  rhs B     host 0x7f781bc040c0,    648 MB: ok
+  matrix A  host 0x7f77e88290c0,   1508 MB: ok
+  matrix B  host 0x7f77e88290c0,   1508 MB: ok
+  rhs A     host 0x7f781bc040c0,    648 MB: ok
+  rhs B     host 0x7f781bc040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f781bc040c0,    648 MB: ok
+  rhs B     host 0x7f781bc040c0,    648 MB: ok
+  matrix A  host 0x7f77e88290c0,   1508 MB: ok
+  matrix B  host 0x7f77e88290c0,   1508 MB: ok
+  rhs A     host 0x7f781bc040c0,    648 MB: ok
+  rhs B     host 0x7f781bc040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+exit 0
+=== CHUNK_MB=432 ./build/copy_repro chunk 2, Mon Dec  7 11:32:01 CET 2026
+mode chunk, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 68527776 doubles (648 MB)
+round 0
+  rhs A     host 0x7efb386040c0,    648 MB: ok
+  rhs B     host 0x7efb386040c0,    648 MB: ok
+  matrix A  host 0x7efb052290c0,   1508 MB: ok
+  matrix B  host 0x7efb052290c0,   1508 MB: ok
+  rhs A     host 0x7efb386040c0,    648 MB: ok
+  rhs B     host 0x7efb386040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7efb386040c0,    648 MB: ok
+  rhs B     host 0x7efb386040c0,    648 MB: ok
+  matrix A  host 0x7efb052290c0,   1508 MB: ok
+  matrix B  host 0x7efb052290c0,   1508 MB: ok
+  rhs A     host 0x7efb386040c0,    648 MB: ok
+  rhs B     host 0x7efb386040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+exit 0
+=== CHUNK_MB=512 ./build/copy_repro chunk 2, Mon Dec  7 11:32:04 CET 2026
+mode chunk, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 58005152 doubles (648 MB)
+round 0
+  rhs A     host 0x7f2e62e040c0,    648 MB: ok
+  rhs B     host 0x7f2e62e040c0,    648 MB: ok
+  matrix A  host 0x7f2e2fa290c0,   1508 MB: ok
+  matrix B  host 0x7f2e2fa290c0,   1508 MB: ok
+  rhs A     host 0x7f2e62e040c0,    648 MB: ok
+  rhs B     host 0x7f2e62e040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f2e62e040c0,    648 MB: ok
+  rhs B     host 0x7f2e62e040c0,    648 MB: ok
+  matrix A  host 0x7f2e2fa290c0,   1508 MB: ok
+  matrix B  host 0x7f2e2fa290c0,   1508 MB: ok
+  rhs A     host 0x7f2e62e040c0,    648 MB: ok
+  rhs B     host 0x7f2e62e040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+exit 0
+done Mon Dec  7 11:32:07 CET 2026

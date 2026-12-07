@@ -1,0 +1,287 @@
+=== build, Mon Dec  7 11:26:34 CET 2026
+build exit 0
+=== kokkos, Mon Dec  7 11:26:47 CET 2026
+  Kokkos Version: 5.0.2
+Compiler:
+  KOKKOS_COMPILER_INTEL_LLVM: 20250302
+Architecture:
+  CPU architecture: none
+  Default Device: SYCL
+  GPU architecture: INTEL_PVC
+  platform: 64bit
+Atomics:
+  desul atomics version: 79f928075837ffb5d302aae188e0ec7b7a79ae94
+View:
+  mdspan: enabled
+  mdspan version: 5d4eb209c77f4744980c0b0c2af44636cc81b08b
+Vectorization:
+  KOKKOS_ENABLE_PRAGMA_IVDEP: yes
+  KOKKOS_ENABLE_PRAGMA_LOOPCOUNT: yes
+  KOKKOS_ENABLE_PRAGMA_UNROLL: yes
+  KOKKOS_ENABLE_PRAGMA_VECTOR: yes
+Memory:
+Options:
+  KOKKOS_ENABLE_ASM: yes
+  KOKKOS_ENABLE_CXX20: yes
+  KOKKOS_ENABLE_CXX23: no
+  KOKKOS_ENABLE_CXX26: no
+  KOKKOS_ENABLE_DEBUG_BOUNDS_CHECK: no
+  KOKKOS_ENABLE_HWLOC: no
+  KOKKOS_ENABLE_LIBDL: yes
+Host Serial Execution Space:
+  KOKKOS_ENABLE_SERIAL: yes
+
+Serial Runtime Configuration:
+
+Runtime Configuration:
+macro  KOKKOS_ENABLE_ONEDPL : undefined
+macro  KOKKOS_IMPL_SYCL_DEVICE_GLOBAL_SUPPORTED : defined
+macro  KOKKOS_ENABLE_SYCL_RELOCATABLE_DEVICE_CODE : undefined
+macro  SYCL_EXT_ONEAPI_DEVICE_GLOBAL : defined
+macro  KOKKOS_IMPL_SYCL_USE_IN_ORDER_QUEUES : defined
+macro  KOKKOS_IMPL_SYCL_GRAPH_SUPPORT : defined
+macro  SYCL_EXT_ONEAPI_BFLOAT16 : undefined
+macro  SYCL_EXT_ONEAPI_AUTO_LOCAL_RANGE : defined
+Immediate command lists and standard command queue allowed.
+SYCL_PI_LEVEL_ZERO_USE_IMMEDIATE_COMMANDLISTS not defined.
+
+Available devices: 
+[ext_oneapi_level_zero]:gpu:0] Intel(R) Data Center GPU Max 1100 : Selected
+mode kokkos, 3 rounds, matrix 188460000 doubles (1508 MB), rhs 54159088 doubles (648 MB)
+round 0
+  rhs A     host 0x7f897c6040c0,    648 MB: ok
+  rhs B     host 0x7f897c6040c0,    648 MB: ok
+  matrix A  host 0x7f89492290c0,   1508 MB: ok
+  matrix B  host 0x7f89492290c0,   1508 MB: ok
+  rhs A     host 0x7f897c6040c0,    648 MB: 54001640 WRONG (29622272 zero), entries 0..54001639 (bytes 0..432013120)
+  rhs B     host 0x7f897c6040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f897c6040c0,    648 MB: ok
+  rhs B     host 0x7f897c6040c0,    648 MB: ok
+  matrix A  host 0x7f89492290c0,   1508 MB: ok
+  matrix B  host 0x7f89492290c0,   1508 MB: ok
+  rhs A     host 0x7f897c6040c0,    648 MB: 54001640 WRONG (29622272 zero), entries 0..54001639 (bytes 0..432013120)
+  rhs B     host 0x7f897c6040c0,    648 MB: ok
+round 2
+  rhs A     host 0x7f897c6040c0,    648 MB: ok
+  rhs B     host 0x7f897c6040c0,    648 MB: ok
+  matrix A  host 0x7f89492290c0,   1508 MB: ok
+  matrix B  host 0x7f89492290c0,   1508 MB: ok
+  rhs A     host 0x7f897c6040c0,    648 MB: 54001640 WRONG (33816576 zero), entries 0..54001639 (bytes 0..432013120)
+  rhs B     host 0x7f897c6040c0,    648 MB: ok
+FAILED: 162004920 wrong entries in total
+exit 0
+=== sycl, Mon Dec  7 11:26:52 CET 2026
+  Kokkos Version: 5.0.2
+Compiler:
+  KOKKOS_COMPILER_INTEL_LLVM: 20250302
+Architecture:
+  CPU architecture: none
+  Default Device: SYCL
+  GPU architecture: INTEL_PVC
+  platform: 64bit
+Atomics:
+  desul atomics version: 79f928075837ffb5d302aae188e0ec7b7a79ae94
+View:
+  mdspan: enabled
+  mdspan version: 5d4eb209c77f4744980c0b0c2af44636cc81b08b
+Vectorization:
+  KOKKOS_ENABLE_PRAGMA_IVDEP: yes
+  KOKKOS_ENABLE_PRAGMA_LOOPCOUNT: yes
+  KOKKOS_ENABLE_PRAGMA_UNROLL: yes
+  KOKKOS_ENABLE_PRAGMA_VECTOR: yes
+Memory:
+Options:
+  KOKKOS_ENABLE_ASM: yes
+  KOKKOS_ENABLE_CXX20: yes
+  KOKKOS_ENABLE_CXX23: no
+  KOKKOS_ENABLE_CXX26: no
+  KOKKOS_ENABLE_DEBUG_BOUNDS_CHECK: no
+  KOKKOS_ENABLE_HWLOC: no
+  KOKKOS_ENABLE_LIBDL: yes
+Host Serial Execution Space:
+  KOKKOS_ENABLE_SERIAL: yes
+
+Serial Runtime Configuration:
+
+Runtime Configuration:
+macro  KOKKOS_ENABLE_ONEDPL : undefined
+macro  KOKKOS_IMPL_SYCL_DEVICE_GLOBAL_SUPPORTED : defined
+macro  KOKKOS_ENABLE_SYCL_RELOCATABLE_DEVICE_CODE : undefined
+macro  SYCL_EXT_ONEAPI_DEVICE_GLOBAL : defined
+macro  KOKKOS_IMPL_SYCL_USE_IN_ORDER_QUEUES : defined
+macro  KOKKOS_IMPL_SYCL_GRAPH_SUPPORT : defined
+macro  SYCL_EXT_ONEAPI_BFLOAT16 : undefined
+macro  SYCL_EXT_ONEAPI_AUTO_LOCAL_RANGE : defined
+Immediate command lists and standard command queue allowed.
+SYCL_PI_LEVEL_ZERO_USE_IMMEDIATE_COMMANDLISTS not defined.
+
+Available devices: 
+[ext_oneapi_level_zero]:gpu:0] Intel(R) Data Center GPU Max 1100 : Selected
+mode sycl, 3 rounds, matrix 188460000 doubles (1508 MB), rhs 57562864 doubles (648 MB)
+round 0
+  rhs A     host 0x7f61086040c0,    648 MB: ok
+  rhs B     host 0x7f61086040c0,    648 MB: ok
+  matrix A  host 0x7f60d52290c0,   1508 MB: ok
+  matrix B  host 0x7f60d52290c0,   1508 MB: ok
+  rhs A     host 0x7f61086040c0,    648 MB: 54001640 WRONG (9437184 zero), entries 0..54001639 (bytes 0..432013120)
+  rhs B     host 0x7f61086040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f61086040c0,    648 MB: ok
+  rhs B     host 0x7f61086040c0,    648 MB: ok
+  matrix A  host 0x7f60d52290c0,   1508 MB: ok
+  matrix B  host 0x7f60d52290c0,   1508 MB: ok
+  rhs A     host 0x7f61086040c0,    648 MB: 54001640 WRONG (18874368 zero), entries 0..54001639 (bytes 0..432013120)
+  rhs B     host 0x7f61086040c0,    648 MB: ok
+round 2
+  rhs A     host 0x7f61086040c0,    648 MB: ok
+  rhs B     host 0x7f61086040c0,    648 MB: ok
+  matrix A  host 0x7f60d52290c0,   1508 MB: ok
+  matrix B  host 0x7f60d52290c0,   1508 MB: ok
+  rhs A     host 0x7f61086040c0,    648 MB: 54001640 WRONG (501224 zero), entries 0..54001639 (bytes 0..432013120)
+  rhs B     host 0x7f61086040c0,    648 MB: ok
+FAILED: 162004920 wrong entries in total
+exit 0
+=== chunk, Mon Dec  7 11:26:57 CET 2026
+  Kokkos Version: 5.0.2
+Compiler:
+  KOKKOS_COMPILER_INTEL_LLVM: 20250302
+Architecture:
+  CPU architecture: none
+  Default Device: SYCL
+  GPU architecture: INTEL_PVC
+  platform: 64bit
+Atomics:
+  desul atomics version: 79f928075837ffb5d302aae188e0ec7b7a79ae94
+View:
+  mdspan: enabled
+  mdspan version: 5d4eb209c77f4744980c0b0c2af44636cc81b08b
+Vectorization:
+  KOKKOS_ENABLE_PRAGMA_IVDEP: yes
+  KOKKOS_ENABLE_PRAGMA_LOOPCOUNT: yes
+  KOKKOS_ENABLE_PRAGMA_UNROLL: yes
+  KOKKOS_ENABLE_PRAGMA_VECTOR: yes
+Memory:
+Options:
+  KOKKOS_ENABLE_ASM: yes
+  KOKKOS_ENABLE_CXX20: yes
+  KOKKOS_ENABLE_CXX23: no
+  KOKKOS_ENABLE_CXX26: no
+  KOKKOS_ENABLE_DEBUG_BOUNDS_CHECK: no
+  KOKKOS_ENABLE_HWLOC: no
+  KOKKOS_ENABLE_LIBDL: yes
+Host Serial Execution Space:
+  KOKKOS_ENABLE_SERIAL: yes
+
+Serial Runtime Configuration:
+
+Runtime Configuration:
+macro  KOKKOS_ENABLE_ONEDPL : undefined
+macro  KOKKOS_IMPL_SYCL_DEVICE_GLOBAL_SUPPORTED : defined
+macro  KOKKOS_ENABLE_SYCL_RELOCATABLE_DEVICE_CODE : undefined
+macro  SYCL_EXT_ONEAPI_DEVICE_GLOBAL : defined
+macro  KOKKOS_IMPL_SYCL_USE_IN_ORDER_QUEUES : defined
+macro  KOKKOS_IMPL_SYCL_GRAPH_SUPPORT : defined
+macro  SYCL_EXT_ONEAPI_BFLOAT16 : undefined
+macro  SYCL_EXT_ONEAPI_AUTO_LOCAL_RANGE : defined
+Immediate command lists and standard command queue allowed.
+SYCL_PI_LEVEL_ZERO_USE_IMMEDIATE_COMMANDLISTS not defined.
+
+Available devices: 
+[ext_oneapi_level_zero]:gpu:0] Intel(R) Data Center GPU Max 1100 : Selected
+mode chunk, 3 rounds, matrix 188460000 doubles (1508 MB), rhs 62314224 doubles (648 MB)
+round 0
+  rhs A     host 0x7fe9a04040c0,    648 MB: ok
+  rhs B     host 0x7fe9a04040c0,    648 MB: ok
+  matrix A  host 0x7fe96d0290c0,   1508 MB: ok
+  matrix B  host 0x7fe96d0290c0,   1508 MB: ok
+  rhs A     host 0x7fe9a04040c0,    648 MB: ok
+  rhs B     host 0x7fe9a04040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7fe9a04040c0,    648 MB: ok
+  rhs B     host 0x7fe9a04040c0,    648 MB: ok
+  matrix A  host 0x7fe96d0290c0,   1508 MB: ok
+  matrix B  host 0x7fe96d0290c0,   1508 MB: ok
+  rhs A     host 0x7fe9a04040c0,    648 MB: ok
+  rhs B     host 0x7fe9a04040c0,    648 MB: ok
+round 2
+  rhs A     host 0x7fe9a04040c0,    648 MB: ok
+  rhs B     host 0x7fe9a04040c0,    648 MB: ok
+  matrix A  host 0x7fe96d0290c0,   1508 MB: ok
+  matrix B  host 0x7fe96d0290c0,   1508 MB: ok
+  rhs A     host 0x7fe9a04040c0,    648 MB: ok
+  rhs B     host 0x7fe9a04040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+exit 0
+=== usm, Mon Dec  7 11:27:02 CET 2026
+  Kokkos Version: 5.0.2
+Compiler:
+  KOKKOS_COMPILER_INTEL_LLVM: 20250302
+Architecture:
+  CPU architecture: none
+  Default Device: SYCL
+  GPU architecture: INTEL_PVC
+  platform: 64bit
+Atomics:
+  desul atomics version: 79f928075837ffb5d302aae188e0ec7b7a79ae94
+View:
+  mdspan: enabled
+  mdspan version: 5d4eb209c77f4744980c0b0c2af44636cc81b08b
+Vectorization:
+  KOKKOS_ENABLE_PRAGMA_IVDEP: yes
+  KOKKOS_ENABLE_PRAGMA_LOOPCOUNT: yes
+  KOKKOS_ENABLE_PRAGMA_UNROLL: yes
+  KOKKOS_ENABLE_PRAGMA_VECTOR: yes
+Memory:
+Options:
+  KOKKOS_ENABLE_ASM: yes
+  KOKKOS_ENABLE_CXX20: yes
+  KOKKOS_ENABLE_CXX23: no
+  KOKKOS_ENABLE_CXX26: no
+  KOKKOS_ENABLE_DEBUG_BOUNDS_CHECK: no
+  KOKKOS_ENABLE_HWLOC: no
+  KOKKOS_ENABLE_LIBDL: yes
+Host Serial Execution Space:
+  KOKKOS_ENABLE_SERIAL: yes
+
+Serial Runtime Configuration:
+
+Runtime Configuration:
+macro  KOKKOS_ENABLE_ONEDPL : undefined
+macro  KOKKOS_IMPL_SYCL_DEVICE_GLOBAL_SUPPORTED : defined
+macro  KOKKOS_ENABLE_SYCL_RELOCATABLE_DEVICE_CODE : undefined
+macro  SYCL_EXT_ONEAPI_DEVICE_GLOBAL : defined
+macro  KOKKOS_IMPL_SYCL_USE_IN_ORDER_QUEUES : defined
+macro  KOKKOS_IMPL_SYCL_GRAPH_SUPPORT : defined
+macro  SYCL_EXT_ONEAPI_BFLOAT16 : undefined
+macro  SYCL_EXT_ONEAPI_AUTO_LOCAL_RANGE : defined
+Immediate command lists and standard command queue allowed.
+SYCL_PI_LEVEL_ZERO_USE_IMMEDIATE_COMMANDLISTS not defined.
+
+Available devices: 
+[ext_oneapi_level_zero]:gpu:0] Intel(R) Data Center GPU Max 1100 : Selected
+mode usm, 3 rounds, matrix 188460000 doubles (1508 MB), rhs 40949488 doubles (648 MB)
+round 0
+  rhs A     host 0xffff9d39400080,    648 MB: ok
+  rhs B     host 0xffff9d39400080,    648 MB: ok
+  matrix A  host 0xffff9d06000080,   1508 MB: ok
+  matrix B  host 0xffff9d06000080,   1508 MB: ok
+  rhs A     host 0xffff9d39400080,    648 MB: ok
+  rhs B     host 0xffff9d39400080,    648 MB: ok
+round 1
+  rhs A     host 0xffff9d39400080,    648 MB: ok
+  rhs B     host 0xffff9d39400080,    648 MB: ok
+  matrix A  host 0xffff9d06000080,   1508 MB: ok
+  matrix B  host 0xffff9d06000080,   1508 MB: ok
+  rhs A     host 0xffff9d39400080,    648 MB: ok
+  rhs B     host 0xffff9d39400080,    648 MB: ok
+round 2
+  rhs A     host 0xffff9d39400080,    648 MB: ok
+  rhs B     host 0xffff9d39400080,    648 MB: ok
+  matrix A  host 0xffff9d06000080,   1508 MB: ok
+  matrix B  host 0xffff9d06000080,   1508 MB: ok
+  rhs A     host 0xffff9d39400080,    648 MB: ok
+  rhs B     host 0xffff9d39400080,    648 MB: ok
+PASSED: 0 wrong entries in total
+exit 0
+done Mon Dec  7 11:27:07 CET 2026

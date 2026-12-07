@@ -1,0 +1,116 @@
+=== build, Mon Dec  7 11:33:12 CET 2026
+build exit 0
+=== seq A:648 M:1508 A:648
+  A (#1)    host 0x7f9796a040c0,    648 MB: ok
+  M (#2)    host 0x7f97095db0c0,   1508 MB: ok
+  A (#3)    host 0x7f973ca040c0,    648 MB: 54263784 WRONG (44845544 zero), entries 0..54263783 (bytes 0..434110272);
+FAILED: 54263784 wrong entries in total
+=== seq A:648 M:1508 B:648 A:648
+  A (#1)    host 0x7f2c7e8040c0,    648 MB: ok
+  M (#2)    host 0x7f2bf13db0c0,   1508 MB: ok
+  B (#3)    host 0x7f2bfde040c0,    648 MB: 54263784 WRONG (24922600 zero), entries 0..54263783 (bytes 0..434110272)
+  A (#4)    host 0x7f2bfde040c0,    648 MB: ok
+FAILED: 54263784 wrong entries in total
+=== seq M:1508 A:648
+  M (#1)    host 0x7f8c42ddb0c0,   1508 MB: ok
+  A (#2)    host 0x7f8c4f8040c0,    648 MB: 54263784 WRONG (30967272 zero), entries 0..54263783 (bytes 0..434110272)
+FAILED: 54263784 wrong entries in total
+=== seq A:648 M:1508 M:1508 A:648
+  A (#1)    host 0x7fe20de040c0,    648 MB: ok
+  M (#2)    host 0x7fe1809db0c0,   1508 MB: ok
+  M (#3)    host 0x7fe1809db0c0,   1508 MB: ok
+  A (#4)    host 0x7fe1b3e040c0,    648 MB: 54263784 WRONG (17320424 zero), entries 0..54263783 (bytes 0..434110272)
+FAILED: 54263784 wrong entries in total
+=== seq A:648 M:128 A:648
+  A (#1)    host 0x7f7b02c040c0,    648 MB: ok
+  M (#2)    host 0x7f7b19fed0c0,    128 MB: ok
+  A (#3)    host 0x7f7afb0040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:648 M:256 A:648
+  A (#1)    host 0x7f3bb6a040c0,    648 MB: ok
+  M (#2)    host 0x7f3bbe9db0c0,    256 MB: ok
+  A (#3)    host 0x7f3ba74040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:648 M:512 A:648
+  A (#1)    host 0x7f8d5ac040c0,    648 MB: ok
+  M (#2)    host 0x7f8d443b70c0,    512 MB: ok
+  A (#3)    host 0x7f8d3c2040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:648 M:540 A:648
+  A (#1)    host 0x7fba80e040c0,    648 MB: ok
+  M (#2)    host 0x7fba671030c0,    540 MB: ok
+  A (#3)    host 0x7fba60a040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:648 M:600 A:648
+  A (#1)    host 0x7f3991a040c0,    648 MB: ok
+  M (#2)    host 0x7f39709cb0c0,    600 MB: ok
+  A (#3)    host 0x7f396dc040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:648 M:800 A:648
+  A (#1)    host 0x7f8fe0a040c0,    648 MB: ok
+  M (#2)    host 0x7f8fa7d0f0c0,    800 MB: ok
+  A (#3)    host 0x7f8fb0e040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:648 M:1024 A:648
+  A (#1)    host 0x7fe762c040c0,    648 MB: ok
+  M (#2)    host 0x7fe70f36f0c0,   1024 MB: ok
+  A (#3)    host 0x7fe725a040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:648 M:1508 A:648
+  A (#1)    host 0x7f850ea040c0,    648 MB: ok
+  M (#2)    host 0x7f84815db0c0,   1508 MB: ok
+  A (#3)    host 0x7f84b4a040c0,    648 MB: 54263784 WRONG (17320424 zero), entries 0..54263783 (bytes 0..434110272)
+FAILED: 54263784 wrong entries in total
+=== seq A:648 M:2100 A:648
+  A (#1)    host 0x7f6fcac040c0,    648 MB: ok
+  M (#2)    host 0x7f6ef6f480c0,   2100 MB: ok
+  A (#3)    host 0x7f6f4d8040c0,    648 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:64 M:1508 A:64
+  A (#1)    host 0x7f2ab88f60c0,     64 MB: ok
+  M (#2)    host 0x7f2a087db0c0,   1508 MB: ok
+  A (#3)    host 0x7f2a5e8f60c0,     64 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:128 M:1508 A:128
+  A (#1)    host 0x7f30a43ed0c0,    128 MB: ok
+  M (#2)    host 0x7f2ff7fdb0c0,   1508 MB: ok
+  A (#3)    host 0x7f304a3ed0c0,    128 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:256 M:1508 A:256
+  A (#1)    host 0x7f8a3c9db0c0,    256 MB: ok
+  M (#2)    host 0x7f8997fdb0c0,   1508 MB: ok
+  A (#3)    host 0x7f89e29db0c0,    256 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:400 M:1508 A:400
+  A (#1)    host 0x7fee104870c0,    400 MB: ok
+  M (#2)    host 0x7fed743db0c0,   1508 MB: ok
+  A (#3)    host 0x7fedb64870c0,    400 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:512 M:1508 A:512
+  A (#1)    host 0x7fefe55b70c0,    512 MB: ok
+  M (#2)    host 0x7fef4ffdb0c0,   1508 MB: ok
+  A (#3)    host 0x7fef8b5b70c0,    512 MB: ok
+PASSED: 0 wrong entries in total
+=== seq A:540 M:1508 A:540
+  A (#1)    host 0x7f15af9030c0,    540 MB: ok
+  M (#2)    host 0x7f151bddb0c0,   1508 MB: ok
+  A (#3)    host 0x7f15559030c0,    540 MB: 54263784 WRONG (17582568 zero), entries 0..54263783 (bytes 0..434110272)
+FAILED: 54263784 wrong entries in total
+=== seq A:600 M:1508 A:600
+  A (#1)    host 0x7f90005cb0c0,    600 MB: ok
+  M (#2)    host 0x7f8f703db0c0,   1508 MB: ok
+  A (#3)    host 0x7f8fa65cb0c0,    600 MB: 54263784 WRONG (17582568 zero), entries 0..54263783 (bytes 0..434110272)
+FAILED: 54263784 wrong entries in total
+=== seq A:1000 M:1508 A:1000
+  A (#1)    host 0x7f7d016530c0,   1000 MB: ok
+  M (#2)    host 0x7f7c891db0c0,   1508 MB: ok
+  A (#3)    host 0x7f7ca76530c0,   1000 MB: 54263784 WRONG (22301160 zero), entries 0..54263783 (bytes 0..434110272)
+FAILED: 54263784 wrong entries in total
+=== seq A:648 M:1508 A:648 A:648 A:648
+  A (#1)    host 0x7f74f6c040c0,    648 MB: ok
+  M (#2)    host 0x7f74697db0c0,   1508 MB: ok
+  A (#3)    host 0x7f749cc040c0,    648 MB: 54263784 WRONG (22039016 zero), entries 0..54263783 (bytes 0..434110272)
+  A (#4)    host 0x7f749cc040c0,    648 MB: ok
+  A (#5)    host 0x7f749cc040c0,    648 MB: ok
+FAILED: 54263784 wrong entries in total
+done Mon Dec  7 11:33:35 CET 2026

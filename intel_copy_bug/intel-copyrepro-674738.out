@@ -1,0 +1,129 @@
+=== build, Mon Dec  7 11:29:51 CET 2026
+build exit 0
+=== ./build/copy_repro kokkos 2, Mon Dec  7 11:29:57 CET 2026
+mode kokkos, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 59008672 doubles (648 MB)
+round 0
+  rhs A     host 0x7fa5aac040c0,    648 MB: ok
+  rhs B     host 0x7fa5aac040c0,    648 MB: ok
+  matrix A  host 0x7fa5778290c0,   1508 MB: ok
+  matrix B  host 0x7fa5778290c0,   1508 MB: ok
+  rhs A     host 0x7fa5aac040c0,    648 MB: 54001640 WRONG (23571944 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7fa5aac040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7fa5aac040c0,    648 MB: ok
+  rhs B     host 0x7fa5aac040c0,    648 MB: ok
+  matrix A  host 0x7fa5778290c0,   1508 MB: ok
+  matrix B  host 0x7fa5778290c0,   1508 MB: ok
+  rhs A     host 0x7fa5aac040c0,    648 MB: 54001640 WRONG (18329064 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7fa5aac040c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+=== ./build/copy_repro keep 2, Mon Dec  7 11:30:01 CET 2026
+mode keep, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 44410528 doubles (648 MB)
+round 0
+  rhs A     host 0x7f06986040c0,    648 MB: ok
+  rhs B     host 0x7f06986040c0,    648 MB: ok
+  matrix A  host 0x7f06652290c0,   1508 MB: ok
+  matrix B  host 0x7f060b4520c0,   1508 MB: ok
+  rhs A     host 0x7f05e4a560c0,    648 MB: 54001640 WRONG (54001640 zero), entries 0..54001639 (bytes 0..432013120);
+  rhs B     host 0x7f05e4a560c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f06986040c0,    648 MB: ok
+  rhs B     host 0x7f06986040c0,    648 MB: ok
+  matrix A  host 0x7f06652290c0,   1508 MB: ok
+  matrix B  host 0x7f060b4520c0,   1508 MB: ok
+  rhs A     host 0x7f05e4a560c0,    648 MB: 54001640 WRONG (54001640 zero), entries 0..54001639 (bytes 0..432013120);
+  rhs B     host 0x7f05e4a560c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+=== SYCL_UR_USE_LEVEL_ZERO_V2=0 ./build/copy_repro kokkos 2, Mon Dec  7 11:30:04 CET 2026
+mode kokkos, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 51713664 doubles (648 MB)
+round 0
+  rhs A     host 0x7f1f104040c0,    648 MB: ok
+  rhs B     host 0x7f1f104040c0,    648 MB: ok
+  matrix A  host 0x7f1edd0290c0,   1508 MB: ok
+  matrix B  host 0x7f1edd0290c0,   1508 MB: ok
+  rhs A     host 0x7f1f104040c0,    648 MB: 54001640 WRONG (21736936 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7f1f104040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f1f104040c0,    648 MB: ok
+  rhs B     host 0x7f1f104040c0,    648 MB: ok
+  matrix A  host 0x7f1edd0290c0,   1508 MB: ok
+  matrix B  host 0x7f1edd0290c0,   1508 MB: ok
+  rhs A     host 0x7f1f104040c0,    648 MB: 54001640 WRONG (17542632 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7f1f104040c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+=== SYCL_UR_USE_LEVEL_ZERO_V2=1 ./build/copy_repro kokkos 2, Mon Dec  7 11:30:08 CET 2026
+mode kokkos, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 46984752 doubles (648 MB)
+round 0
+  rhs A     host 0x7ff5c7c040c0,    648 MB: ok
+  rhs B     host 0x7ff5c7c040c0,    648 MB: ok
+  matrix A  host 0x7ff5948290c0,   1508 MB: ok
+  matrix B  host 0x7ff5948290c0,   1508 MB: ok
+  rhs A     host 0x7ff5c7c040c0,    648 MB: 54001640 WRONG (17280488 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7ff5c7c040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7ff5c7c040c0,    648 MB: ok
+  rhs B     host 0x7ff5c7c040c0,    648 MB: ok
+  matrix A  host 0x7ff5948290c0,   1508 MB: ok
+  matrix B  host 0x7ff5948290c0,   1508 MB: ok
+  rhs A     host 0x7ff5c7c040c0,    648 MB: 54001640 WRONG (26193384 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B);
+  rhs B     host 0x7ff5c7c040c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+=== NEOReadDebugKeys=1 EnableHostPtrTracking=0 ./build/copy_repro kokkos 2, Mon Dec  7 11:30:11 CET 2026
+mode kokkos, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 44590768 doubles (648 MB)
+round 0
+  rhs A     host 0x7f96704040c0,    648 MB: ok
+  rhs B     host 0x7f96704040c0,    648 MB: ok
+  matrix A  host 0x7f963d0290c0,   1508 MB: ok
+  matrix B  host 0x7f963d0290c0,   1508 MB: ok
+  rhs A     host 0x7f96704040c0,    648 MB: 54001640 WRONG (17542632 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7f96704040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f96704040c0,    648 MB: ok
+  rhs B     host 0x7f96704040c0,    648 MB: ok
+  matrix A  host 0x7f963d0290c0,   1508 MB: ok
+  matrix B  host 0x7f963d0290c0,   1508 MB: ok
+  rhs A     host 0x7f96704040c0,    648 MB: 54001640 WRONG (42968552 zero), entries 0..54001639 (bytes 0..432013120); [49999954] = buffer 0 element 47359570 (shift -21123072 B);
+  rhs B     host 0x7f96704040c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+=== UR_L0_USE_COPY_ENGINE=0 ./build/copy_repro kokkos 2, Mon Dec  7 11:30:14 CET 2026
+mode kokkos, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 53411936 doubles (648 MB)
+round 0
+  rhs A     host 0x7fc7b46040c0,    648 MB: ok
+  rhs B     host 0x7fc7b46040c0,    648 MB: ok
+  matrix A  host 0x7fc7812290c0,   1508 MB: ok
+  matrix B  host 0x7fc7812290c0,   1508 MB: ok
+  rhs A     host 0x7fc7b46040c0,    648 MB: 54003704 WRONG (42184168 zero), entries 0..59435967 (bytes 0..475487744); [9999990] = buffer 0 element 44321910 (shift 274575360 B);
+  rhs B     host 0x7fc7b46040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7fc7b46040c0,    648 MB: ok
+  rhs B     host 0x7fc7b46040c0,    648 MB: ok
+  matrix A  host 0x7fc7812290c0,   1508 MB: ok
+  matrix B  host 0x7fc7812290c0,   1508 MB: ok
+  rhs A     host 0x7fc7b46040c0,    648 MB: 54001760 WRONG (38252008 zero), entries 0..61227711 (bytes 0..489821696); [9999990] = buffer 0 element 44321910 (shift 274575360 B);
+  rhs B     host 0x7fc7b46040c0,    648 MB: ok
+FAILED: 108005464 wrong entries in total
+exit 0
+=== UR_L0_V2_FORCE_DISABLE_COPY_OFFLOAD=1 ./build/copy_repro kokkos 2, Mon Dec  7 11:30:17 CET 2026
+mode kokkos, 2 rounds, matrix 188460000 doubles (1508 MB), rhs 58943136 doubles (648 MB)
+round 0
+  rhs A     host 0x7f50546040c0,    648 MB: ok
+  rhs B     host 0x7f50546040c0,    648 MB: ok
+  matrix A  host 0x7f50212290c0,   1508 MB: ok
+  matrix B  host 0x7f50212290c0,   1508 MB: ok
+  rhs A     host 0x7f50546040c0,    648 MB: 54001640 WRONG (21999080 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7f50546040c0,    648 MB: ok
+round 1
+  rhs A     host 0x7f50546040c0,    648 MB: ok
+  rhs B     host 0x7f50546040c0,    648 MB: ok
+  matrix A  host 0x7f50212290c0,   1508 MB: ok
+  matrix B  host 0x7f50212290c0,   1508 MB: ok
+  rhs A     host 0x7f50546040c0,    648 MB: 54001640 WRONG (17542632 zero), entries 0..54001639 (bytes 0..432013120); [9999990] = buffer 0 element 44321910 (shift 274575360 B); [19999981] = buffer 0 element 34398957 (shift 115191808 B); [29999972] = buffer 0 element 24476004 (shift -44191744 B);
+  rhs B     host 0x7f50546040c0,    648 MB: ok
+FAILED: 108003280 wrong entries in total
+exit 0
+done Mon Dec  7 11:30:21 CET 2026

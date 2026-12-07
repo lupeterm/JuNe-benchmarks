@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.21)
+project(copyrepro CXX)
+find_package(Kokkos REQUIRED)  # Kokkos_DIR: the Kokkos 5.0.2 build of NeoFOAM's SYCL build (PVC, AOT)
+add_executable(copy_repro copy_repro.cpp)
+target_link_libraries(copy_repro Kokkos::kokkos)

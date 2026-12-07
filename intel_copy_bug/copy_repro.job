@@ -1,0 +1,32 @@
+#!/bin/bash
+#SBATCH --job-name=intel-copyrepro
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:intel:1
+#SBATCH --cpus-per-task=16
+#SBATCH --mem=64G  # the cluster default is 1920M per CPU
+#SBATCH --time=00:30:00
+#SBATCH --output=/storage/home/lupeterm/nobackup/intel/copyrepro/%x-%j.out
+#
+# Standalone reproducer of the wrong rhs host copy of the 300^3 cavity (job 674713): Kokkos and the
+# SYCL runtime only, no NeoN, OpenFOAM or Julia. Same compiler, Kokkos build and runtime environment.
+cd /storage/home/lupeterm/nobackup/intel/copyrepro
+source /storage/home/lupeterm/nobackup/amd/NeoFOAM/benchmarks/june/intel/env_sycl.sh
+export PATH=$oneapi/compiler/2025.3/bin:$PATH
+gcc13=/storage/apps/opt/spack/opt/spack/linux-x86_64_v3/gcc-13.3.0-pc5contataet2iuufjrcsndtp6ub6hpk
+gcc_dir=$gcc13/lib/gcc/x86_64-pc-linux-gnu/13.3.0
+link="--gcc-install-dir=$gcc_dir -Wl,-rpath,$gcc13/lib64 -L$gcc13/lib64"
+echo "=== build, $(date)"
+cmake -S . -B build -G Ninja -DCMAKE_CXX_COMPILER=icpx -DCMAKE_BUILD_TYPE=Release \
+    -DKokkos_DIR=/storage/home/lupeterm/nobackup/amd/NeoFOAM/build/julia-gpu-intel-pvc-sycl/_deps/kokkos-build \
+    "-DCMAKE_CXX_FLAGS=--gcc-install-dir=$gcc_dir -fp-model=precise" "-DCMAKE_EXE_LINKER_FLAGS=$link" > build.log 2>&1 \
+  && cmake --build build >> build.log 2>&1; rc=$?; echo "build exit $rc"; [ $rc -eq 0 ] || { tail -30 build.log; exit 1; }
+run() { echo "=== $*, $(date)"; env "$@" 2>&1 | grep -E "^mode|round|WRONG|ok$|PASSED|FAILED"; echo "exit ${PIPESTATUS[0]}"; }
+seq() { echo "=== seq $*"; ./build/copy_repro seq "$@" 2>&1 | grep -E "^  .*(ok|WRONG)|PASSED|FAILED" | sed 's/; \[.*//'; }
+seq A:648 M:1508 A:648                  # the cavity pattern, reduced
+seq A:648 M:1508 B:648 A:648            # which copy after the matrix fails: the first, or A's?
+seq M:1508 A:648                        # A for the first time after the matrix
+seq A:648 M:1508 M:1508 A:648
+for p in 128 256 512 540 600 800 1024 1508 2100; do seq A:648 M:$p A:648; done   # earlier copy size
+for s in 64 128 256 400 512 540 600 1000; do seq A:$s M:1508 A:$s; done           # later copy size
+seq A:648 M:1508 A:648 A:648 A:648      # does it recover?
+echo "done $(date)"

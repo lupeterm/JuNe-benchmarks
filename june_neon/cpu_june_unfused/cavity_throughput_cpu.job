@@ -1,0 +1,56 @@
+#!/bin/bash
+#SBATCH --job-name=june-cpu
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=64
+#SBATCH --mem=250G  # the cluster default is 1920M per CPU
+#SBATCH --hint=nomultithread
+#SBATCH --sockets-per-node=2
+#SBATCH --time=05:00:00
+#SBATCH --output=/storage/home/lupeterm/NeoFOAM/benchmarks/june/results/%x-%N-%j.out
+#
+# CPU counterpart of cavity_throughput.job: the same cavity test (all NeoN, NeoN fused and JuNe
+# strategies, three timed assemblies each) with the OpenMP build, once per thread count. 64 physical
+# cores without hyperthreads are allocated; Kokkos' OpenMP threads and JuNe's Julia threads are
+# both pinned to the allocated cores. Submit with
+#   sbatch --nodelist=gpu-nvidia-h200-2 benchmarks/june/cavity_throughput_cpu.job
+# THREADS="64 32" CASES="100 200" sbatch ... restricts the sweep.
+
+CASES_DIR=${CASES_DIR:-/storage/home/lupeterm/nobackup/julia/view/base/mesh}
+CASES=${CASES:-$(ls "$CASES_DIR" | sort -n | tr '\n' ' ')}
+THREADS=${THREADS:-"64 32 16 8 4 2 1"}
+
+cd /storage/home/lupeterm/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+case "$(hostname -s)" in
+    gpu-nvidia-h100) node=h100 ;;
+    gpu-nvidia-h200-*) node=h200 ;;
+    *) node=$(hostname -s) ;;
+esac
+
+./xbuild.sh cpu
+bin="build/julia-$(hostname -s)-cpu/bin/tests/cavity"
+
+# the allocated cores, to tell afterwards how they were spread over the sockets
+{ lscpu | grep -E "Model name|Socket|Core|Thread|NUMA node"; echo "allocated CPUs: $(taskset -cp $$ | cut -d: -f2)"; } \
+    | tee "benchmarks/june/results/$node-cpu.txt"
+
+# Kokkos' OpenMP threads stay unbound: OMP_PROC_BIND would also bind the main thread to one CPU,
+# and JuNe's pinthreads(:affinitymask) then pins every Julia thread onto that CPU. They also must
+# not spin after a kernel (LLVM OpenMP spins 200 ms by default): the reset of the system runs on
+# Kokkos right before every JuNe assembly, and the spinning threads would compete with Julia's.
+export OMP_WAIT_POLICY=passive KMP_BLOCKTIME=0
+
+for t in $THREADS; do
+    out="benchmarks/june/results/$node-cpu-$t${RESULTS_SUFFIX:-}"
+    mkdir -p "$out"
+    export OMP_NUM_THREADS=$t JULIA_NUM_THREADS=$t
+    for n in $CASES; do
+        case_dir="$CASES_DIR/$n/case"
+        [ -f "$case_dir/constant/polyMesh/owner" ] || { echo "skip $n: no mesh"; continue; }
+        echo "=== $n^3 cells, $t threads on $node, $(date)"
+        (cd "$case_dir" && "$OLDPWD/$bin") > "$out/cavity_$n.log" 2>&1 || echo "case $n with $t threads failed, see $out/cavity_$n.log"
+        grep -E "^(cells|nnz|Assembly time)" "$out/cavity_$n.log" | tail -30
+    done
+done
+echo "done $(date)"

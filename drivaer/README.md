@@ -16,3 +16,8 @@ Challenge (460,041,233 non-zeros), every NeoN, fused NeoN and JuNe strategy on o
   strategy's matrix and rhs equal the JuNe batched reference.
 - Throughput: nnz * 8 bytes / median time. `python3 ../plot_integration.py drivaer` (from the repository
   root: `python3 plot_integration.py drivaer`) -> drivaer.csv, drivaer_h200.pdf.
+- icoFoam reference: OpenFOAM's assembly of the same equation on the same case, 64 MPI ranks of the H200
+  node's CPUs (2x AMD EPYC 9555), one rank per physical core, 32 per socket (`--report-bindings` in
+  h200-icofoam-64/icofoam.log): ../icofoam/drivaer_icofoam.job, job 677339 on gpu-nvidia-h200-2.
+  Five assemblies, the slowest rank per run, the first dropped: median 401.6 ms, 9.2 GB/s, drawn as
+  the dashed line.

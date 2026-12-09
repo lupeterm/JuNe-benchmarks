@@ -1,0 +1,433 @@
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 0 bound to package[0][core:0]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 2 bound to package[0][core:2]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 1 bound to package[0][core:1]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 6 bound to package[0][core:6]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 4 bound to package[0][core:4]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 3 bound to package[0][core:3]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 7 bound to package[0][core:7]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 5 bound to package[0][core:5]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 8 bound to package[0][core:8]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 9 bound to package[0][core:9]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 10 bound to package[0][core:10]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 12 bound to package[0][core:12]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 11 bound to package[0][core:11]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 13 bound to package[0][core:13]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 14 bound to package[0][core:14]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 15 bound to package[0][core:15]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 16 bound to package[0][core:16]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 17 bound to package[0][core:17]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 18 bound to package[0][core:18]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 19 bound to package[0][core:19]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 20 bound to package[0][core:20]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 22 bound to package[0][core:22]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 21 bound to package[0][core:21]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 24 bound to package[0][core:24]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 23 bound to package[0][core:23]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 25 bound to package[0][core:25]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 26 bound to package[0][core:26]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 27 bound to package[0][core:27]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 28 bound to package[0][core:28]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 29 bound to package[0][core:29]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 30 bound to package[0][core:30]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 31 bound to package[0][core:31]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 32 bound to package[1][core:64]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 34 bound to package[1][core:66]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 33 bound to package[1][core:65]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 35 bound to package[1][core:67]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 36 bound to package[1][core:68]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 38 bound to package[1][core:70]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 37 bound to package[1][core:69]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 39 bound to package[1][core:71]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 40 bound to package[1][core:72]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 41 bound to package[1][core:73]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 42 bound to package[1][core:74]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 43 bound to package[1][core:75]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 44 bound to package[1][core:76]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 46 bound to package[1][core:78]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 45 bound to package[1][core:77]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 47 bound to package[1][core:79]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 48 bound to package[1][core:80]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 49 bound to package[1][core:81]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 51 bound to package[1][core:83]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 50 bound to package[1][core:82]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 52 bound to package[1][core:84]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 54 bound to package[1][core:86]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 55 bound to package[1][core:87]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 53 bound to package[1][core:85]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 56 bound to package[1][core:88]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 57 bound to package[1][core:89]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 59 bound to package[1][core:91]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 60 bound to package[1][core:92]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 58 bound to package[1][core:90]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 62 bound to package[1][core:94]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 61 bound to package[1][core:93]
+[gpu-nvidia-h200-2.int.coma-cluster.de:867454] Rank 63 bound to package[1][core:95]
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : v2412 OPENFOAM=2412 version=v2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : icoFoamMomentumAssembly -case /storage/home/lupeterm/nobackup/driveAerLukas/occDrivAerStaticMesh -parallel
+Date   : Dec 09 2026
+Time   : 08:12:59
+Host   : gpu-nvidia-h200-2.int.coma-cluster.de
+PID    : 867465
+I/O    : uncollated
+Case   : /storage/home/lupeterm/nobackup/driveAerLukas/occDrivAerStaticMesh
+nProcs : 64
+Hosts  :
+(
+    (gpu-nvidia-h200-2.int.coma-cluster.de 64)
+)
+Pstream initialized with:
+    floatTransfer      : false
+    maxCommsSize       : 0
+    nProcsSimpleSum    : 0
+    nonBlockingExchange: 0 (tuning: 0)
+    exchange algorithm : 0
+    commsType          : nonBlocking
+    polling iterations : 0
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Reading transportProperties
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+cells: 65334765
+momentum: ddt(U) + div(phi,U) - laplacian(nu,U), 5 runs
+Momentum 0 0.5495485919999999
+Momentum 0 0.549551246
+Momentum 0 0.54954713
+Momentum 0 0.549555371
+Momentum 0 0.549549844
+Momentum 0 0.549544406
+Momentum 0 0.5495594070000001
+Momentum 0 0.54954714
+Momentum 0 0.549555461
+Momentum 0 0.549547771
+Momentum 0 0.549552748
+Momentum 0 0.549552037
+Momentum 0 0.549547971
+Momentum 0 0.549551696
+Momentum 0 0.549547941
+Momentum 0 0.549546299
+Momentum 0 0.54954673
+Momentum 0 0.54955482
+Momentum 0 0.549547741
+Momentum 0 0.549549564
+Momentum 0 0.549555341
+Momentum 0 0.5495463390000001
+Momentum 0 0.5495503349999999
+Momentum 0 0.549566336
+Momentum 0 0.549558195
+Momentum 0 0.549552478
+Momentum 0 0.549550424
+Momentum 0 0.549551196
+Momentum 0 0.549541753
+Momentum 0 0.549546579
+Momentum 0 0.549557675
+Momentum 0 0.549555642
+Momentum 0 0.549547401
+Momentum 0 0.549550085
+Momentum 0 0.5495529179999999
+Momentum 0 0.549554721
+Momentum 0 0.549555682
+Momentum 0 0.549551536
+Momentum 0 0.5495544999999999
+Momentum 0 0.549558886
+Momentum 0 0.549557955
+Momentum 0 0.549555732
+Momentum 0 0.549554109
+Momentum 0 0.54955458
+Momentum 0 0.549552568
+Momentum 0 0.549559076
+Momentum 0 0.549545929
+Momentum 0 0.54956161
+Momentum 0 0.549546129
+Momentum 0 0.549546189
+Momentum 0 0.549558226
+Momentum 0 0.54954727
+Momentum 0 0.549543996
+Momentum 0 0.549548302
+Momentum 0 0.549547671
+Momentum 0 0.549557685
+Momentum 0 0.549566166
+Momentum 0 0.549550165
+Momentum 0 0.54955368
+Momentum 0 0.549549183
+Momentum 0 0.5495492239999999
+Momentum 0 0.549566417
+Momentum 0 0.549550104
+Momentum 0 0.5495548099999999
+Momentum 1 0.39513225
+Momentum 1 0.395133041
+Momentum 1 0.395133401
+Momentum 1 0.395131719
+Momentum 1 0.395133912
+Momentum 1 0.39513279
+Momentum 1 0.395133662
+Momentum 1 0.39513237
+Momentum 1 0.39513265
+Momentum 1 0.395133782
+Momentum 1 0.395133342
+Momentum 1 0.395132941
+Momentum 1 0.395134843
+Momentum 1 0.395133772
+Momentum 1 0.395132009
+Momentum 1 0.395133621
+Momentum 1 0.395133382
+Momentum 1 0.395133751
+Momentum 1 0.395132881
+Momentum 1 0.395132129
+Momentum 1 0.395133021
+Momentum 1 0.395133381
+Momentum 1 0.395133391
+Momentum 1 0.39515408
+Momentum 1 0.395156452
+Momentum 1 0.39513284
+Momentum 1 0.395134794
+Momentum 1 0.395157434
+Momentum 1 0.395156793
+Momentum 1 0.395152988
+Momentum 1 0.395153048
+Momentum 1 0.3951326
+Momentum 1 0.395133932
+Momentum 1 0.395133782
+Momentum 1 0.395155942
+Momentum 1 0.39513286
+Momentum 1 0.395152898
+Momentum 1 0.395134493
+Momentum 1 0.395155792
+Momentum 1 0.395150725
+Momentum 1 0.395152097
+Momentum 1 0.395156724
+Momentum 1 0.395131849
+Momentum 1 0.395155462
+Momentum 1 0.395156903
+Momentum 1 0.395155412
+Momentum 1 0.39515405
+Momentum 1 0.395153018
+Momentum 1 0.39515432
+Momentum 1 0.395151085
+Momentum 1 0.395157484
+Momentum 1 0.3951544
+Momentum 1 0.395153429
+Momentum 1 0.395157465
+Momentum 1 0.395158306
+Momentum 1 0.39515435
+Momentum 1 0.395156883
+Momentum 1 0.395134233
+Momentum 1 0.395156983
+Momentum 1 0.395155291
+Momentum 1 0.3951544
+Momentum 1 0.395164634
+Momentum 1 0.395164614
+Momentum 1 0.395158666
+Momentum 2 0.401122991
+Momentum 2 0.401125175
+Momentum 2 0.401125706
+Momentum 2 0.401125595
+Momentum 2 0.401123342
+Momentum 2 0.401123863
+Momentum 2 0.401125706
+Momentum 2 0.401126707
+Momentum 2 0.401123332
+Momentum 2 0.40112201
+Momentum 2 0.401120979
+Momentum 2 0.401122872
+Momentum 2 0.401124593
+Momentum 2 0.401120958
+Momentum 2 0.401120057
+Momentum 2 0.401122061
+Momentum 2 0.401121229
+Momentum 2 0.401122751
+Momentum 2 0.401133947
+Momentum 2 0.401121059
+Momentum 2 0.401119587
+Momentum 2 0.401135469
+Momentum 2 0.401133996
+Momentum 2 0.401124274
+Momentum 2 0.401144351
+Momentum 2 0.401121129
+Momentum 2 0.401124644
+Momentum 2 0.401122991
+Momentum 2 0.401126236
+Momentum 2 0.40114404
+Momentum 2 0.40112217
+Momentum 2 0.401132425
+Momentum 2 0.40112164
+Momentum 2 0.401120719
+Momentum 2 0.401119707
+Momentum 2 0.401132304
+Momentum 2 0.401132795
+Momentum 2 0.401140966
+Momentum 2 0.401140426
+Momentum 2 0.401142619
+Momentum 2 0.401123282
+Momentum 2 0.401119768
+Momentum 2 0.401133746
+Momentum 2 0.401134257
+Momentum 2 0.401141637
+Momentum 2 0.401133627
+Momentum 2 0.401126477
+Momentum 2 0.401140245
+Momentum 2 0.401141788
+Momentum 2 0.401135118
+Momentum 2 0.401142989
+Momentum 2 0.401132715
+Momentum 2 0.401134407
+Momentum 2 0.401134908
+Momentum 2 0.401133776
+Momentum 2 0.401133015
+Momentum 2 0.401133396
+Momentum 2 0.401146033
+Momentum 2 0.401146223
+Momentum 2 0.401141747
+Momentum 2 0.401141697
+Momentum 2 0.401141206
+Momentum 2 0.401170557
+Momentum 2 0.401171148
+Momentum 3 0.408251026
+Momentum 3 0.408251486
+Momentum 3 0.408254281
+Momentum 3 0.408251396
+Momentum 3 0.408251867
+Momentum 3 0.408251817
+Momentum 3 0.408251076
+Momentum 3 0.408251757
+Momentum 3 0.408254481
+Momentum 3 0.408251086
+Momentum 3 0.408251156
+Momentum 3 0.408251346
+Momentum 3 0.408251146
+Momentum 3 0.408254591
+Momentum 3 0.408251176
+Momentum 3 0.408252248
+Momentum 3 0.408284362
+Momentum 3 0.408284963
+Momentum 3 0.408284061
+Momentum 3 0.408286305
+Momentum 3 0.408285583
+Momentum 3 0.408253219
+Momentum 3 0.408284431
+Momentum 3 0.408285304
+Momentum 3 0.408288027
+Momentum 3 0.408252308
+Momentum 3 0.408253119
+Momentum 3 0.408252348
+Momentum 3 0.408286515
+Momentum 3 0.408252398
+Momentum 3 0.408285794
+Momentum 3 0.408284242
+Momentum 3 0.408254361
+Momentum 3 0.40825388
+Momentum 3 0.408286365
+Momentum 3 0.408284752
+Momentum 3 0.408286114
+Momentum 3 0.408284943
+Momentum 3 0.408288297
+Momentum 3 0.408285173
+Momentum 3 0.408288157
+Momentum 3 0.408291972
+Momentum 3 0.408283861
+Momentum 3 0.408251006
+Momentum 3 0.408285263
+Momentum 3 0.408286225
+Momentum 3 0.408284472
+Momentum 3 0.408284402
+Momentum 3 0.408285033
+Momentum 3 0.408251367
+Momentum 3 0.408252278
+Momentum 3 0.408284081
+Momentum 3 0.408286925
+Momentum 3 0.408290911
+Momentum 3 0.408253369
+Momentum 3 0.40825435
+Momentum 3 0.408286395
+Momentum 3 0.408284021
+Momentum 3 0.408251186
+Momentum 3 0.408251407
+Momentum 3 0.408284903
+Momentum 3 0.408252488
+Momentum 3 0.408251497
+Momentum 3 0.408286535
+Momentum 4 0.401892188
+Momentum 4 0.401890095
+Momentum 4 0.401892578
+Momentum 4 0.401893059
+Momentum 4 0.401891147
+Momentum 4 0.401891617
+Momentum 4 0.401894291
+Momentum 4 0.401890275
+Momentum 4 0.401891728
+Momentum 4 0.401890225
+Momentum 4 0.40189388
+Momentum 4 0.40189339
+Momentum 4 0.401892599
+Momentum 4 0.401892759
+Momentum 4 0.40189367
+Momentum 4 0.401896024
+Momentum 4 0.401894932
+Momentum 4 0.40189354
+Momentum 4 0.401894932
+Momentum 4 0.401921488
+Momentum 4 0.401894502
+Momentum 4 0.401921027
+Momentum 4 0.401892709
+Momentum 4 0.401892569
+Momentum 4 0.401890116
+Momentum 4 0.401921459
+Momentum 4 0.401923601
+Momentum 4 0.401923101
+Momentum 4 0.401892058
+Momentum 4 0.401925113
+Momentum 4 0.40192283
+Momentum 4 0.401923871
+Momentum 4 0.401922059
+Momentum 4 0.40189295
+Momentum 4 0.401921028
+Momentum 4 0.401922089
+Momentum 4 0.401922851
+Momentum 4 0.401924552
+Momentum 4 0.401923451
+Momentum 4 0.401924072
+Momentum 4 0.401890536
+Momentum 4 0.401923161
+Momentum 4 0.401924643
+Momentum 4 0.40192256
+Momentum 4 0.401923231
+Momentum 4 0.401925043
+Momentum 4 0.401890116
+Momentum 4 0.40192282
+Momentum 4 0.401923311
+Momentum 4 0.401922189
+Momentum 4 0.401922229
+Momentum 4 0.401922079
+Momentum 4 0.401921609
+Momentum 4 0.401921879
+Momentum 4 0.401889845
+Momentum 4 0.401921709
+Momentum 4 0.401890576
+Momentum 4 0.401891307
+Momentum 4 0.40189339
+Momentum 4 0.401923532
+Momentum 4 0.40189318
+Momentum 4 0.401928538
+Momentum 4 0.40192296
+Momentum 4 0.401922831
+Finalising parallel run

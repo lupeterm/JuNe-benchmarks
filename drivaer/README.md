@@ -21,3 +21,14 @@ Challenge (460,041,233 non-zeros), every NeoN, fused NeoN and JuNe strategy on o
   h200-icofoam-64/icofoam.log): ../icofoam/drivaer_icofoam.job, job 677339 on gpu-nvidia-h200-2.
   Five assemblies, the slowest rank per run, the first dropped: median 401.6 ms, 9.2 GB/s, drawn as
   the dashed line.
+- JuNe unfused: h200/drivaer_june_unfused.log, job 677712 on gpu-nvidia-h200-3 (JuNe.jl 592bf0f), the
+  three operators assembled one after another into the same system, against the same run's fused
+  JuNe (CAVITY_ONLY="JuNe unfused,JuNe face-based,JuNe cell-based,JuNe batched KA"); batched with the
+  KernelAbstractions kernels on both sides, since the CUDA.jl batched kernels cannot assemble one
+  operator after another. All checks passed. Median of four, not in drivaer.csv or the figure:
+
+  | strategy   | JuNe fused         | JuNe unfused       | unfused / fused |
+  |------------|--------------------|--------------------|-----------------|
+  | face-based | 18.2 ms, 203 GB/s  | 28.3 ms, 130 GB/s  | 1.56            |
+  | cell-based | 33.5 ms, 110 GB/s  | 44.2 ms, 83 GB/s   | 1.32            |
+  | batched KA | 39.8 ms, 92 GB/s   | 70.6 ms, 52 GB/s   | 1.77            |

@@ -1,0 +1,39 @@
+=== cpu: full build at -j32, Wed Dec  9 10:48:59 CET 2026
+cpu full build: 162 s wall
+group              objects     cpu_s  share frontend_s backend_s max_mem_mb
+Ginkgo                 291      1044  39.6%        348       693        813
+NeoFOAM tests           43       798  30.3%        388       411       1233
+NeoFOAM lib             23       315  11.9%        174       140       1070
+NeoN other              62       204   7.7%        118        84        504
+NeoFOAM examples         4        94   3.5%         40        53       1161
+other                  227        60   2.3%         34        12        160
+Umpire                  48        56   2.1%         28        27        228
+NeoN assembly            7        50   1.9%         22        28        527
+Kokkos                  22        18   0.7%         12         5        222
+all                    727      2638
+=== cpu: NeoN library, one object at a time, Wed Dec  9 10:51:48 CET 2026
+cpu serial NeoN build: 249 s wall
+group              objects     cpu_s  share frontend_s backend_s max_mem_mb
+NeoN other              62       194  80.4%        112        80        506
+NeoN assembly            7        47  19.6%         21        26        528
+all                     69       241
+=== gpu: full build at -j32, Wed Dec  9 10:55:58 CET 2026
+gpu full build: 231 s wall
+group              objects     cpu_s  share frontend_s backend_s max_mem_mb
+Ginkgo                 387      1927  41.4%        575       582        829
+NeoFOAM tests           43      1308  28.1%        456       420       1372
+NeoFOAM lib             23       559  12.0%        210       153       1210
+NeoN other              62       445   9.6%        176       100        617
+NeoFOAM examples         4       147   3.2%         48        55       1312
+NeoN assembly            7        96   2.1%         32        34        648
+Umpire                  56        72   1.6%         35        37        246
+other                  227        60   1.3%         34        12        162
+Kokkos                  23        45   1.0%         20         6        271
+all                    832      4659
+=== gpu: NeoN library, one object at a time, Wed Dec  9 10:59:56 CET 2026
+gpu serial NeoN build: 525 s wall
+group              objects     cpu_s  share frontend_s backend_s max_mem_mb
+NeoN other              62       423  82.3%        167        94        618
+NeoN assembly            7        91  17.7%         30        32        647
+all                     69       514
+done Wed Dec  9 11:08:43 CET 2026

@@ -1,0 +1,728 @@
+object,group,wall_s,cpu_s,maxrss_mb,traces,ExecuteCompiler_s,Frontend_s,Source_s,PerformPendingInstantiations_s,InstantiateFunction_s,InstantiateClass_s,Backend_s,OptModule_s,CodeGenPasses_s
+NeoN/src/CMakeFiles/NeoN.dir/core/backendInfo.cpp.o,NeoN other,0.838,0.8280000000000001,172.0,1,0.824178,0.782357,0.694884,0.083839,0.138225,0.178519,0.03011,0.006017,0.006028
+NeoN/src/CMakeFiles/NeoN.dir/core/database/collection.cpp.o,NeoN other,0.939,0.929,194.0,1,0.925103,0.876883,0.786267,0.086171,0.154678,0.200042,0.03489,0.007835,0.007847
+NeoN/src/CMakeFiles/NeoN.dir/core/database/database.cpp.o,NeoN other,1.026,1.015,194.0,1,1.011274,0.911114,0.798999,0.101959,0.170179,0.21283,0.086983,0.021292,0.021308
+NeoN/src/CMakeFiles/NeoN.dir/core/database/document.cpp.o,NeoN other,0.445,0.436,131.96484375,1,0.430447,0.312747,0.274314,0.026363,0.041853,0.074441,0.109511,0.03297,0.032994
+NeoN/src/CMakeFiles/NeoN.dir/core/database/fieldCollection.cpp.o,NeoN other,1.778,1.76,258.0,1,1.759967,1.506648,1.176049,0.309708,0.436608,0.294072,0.234956,0.07398,0.074035
+NeoN/src/CMakeFiles/NeoN.dir/core/database/oldTimeCollection.cpp.o,NeoN other,2.768,2.741,296.0,1,2.744903,1.85225,1.299113,0.486369,0.631409,0.466331,0.867912,0.309327,0.309535
+NeoN/src/CMakeFiles/NeoN.dir/core/demangle.cpp.o,NeoN other,0.219,0.214,116.0,1,0.20824,0.190109,0.174479,0.013024,0.023937,0.03719,0.01341,0.002733,0.002744
+NeoN/src/CMakeFiles/NeoN.dir/core/dictionary.cpp.o,NeoN other,0.621,0.614,136.0,1,0.607989,0.398837,0.313928,0.037107,0.058812,0.092829,0.201242,0.068161,0.068209
+NeoN/src/CMakeFiles/NeoN.dir/core/logging.cpp.o,NeoN other,2.692,2.67,214.0,1,2.676232,1.132975,0.836241,0.240714,0.313118,0.20531,1.52791,0.53822,0.538455
+NeoN/src/CMakeFiles/NeoN.dir/core/memory/kokkos.cpp.o,NeoN other,0.906,0.896,176.0,1,0.890683,0.79769,0.703175,0.08498,0.140653,0.178469,0.080475,0.01819,0.018205
+NeoN/src/CMakeFiles/NeoN.dir/core/memory/umpire.cpp.o,NeoN other,3.018,2.991,252.0,1,2.999388,1.473014,0.962543,0.450085,0.537988,0.367152,1.506757,0.500428,0.500627
+NeoN/src/CMakeFiles/NeoN.dir/core/mpi/halfDuplexCommBuffer.cpp.o,NeoN other,1.031,1.018,200.0,1,1.017747,0.950791,0.844734,0.099682,0.156214,0.182303,0.053247,0.013688,0.013701
+NeoN/src/CMakeFiles/NeoN.dir/core/primitives/symmTensor.cpp.o,NeoN other,0.996,0.9860000000000001,194.0,1,0.979097,0.931357,0.842416,0.083525,0.137448,0.180417,0.034496,0.006845,0.006859
+NeoN/src/CMakeFiles/NeoN.dir/core/primitives/tensor.cpp.o,NeoN other,1.001,0.99,196.0,1,0.986042,0.939215,0.849104,0.084707,0.139416,0.183,0.033165,0.006796,0.006809
+NeoN/src/CMakeFiles/NeoN.dir/core/primitives/vec3.cpp.o,NeoN other,1.007,0.992,194.0,1,0.990194,0.943488,0.853413,0.085234,0.140365,0.184461,0.032421,0.005625,0.005638
+NeoN/src/CMakeFiles/NeoN.dir/core/time.cpp.o,NeoN other,0.849,0.8400000000000001,174.0,1,0.832517,0.783921,0.696614,0.082393,0.134802,0.177649,0.036641,0.005931,0.005942
+NeoN/src/CMakeFiles/NeoN.dir/core/tokenList.cpp.o,NeoN other,0.921,0.909,178.0,1,0.907282,0.811309,0.709616,0.09222,0.146913,0.182399,0.082852,0.019057,0.019077
+NeoN/src/CMakeFiles/NeoN.dir/core/vector/vector.cpp.o,NeoN other,6.743,6.697,414.12109375,1,6.712932,3.135181,1.073962,1.170495,1.951016,0.982507,3.542751,1.086523,1.087427
+NeoN/src/CMakeFiles/NeoN.dir/core/vector/vectorFreeFunctions.cpp.o,NeoN other,6.451,6.4,314.0,1,6.420285,2.217229,1.076215,0.836895,1.089868,0.561276,4.177152,1.74414,1.745904
+NeoN/src/CMakeFiles/NeoN.dir/dsl/coeff.cpp.o,NeoN other,1.637,1.6199999999999999,238.0,1,1.619993,1.390896,1.072065,0.280678,0.404146,0.26655,0.212745,0.058118,0.058153
+NeoN/src/CMakeFiles/NeoN.dir/dsl/explicit.cpp.o,NeoN other,6.324,6.272,454.17578125,1,6.297493,3.186007,1.68513,1.276614,1.708476,1.146945,3.071061,1.067307,1.068343
+NeoN/src/CMakeFiles/NeoN.dir/dsl/spatialOperator.cpp.o,NeoN other,1.516,1.5010000000000001,242.0,1,1.498334,1.43242,1.146986,0.269037,0.394792,0.298005,0.048347,0.012248,0.012261
+NeoN/src/CMakeFiles/NeoN.dir/dsl/temporalOperator.cpp.o,NeoN other,1.739,1.719,274.0,1,1.722951,1.663067,1.309384,0.343256,0.476552,0.405797,0.040125,0.009446,0.009458
+NeoN/src/CMakeFiles/NeoN.dir/executor/CPUExecutor.cpp.o,NeoN other,1.201,1.1889999999999998,204.0,1,1.183819,1.107898,0.84389,0.251539,0.325834,0.212971,0.061342,0.012995,0.013013
+NeoN/src/CMakeFiles/NeoN.dir/executor/GPUExecutor.cpp.o,NeoN other,1.205,1.193,202.0,1,1.186158,1.110002,0.841247,0.256178,0.330395,0.214462,0.061575,0.01295,0.012968
+NeoN/src/CMakeFiles/NeoN.dir/executor/serialExecutor.cpp.o,NeoN other,1.202,1.1909999999999998,204.0,1,1.186455,1.112651,0.846208,0.253981,0.328407,0.213658,0.059912,0.012565,0.012582
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/auxiliary/coNum.cpp.o,NeoN other,6.504,6.454,444.4609375,1,6.476874,3.075418,1.561054,1.272492,1.7197,1.079755,3.359379,1.115437,1.116633
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/boundary.cpp.o,NeoN other,5.937,5.891,434.44921875,1,5.910957,2.977573,1.576674,1.20116,1.63414,1.037553,2.892625,0.999127,1.000207
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/boundaryContext.cpp.o,NeoN other,1.892,1.873,278.0,1,1.873035,1.69675,1.238945,0.434482,0.566903,0.430834,0.154846,0.041727,0.041753
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/surface/processor.cpp.o,NeoN other,2.204,2.1839999999999997,276.0,1,2.185262,1.680303,1.147043,0.432003,0.610245,0.404264,0.482966,0.139687,0.139792
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/volume/processor.cpp.o,NeoN other,2.848,2.824,306.0,1,2.824323,1.896638,1.151901,0.554448,0.794123,0.52078,0.902588,0.271306,0.271478
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/faceNormalGradient/corrected.cpp.o,NeoN other,7.4,7.346,495.171875,1,7.372241,3.540906,1.712439,1.487203,2.014989,1.275593,3.785715,1.308783,1.310259
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/faceNormalGradient/limitedCorrected.cpp.o,NeoN other,7.344,7.292,494.359375,1,7.313664,3.53046,1.703182,1.486477,2.019755,1.279731,3.736565,1.265389,1.266912
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/faceNormalGradient/uncorrected.cpp.o,NeoN other,6.862,6.8180000000000005,467.765625,1,6.830683,3.302169,1.635977,1.401341,1.877633,1.202661,3.484569,1.201378,1.202729
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/fields/volumeField.cpp.o,NeoN other,2.768,2.7430000000000003,304.0,1,2.749963,1.869504,1.233087,0.53538,0.70655,0.498263,0.856362,0.309531,0.309713
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/limitedLinear.cpp.o,NeoN other,7.724,7.669,489.1640625,1,7.694196,3.495559,1.716808,1.483737,1.96868,1.260313,4.153236,1.393484,1.395105
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/linear.cpp.o,NeoN other,7.568,7.513,485.93359375,1,7.534721,3.406009,1.609968,1.440612,1.990392,1.22144,4.080373,1.456008,1.458578
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/linearUpwind.cpp.o,NeoN other,7.958,7.896999999999999,503.0,1,7.929338,3.564655,1.695878,1.586355,2.049054,1.302948,4.317614,1.511053,1.512815
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/upwind.cpp.o,NeoN other,7.108,7.057,471.59375,1,7.080307,3.315501,1.619803,1.421323,1.891689,1.173073,3.719757,1.286683,1.288155
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/boundedDiv.cpp.o,NeoN assembly,7.74,7.687,481.09375,1,7.700519,3.412283,1.666133,1.476255,1.907268,1.20367,4.241965,1.378681,1.381461
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/cellLimitedGrad.cpp.o,NeoN other,7.691,7.638,475.13671875,1,7.658749,3.407578,1.691741,1.424967,1.86093,1.168047,4.206518,1.367062,1.368652
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/ddtOperator.cpp.o,NeoN assembly,4.777,4.74,322.0,1,4.751097,2.057959,1.362316,0.483775,0.737702,0.524989,2.663459,0.978197,0.978731
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenDdtDivLaplacian.cpp.o,NeoN assembly,7.077,7.028,473.84765625,1,7.048859,3.411816,1.730049,1.410589,1.870741,1.223815,3.59229,1.189042,1.190456
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenDiv.cpp.o,NeoN assembly,9.729,9.661000000000001,521.89453125,1,9.686484,3.784604,1.679931,1.695068,2.193935,1.310158,5.821277,2.081843,2.085669
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenDivLaplacian.cpp.o,NeoN assembly,8.917,8.852,497.1015625,1,8.884319,3.762235,1.697723,1.736193,2.204397,1.348334,5.052707,1.604574,1.606275
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenGrad.cpp.o,NeoN other,8.295,8.238,504.11328125,1,8.262154,3.619242,1.704307,1.572346,2.049887,1.292623,4.594883,1.50318,1.504861
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenLaplacian.cpp.o,NeoN assembly,9.475,9.404,526.8359375,1,9.442648,3.799665,1.654855,1.764264,2.246386,1.359149,5.593899,2.005184,2.007456
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/reconstruct.cpp.o,NeoN other,6.351,6.308,432.80078125,1,6.324115,3.059246,1.610687,1.234048,1.657406,1.072951,3.22409,1.10614,1.107206
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/sourceTerm.cpp.o,NeoN assembly,2.416,2.3930000000000002,292.0,1,2.39674,1.817839,1.327854,0.385818,0.596,0.473849,0.555979,0.204548,0.204661
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/surfaceIntegrate.cpp.o,NeoN other,2.289,2.27,282.0,1,2.26778,1.714254,1.225503,0.38967,0.590067,0.399588,0.532019,0.185271,0.185376
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/stencil/basicGeometryScheme.cpp.o,NeoN other,2.634,2.612,289.37109375,1,2.612849,1.781664,1.210056,0.408476,0.59627,0.43983,0.809132,0.194359,0.19446
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/stencil/cellToFaceStencil.cpp.o,NeoN other,1.848,1.831,248.0,1,1.827362,1.45809,1.092741,0.318965,0.455385,0.299218,0.351195,0.106794,0.106864
+NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/stencil/geometryScheme.cpp.o,NeoN other,6.489,6.44,445.16015625,1,6.462345,3.123975,1.622275,1.250251,1.721094,1.106544,3.295671,1.118282,1.119394
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/cooSparsityPattern.cpp.o,NeoN other,1.615,1.599,248.0,1,1.596466,1.435702,1.104671,0.278151,0.437256,0.299262,0.143509,0.048917,0.048953
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/csrSparsityPattern.cpp.o,NeoN other,1.615,1.5979999999999999,242.0,1,1.597977,1.446426,1.093309,0.290417,0.459454,0.293078,0.133952,0.042967,0.043004
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/faceToMatrixAddress.cpp.o,NeoN other,2.964,2.94,284.0,1,2.943919,1.814161,1.142665,0.527277,0.706456,0.434872,1.108435,0.36166,0.361908
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/ginkgo/ginkgo.cpp.o,NeoN other,7.042,6.986,503.01953125,1,7.010736,3.725569,2.111166,1.366618,1.648025,1.229638,3.238074,1.155819,1.156861
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/ginkgo/ginkgoDistributed.cpp.o,NeoN other,5.549,5.507000000000001,502.72265625,1,5.519058,3.658605,2.06967,1.329782,1.651646,1.270095,1.812237,0.659888,0.660344
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/ginkgo/ginkgoL1Stop.cpp.o,NeoN other,4.866,4.8229999999999995,472.484375,1,4.839111,3.453248,2.11152,1.23228,1.486815,1.164471,1.342641,0.424833,0.425087
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/matrix.cpp.o,NeoN other,3.119,3.091,286.0,1,3.0994,1.804069,1.141709,0.414488,0.679286,0.448375,1.273188,0.42218,0.422449
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/meshIterationStrategies.cpp.o,NeoN other,1.985,1.9669999999999999,258.0,1,1.964355,1.540039,1.125198,0.314733,0.496063,0.348323,0.4054,0.111262,0.111339
+NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/utilities.cpp.o,NeoN other,2.124,2.1029999999999998,260.0,1,2.106227,1.545788,1.105426,0.328702,0.486173,0.348524,0.541563,0.155256,0.155331
+NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/boundaryMesh.cpp.o,NeoN other,1.593,1.578,236.0,1,1.576095,1.337083,1.032303,0.285195,0.402075,0.249221,0.222314,0.059094,0.059124
+NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/communicator.cpp.o,NeoN other,1.626,1.6099999999999999,236.0,1,1.604142,1.406607,1.089799,0.30073,0.417259,0.283208,0.180459,0.04117,0.0412
+NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/distributedUnstructuredMesh.cpp.o,NeoN other,1.876,1.8579999999999999,240.0,1,1.855702,1.442656,1.093825,0.30628,0.433557,0.293432,0.395123,0.118767,0.118828
+NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/uniformMeshDataGenerator.cpp.o,NeoN other,1.623,1.606,238.0,1,1.604992,1.401255,1.107165,0.279564,0.4035,0.275602,0.186133,0.062447,0.062476
+NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/unstructuredMesh.cpp.o,NeoN other,1.678,1.663,240.0,1,1.659955,1.394601,1.080419,0.285374,0.407481,0.276351,0.247317,0.061222,0.061267
+NeoN/src/CMakeFiles/NeoN.dir/timeIntegration/rungeKutta.cpp.o,NeoN other,0.013,0.009000000000000001,58.0,1,0.004917,0.00054,2.2e-05,5e-06,0.0,0.0,0.001121,9.2e-05,0.0001
+NeoN/src/CMakeFiles/NeoN.dir/timeIntegration/timeIntegration.cpp.o,NeoN other,7.236,7.183999999999999,496.08203125,1,7.2036,3.579587,1.760753,1.525352,2.017593,1.316582,3.575263,1.224363,1.225793
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/benchmark/catch_chronometer.cpp.o,other,0.078,0.074,90.0,1,0.068676,0.062309,0.060698,0.000848,0.010519,0.011096,0.002788,0.000865,0.000874
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/benchmark/detail/catch_benchmark_function.cpp.o,other,0.081,0.07700000000000001,90.0,1,0.070771,0.06473,0.06219,0.001802,0.011616,0.011592,0.002891,0.000956,0.000965
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/benchmark/detail/catch_run_for_at_least.cpp.o,other,0.259,0.254,111.98828125,1,0.246734,0.234967,0.217135,0.016129,0.037486,0.049152,0.005926,0.002597,0.002609
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/benchmark/detail/catch_stats.cpp.o,other,0.512,0.504,131.8125,1,0.498586,0.340021,0.290594,0.031581,0.054875,0.063416,0.15172,0.047635,0.047657
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_approx.cpp.o,other,0.345,0.339,127.84375,1,0.332972,0.307966,0.252643,0.028126,0.053292,0.068097,0.018998,0.007563,0.007575
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_assertion_result.cpp.o,other,0.251,0.246,114.0,1,0.236982,0.18515,0.164688,0.014461,0.025226,0.037782,0.046865,0.015516,0.015532
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_config.cpp.o,other,0.605,0.596,123.88671875,1,0.591537,0.36395,0.298304,0.039551,0.067346,0.090157,0.220236,0.066175,0.066216
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_get_random_seed.cpp.o,other,0.285,0.28,115.8515625,1,0.269754,0.259279,0.245382,0.012859,0.03646,0.068336,0.00443,0.001684,0.001696
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_message.cpp.o,other,0.415,0.40800000000000003,123.875,1,0.402617,0.301066,0.26227,0.025999,0.050856,0.073467,0.095122,0.028571,0.028593
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_registry_hub.cpp.o,other,0.377,0.369,123.859375,1,0.365897,0.305339,0.269986,0.027354,0.05208,0.080055,0.054138,0.015958,0.015971
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_session.cpp.o,other,1.023,1.012,152.0,1,1.004797,0.611372,0.46633,0.099184,0.126829,0.144277,0.383559,0.117129,0.117205
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_tag_alias_autoregistrar.cpp.o,other,0.178,0.174,110.0,1,0.165993,0.146796,0.132701,0.011794,0.022088,0.033902,0.014681,0.003783,0.003793
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_test_case_info.cpp.o,other,0.459,0.45099999999999996,121.87109375,1,0.446867,0.302059,0.260893,0.019546,0.042005,0.065809,0.138374,0.038337,0.038356
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_test_spec.cpp.o,other,0.497,0.49000000000000005,125.66015625,1,0.481713,0.354551,0.314717,0.023369,0.052216,0.0864,0.119812,0.031554,0.031574
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_timer.cpp.o,other,0.081,0.077,94.0,1,0.070999,0.06187,0.059577,0.000828,0.010847,0.011245,0.00583,0.002553,0.002562
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_tostring.cpp.o,other,0.478,0.47,131.828125,1,0.46445,0.356874,0.291587,0.028336,0.054597,0.071381,0.101496,0.030908,0.030927
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_totals.cpp.o,other,0.027,0.023,84.0,1,0.017212,0.003217,0.0018,5e-06,0.0,0.0,0.010774,0.004587,0.004598
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_translate_exception.cpp.o,other,0.191,0.186,106.0,1,0.17982,0.171745,0.158929,0.011859,0.024239,0.046708,0.003176,0.001183,0.001191
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/catch_version.cpp.o,other,0.194,0.189,114.0,1,0.183731,0.17096,0.155985,0.012964,0.023518,0.035719,0.008172,0.002974,0.002984
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/generators/catch_generator_exception.cpp.o,other,0.028,0.025,86.0,1,0.018805,0.012811,0.012117,0.0,0.0,0.000687,0.003061,0.001215,0.001224
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/generators/catch_generators.cpp.o,other,0.295,0.28900000000000003,113.875,1,0.284353,0.269758,0.252956,0.014984,0.039114,0.062102,0.008447,0.003408,0.003418
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/generators/catch_generators_random.cpp.o,other,0.361,0.35500000000000004,123.8671875,1,0.349163,0.339849,0.311755,0.027471,0.053342,0.068476,0.002656,0.000905,0.000914
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_capture.cpp.o,other,0.211,0.207,105.984375,1,0.200276,0.192788,0.179302,0.012873,0.033547,0.043096,0.002751,0.000695,0.000704
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_config.cpp.o,other,0.237,0.23199999999999998,105.97265625,1,0.225843,0.218035,0.204556,0.012844,0.035312,0.057346,0.002784,0.000903,0.000912
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_exception.cpp.o,other,0.184,0.179,106.0,1,0.172712,0.164889,0.152459,0.01165,0.023701,0.04555,0.003271,0.001124,0.001133
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_generatortracker.cpp.o,other,0.176,0.172,108.0,1,0.161636,0.146296,0.132394,0.011902,0.022404,0.032805,0.011161,0.0032,0.003212
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_registry_hub.cpp.o,other,0.16,0.155,102.0,1,0.148215,0.140594,0.128344,0.01156,0.021861,0.032468,0.003244,0.000928,0.000936
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_reporter.cpp.o,other,0.493,0.48500000000000004,129.73046875,1,0.479893,0.403919,0.371279,0.024261,0.050319,0.089446,0.068057,0.019429,0.019445
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_reporter_factory.cpp.o,other,0.16,0.15500000000000003,102.0,1,0.148816,0.141114,0.129072,0.011375,0.021524,0.031878,0.003231,0.001141,0.001151
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_testcase.cpp.o,other,0.087,0.083,92.0,1,0.077062,0.07086,0.070085,6.3e-05,0.002263,0.014038,0.002723,0.000876,0.000885
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_assertion_handler.cpp.o,other,0.311,0.305,117.86328125,1,0.299678,0.280196,0.26206,0.015558,0.040733,0.06942,0.013467,0.0064,0.006411
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_case_insensitive_comparisons.cpp.o,other,0.281,0.275,117.92578125,1,0.26949,0.251113,0.234155,0.01447,0.02947,0.057841,0.012368,0.00281,0.002821
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_clara.cpp.o,other,1.075,1.062,141.828125,1,1.060855,0.464516,0.314774,0.097034,0.113187,0.118786,0.587879,0.187206,0.18731
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_commandline.cpp.o,other,1.407,1.3920000000000001,148.0,1,1.392915,0.590846,0.358677,0.171348,0.198013,0.171656,0.79158,0.246613,0.246733
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_console_colour.cpp.o,other,0.309,0.30200000000000005,117.953125,1,0.295548,0.267044,0.240424,0.017333,0.040755,0.064878,0.02225,0.008822,0.008833
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_context.cpp.o,other,0.023,0.02,86.0,1,0.013996,0.004803,0.003777,5e-06,0.0,0.0,0.006142,0.003008,0.003018
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_debug_console.cpp.o,other,0.192,0.187,108.0,1,0.180627,0.172555,0.158129,0.01293,0.023758,0.036563,0.003588,0.001093,0.001102
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_debugger.cpp.o,other,0.229,0.22399999999999998,114.0,1,0.217977,0.195795,0.178228,0.014216,0.02637,0.04149,0.017443,0.002987,0.002997
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_decomposer.cpp.o,other,0.291,0.28500000000000003,117.84765625,1,0.279867,0.265678,0.246211,0.017209,0.041683,0.063011,0.008375,0.002168,0.002178
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_enforce.cpp.o,other,0.2,0.19499999999999998,110.0,1,0.188657,0.177877,0.163058,0.013531,0.024445,0.036494,0.006173,0.003434,0.003446
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_enum_values_registry.cpp.o,other,0.281,0.276,115.9453125,1,0.269914,0.195595,0.159536,0.026027,0.038578,0.056477,0.069453,0.015594,0.015606
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_errno_guard.cpp.o,other,0.019,0.015,78.0,1,0.008839,0.002246,0.000279,4e-06,0.0,0.0,0.003338,0.001308,0.001318
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_exception_translator_registry.cpp.o,other,0.272,0.267,117.9296875,1,0.257445,0.21132,0.187142,0.017412,0.030255,0.051295,0.040875,0.010091,0.010105
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_fatal_condition_handler.cpp.o,other,0.346,0.34,123.890625,1,0.332458,0.316049,0.296125,0.014346,0.038638,0.067595,0.010281,0.004337,0.004348
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_floating_point_helpers.cpp.o,other,0.1,0.097,94.0,1,0.086737,0.079103,0.066767,0.009739,0.010505,0.0016,0.003934,0.001425,0.001437
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_getenv.cpp.o,other,0.021,0.018000000000000002,82.0,1,0.012488,0.007013,0.00024,6e-06,0.0,0.0,0.002535,0.000636,0.000645
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_istream.cpp.o,other,0.308,0.302,117.9296875,1,0.295672,0.240378,0.215135,0.017097,0.031395,0.058076,0.049929,0.013858,0.013871
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_lazy_expr.cpp.o,other,0.293,0.28800000000000003,117.96875,1,0.279633,0.267895,0.248711,0.017347,0.0421,0.065645,0.006375,0.001494,0.001503
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_leak_detector.cpp.o,other,0.171,0.16699999999999998,104.0,1,0.157974,0.148557,0.135484,0.011885,0.022811,0.03497,0.004599,0.001795,0.001806
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_list.cpp.o,other,0.512,0.503,123.828125,1,0.500464,0.332171,0.254097,0.041545,0.068607,0.101729,0.160739,0.038608,0.038629
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_message_info.cpp.o,other,0.173,0.16899999999999998,106.0,1,0.159358,0.148927,0.135519,0.01163,0.02199,0.034455,0.0059,0.001677,0.001688
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_output_redirect.cpp.o,other,0.244,0.238,113.953125,1,0.2282,0.20014,0.18182,0.013737,0.025626,0.040903,0.022028,0.009006,0.009021
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_parse_numbers.cpp.o,other,0.204,0.199,112.0,1,0.191827,0.177158,0.160631,0.011615,0.023931,0.045253,0.010134,0.002458,0.002468
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_polyfills.cpp.o,other,0.092,0.088,94.0,1,0.078956,0.071729,0.000321,0.009275,0.009847,0.00095,0.003567,0.000991,0.001001
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_random_number_generator.cpp.o,other,0.025,0.022,84.0,1,0.014888,0.003715,0.002464,9e-06,0.0,0.0,0.008328,0.003194,0.003203
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_random_seed_generation.cpp.o,other,0.325,0.31999999999999995,125.9765625,1,0.311268,0.290543,0.257631,0.03008,0.045142,0.05898,0.014746,0.00258,0.00259
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_reporter_registry.cpp.o,other,0.549,0.541,127.765625,1,0.536704,0.362653,0.287449,0.049933,0.076122,0.098437,0.166921,0.044341,0.04437
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_reporter_spec_parser.cpp.o,other,0.478,0.47,123.79296875,1,0.461873,0.344418,0.296661,0.032491,0.059119,0.084914,0.110247,0.029062,0.029082
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_result_type.cpp.o,other,0.018,0.015,80.0,1,0.008443,0.00155,0.00076,6e-06,0.0,0.0,0.004284,0.001812,0.001822
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_reusable_string_stream.cpp.o,other,0.321,0.315,119.98828125,1,0.308127,0.230226,0.197009,0.024332,0.037632,0.056814,0.072642,0.018812,0.018826
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_run_context.cpp.o,other,0.687,0.678,129.734375,1,0.672243,0.412287,0.34248,0.033371,0.063645,0.098232,0.252261,0.083909,0.08395
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_section.cpp.o,other,0.311,0.30500000000000005,117.81640625,1,0.300279,0.273084,0.252483,0.017309,0.040153,0.068414,0.021697,0.005626,0.005634
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_singletons.cpp.o,other,0.114,0.109,102.0,1,0.100186,0.07847,0.071513,0.002918,0.005273,0.016389,0.01748,0.003804,0.003816
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_source_line_info.cpp.o,other,0.21,0.206,114.0,1,0.195464,0.181749,0.164896,0.013558,0.024525,0.036264,0.008787,0.003699,0.003711
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_startup_exception_registry.cpp.o,other,0.119,0.114,104.0,1,0.105767,0.081728,0.074721,0.0037,0.005994,0.01652,0.01995,0.005879,0.005891
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_stdstreams.cpp.o,other,0.2,0.195,108.0,1,0.189466,0.181123,0.166912,0.013398,0.024356,0.038217,0.003638,0.001322,0.001331
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_string_manip.cpp.o,other,0.354,0.34800000000000003,117.9609375,1,0.338216,0.233844,0.194915,0.020776,0.03595,0.06151,0.099025,0.025734,0.025751
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_stringref.cpp.o,other,0.308,0.30200000000000005,119.88671875,1,0.293561,0.26515,0.121158,0.014498,0.029908,0.059279,0.022471,0.008456,0.008467
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_tag_alias_registry.cpp.o,other,0.371,0.36500000000000005,117.93359375,1,0.356669,0.260808,0.220747,0.025063,0.042337,0.063578,0.089853,0.02551,0.02553
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_case_info_hasher.cpp.o,other,0.199,0.194,114.0,1,0.188086,0.171532,0.157187,0.011647,0.023787,0.046945,0.011576,0.00403,0.004038
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_case_registry_impl.cpp.o,other,0.792,0.783,146.0,1,0.778844,0.548886,0.433988,0.076377,0.117668,0.128481,0.220905,0.049947,0.049972
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_case_tracker.cpp.o,other,0.482,0.47300000000000003,119.86328125,1,0.469838,0.308585,0.255925,0.032716,0.049532,0.071263,0.154384,0.041112,0.041133
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_failure_exception.cpp.o,other,0.198,0.192,102.0,1,0.184177,0.175039,0.161235,0.013051,0.023834,0.036025,0.003777,0.00168,0.001691
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_registry.cpp.o,other,0.303,0.29700000000000004,119.90625,1,0.291751,0.259161,0.238813,0.015488,0.03059,0.058814,0.026555,0.006553,0.006563
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_spec_parser.cpp.o,other,0.381,0.374,117.92578125,1,0.368274,0.207252,0.161092,0.03081,0.044114,0.056102,0.155726,0.044567,0.04459
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_textflow.cpp.o,other,0.47,0.463,123.8046875,1,0.455761,0.296436,0.256516,0.025829,0.040608,0.065867,0.152989,0.046728,0.046754
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_uncaught_exceptions.cpp.o,other,0.034,0.031,86.0,1,0.020961,0.014538,0.010693,0.0,0.0,0.000709,0.003459,0.001386,0.001397
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_wildcard_pattern.cpp.o,other,0.263,0.258,115.9375,1,0.249416,0.212323,0.193222,0.014538,0.027654,0.050229,0.031941,0.007689,0.0077
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_xmlwriter.cpp.o,other,0.395,0.388,117.85546875,1,0.379248,0.281313,0.244718,0.022489,0.036541,0.062305,0.091832,0.029674,0.029693
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers.cpp.o,other,0.313,0.308,115.9453125,1,0.299988,0.277621,0.256899,0.018424,0.043594,0.068687,0.016355,0.003805,0.003817
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_container_properties.cpp.o,other,0.362,0.35500000000000004,123.8828125,1,0.35005,0.32954,0.31038,0.016532,0.042336,0.072741,0.01385,0.003284,0.003294
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_exception.cpp.o,other,0.328,0.322,117.9140625,1,0.316106,0.276103,0.256339,0.016163,0.040854,0.067796,0.034207,0.009309,0.009322
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_floating_point.cpp.o,other,0.509,0.501,135.90625,1,0.496357,0.412049,0.3737,0.028507,0.054697,0.078732,0.07675,0.025334,0.025353
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_predicate.cpp.o,other,0.315,0.309,117.90625,1,0.303102,0.270387,0.250183,0.015904,0.040057,0.066491,0.026853,0.007426,0.007436
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_quantifiers.cpp.o,other,0.371,0.36500000000000005,119.90234375,1,0.358427,0.336914,0.317875,0.016581,0.042685,0.076968,0.014754,0.003514,0.003523
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_string.cpp.o,other,1.929,1.911,160.0,1,1.9095,0.736637,0.447811,0.221983,0.253891,0.184019,1.159975,0.398055,0.398209
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_templated.cpp.o,other,0.381,0.374,121.91796875,1,0.369176,0.338281,0.318886,0.0166,0.042917,0.077618,0.024141,0.007409,0.007419
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/internal/catch_matchers_impl.cpp.o,other,0.304,0.29800000000000004,115.93359375,1,0.288763,0.272994,0.253625,0.017294,0.041724,0.06784,0.009756,0.003289,0.0033
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_automake.cpp.o,other,0.357,0.351,119.86328125,1,0.343578,0.299144,0.274216,0.019585,0.04363,0.069433,0.03772,0.008966,0.008976
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_common_base.cpp.o,other,0.35,0.343,121.890625,1,0.338853,0.300055,0.26991,0.022417,0.045914,0.073984,0.032379,0.008957,0.008968
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_compact.cpp.o,other,0.391,0.382,125.8828125,1,0.379582,0.307974,0.276206,0.020441,0.043949,0.071278,0.063575,0.020335,0.020351
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_console.cpp.o,other,0.547,0.538,125.8828125,1,0.53425,0.337602,0.282558,0.024225,0.048061,0.08139,0.189317,0.063548,0.063583
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_cumulative_base.cpp.o,other,0.56,0.553,125.84765625,1,0.546034,0.366903,0.310673,0.038606,0.065748,0.089311,0.171536,0.046736,0.046774
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_event_listener.cpp.o,other,0.269,0.264,111.890625,1,0.258785,0.246937,0.232711,0.012879,0.035742,0.061121,0.00625,0.002625,0.002639
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_helpers.cpp.o,other,0.669,0.659,129.74609375,1,0.652389,0.450701,0.387128,0.029993,0.059783,0.104528,0.192993,0.056072,0.056107
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_junit.cpp.o,other,0.608,0.599,130.0,1,0.594807,0.430615,0.380198,0.027454,0.05483,0.103004,0.155699,0.045925,0.045951
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_multi.cpp.o,other,0.387,0.38,123.890625,1,0.374139,0.303339,0.272169,0.021019,0.044767,0.07585,0.064544,0.022172,0.022186
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_registrars.cpp.o,other,0.169,0.16399999999999998,108.0,1,0.156845,0.145832,0.132737,0.011703,0.022001,0.032962,0.006363,0.002581,0.00259
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_sonarqube.cpp.o,other,0.48,0.47300000000000003,125.80078125,1,0.466009,0.349567,0.289318,0.03841,0.0625,0.09619,0.108984,0.034258,0.034282
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_streaming_base.cpp.o,other,0.324,0.318,117.9375,1,0.313013,0.268465,0.24665,0.01814,0.042266,0.067892,0.038116,0.009226,0.009237
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_tap.cpp.o,other,0.459,0.45099999999999996,125.78515625,1,0.447387,0.371414,0.341728,0.018597,0.044912,0.083804,0.068035,0.024002,0.02402
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_teamcity.cpp.o,other,0.437,0.431,125.90625,1,0.420808,0.325564,0.286233,0.024791,0.049148,0.079198,0.08826,0.026464,0.026488
+_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_xml.cpp.o,other,0.494,0.48600000000000004,125.84765625,1,0.482691,0.329007,0.28368,0.019947,0.044218,0.081832,0.146395,0.057863,0.057892
+_deps/catch2-build/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.o,other,0.408,0.402,131.88671875,1,0.392981,0.380724,0.348171,0.030799,0.056807,0.090908,0.005519,0.001852,0.001863
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/binary/elf.cpp.o,other,0.551,0.538,129.83984375,1,0.53703,0.368784,0.316837,0.037801,0.053588,0.07354,0.160546,0.058015,0.058049
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/binary/mach-o.cpp.o,other,0.38,0.37000000000000005,127.91796875,1,0.365305,0.34369,0.311707,0.029898,0.045009,0.068597,0.014367,0.002606,0.002618
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/binary/module_base.cpp.o,other,0.512,0.5,127.9140625,1,0.496329,0.421313,0.36337,0.042096,0.070066,0.093115,0.067246,0.018055,0.018074
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/binary/object.cpp.o,other,0.49,0.477,123.83203125,1,0.474662,0.410249,0.363184,0.036542,0.062381,0.083389,0.056809,0.015898,0.015914
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/binary/pe.cpp.o,other,0.381,0.365,125.90234375,1,0.368153,0.349711,0.318262,0.029555,0.045767,0.070935,0.012168,0.002016,0.002025
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/binary/safe_dl.cpp.o,other,0.453,0.441,127.6640625,1,0.436994,0.413694,0.377947,0.033066,0.060082,0.085477,0.015372,0.003022,0.003034
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/cpptrace.cpp.o,other,0.613,0.5980000000000001,125.671875,1,0.599157,0.387364,0.329905,0.035909,0.051552,0.072103,0.204689,0.073168,0.073209
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/ctrace.cpp.o,other,0.533,0.52,131.8125,1,0.520179,0.373499,0.31718,0.037392,0.055657,0.073369,0.139768,0.044437,0.044461
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/demangle/demangle_with_cxxabi.cpp.o,other,0.17,0.16599999999999998,110.0,1,0.158089,0.13879,0.125041,0.011259,0.021203,0.030994,0.015324,0.002455,0.002466
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/demangle/demangle_with_nothing.cpp.o,other,0.016,0.014,58.0,1,0.004413,0.00032,0.0,8e-06,0.0,0.0,0.00138,0.000127,0.000138
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/demangle/demangle_with_winapi.cpp.o,other,0.014,0.012,58.0,1,0.004301,0.000413,0.0,9e-06,0.0,0.0,0.001198,9.8e-05,0.000106
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/exceptions.cpp.o,other,0.368,0.35900000000000004,115.8984375,1,0.353683,0.219378,0.183801,0.021253,0.034528,0.055749,0.129036,0.047231,0.047262
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/from_current.cpp.o,other,0.451,0.444,127.8984375,1,0.438155,0.322127,0.286904,0.022965,0.038854,0.068297,0.109808,0.036303,0.036326
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/options.cpp.o,other,0.226,0.222,111.984375,1,0.212847,0.201083,0.183153,0.015175,0.02777,0.051869,0.006744,0.002311,0.002323
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/platform/dbghelp_syminit_manager.cpp.o,other,0.013,0.011,58.0,1,0.004101,0.000405,2.9e-05,7e-06,0.0,0.0,0.001063,8.4e-05,9e-05
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/snippets/snippet.cpp.o,other,0.678,0.67,132.0,1,0.663269,0.450614,0.376223,0.047196,0.076601,0.103778,0.20488,0.059393,0.059435
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/dwarf/debug_map_resolver.cpp.o,other,0.375,0.369,123.79296875,1,0.361095,0.341501,0.307882,0.031324,0.046087,0.072557,0.012948,0.001995,0.002005
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/dwarf/dwarf_resolver.cpp.o,other,1.563,1.5479999999999998,158.0,1,1.546971,0.646335,0.374906,0.125489,0.18313,0.177473,0.889874,0.29335,0.293506
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/symbols_core.cpp.o,other,0.484,0.47700000000000004,125.90234375,1,0.471177,0.332746,0.243423,0.063498,0.077873,0.085428,0.131583,0.03092,0.030942
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/symbols_with_addr2line.cpp.o,other,0.015,0.013,56.0,1,0.004525,0.000362,0.0,8e-06,0.0,0.0,0.001353,0.000112,0.000122
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/symbols_with_dbghelp.cpp.o,other,0.013,0.01,58.0,1,0.003936,0.000261,0.0,3e-06,0.0,0.0,0.00094,7.4e-05,7.9e-05
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/symbols_with_dl.cpp.o,other,0.017,0.013999999999999999,56.0,1,0.005204,0.00044,0.0,1.1e-05,0.0,0.0,0.001721,0.000143,0.000156
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/symbols_with_libbacktrace.cpp.o,other,0.013,0.011,58.0,1,0.004048,0.00033,0.0,6e-06,0.0,0.0,0.001119,8.7e-05,9.4e-05
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/symbols_with_libdwarf.cpp.o,other,0.7,0.6920000000000001,135.76171875,1,0.684578,0.476416,0.359731,0.063737,0.100727,0.128887,0.200069,0.055822,0.055852
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/symbols/symbols_with_nothing.cpp.o,other,0.012,0.009000000000000001,58.0,1,0.004379,0.000251,0.0,3e-06,0.0,0.0,0.001038,7.4e-05,7.9e-05
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/unwind/unwind_with_dbghelp.cpp.o,other,0.016,0.013000000000000001,58.0,1,0.004323,0.00034,0.0,7e-06,0.0,0.0,0.001288,0.000115,0.000124
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/unwind/unwind_with_execinfo.cpp.o,other,0.016,0.013000000000000001,58.0,1,0.004556,0.000359,0.0,8e-06,0.0,0.0,0.001234,0.000111,0.00012
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/unwind/unwind_with_libunwind.cpp.o,other,0.013,0.011,58.0,1,0.004179,0.000304,0.0,6e-06,0.0,0.0,0.001171,0.000101,0.000109
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/unwind/unwind_with_nothing.cpp.o,other,0.015,0.012,58.0,1,0.004422,0.000404,0.0,8e-06,0.0,0.0,0.00129,0.000101,0.000108
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/unwind/unwind_with_unwind.cpp.o,other,0.394,0.388,121.859375,1,0.381579,0.349447,0.312375,0.032145,0.047913,0.070979,0.025355,0.005564,0.005577
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/unwind/unwind_with_winapi.cpp.o,other,0.014,0.012,58.0,1,0.0041,0.000307,0.0,8e-06,0.0,0.0,0.001095,8.6e-05,9.2e-05
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/utils/microfmt.cpp.o,other,0.314,0.31000000000000005,113.828125,1,0.301669,0.291889,0.271015,0.020038,0.036781,0.06506,0.004176,0.001772,0.001784
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/utils/utils.cpp.o,other,0.378,0.373,125.875,1,0.365379,0.344053,0.310839,0.030426,0.046742,0.071783,0.015084,0.003073,0.003082
+_deps/cpptrace-build/CMakeFiles/cpptrace-lib.dir/src/utils.cpp.o,other,0.514,0.507,127.875,1,0.49735,0.3692,0.327884,0.033654,0.048927,0.076304,0.120799,0.040024,0.040051
+_deps/fmt-build/CMakeFiles/fmt.dir/src/format.cc.o,other,1.802,1.785,147.6953125,1,1.784869,0.559195,0.385558,0.133375,0.171384,0.075441,1.216751,0.427019,0.427163
+_deps/fmt-build/CMakeFiles/fmt.dir/src/os.cc.o,other,0.346,0.34,126.0,1,0.333589,0.290349,0.234718,0.037384,0.064108,0.043067,0.038191,0.015431,0.015446
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/__/third_party/SuiteSparse/wrapper32.cpp.o,Ginkgo,0.199,0.19399999999999998,104.0,1,0.185134,0.076711,0.001443,0.00943,0.009879,0.000937,0.104749,0.04878,0.048799
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/__/third_party/SuiteSparse/wrapper64.cpp.o,Ginkgo,0.186,0.181,102.0,1,0.172471,0.077732,0.001619,0.009389,0.009861,0.000961,0.091078,0.041491,0.041509
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/array.cpp.o,Ginkgo,1.682,1.667,174.0,1,1.668292,0.753718,0.50622,0.147762,0.230382,0.246236,0.901538,0.362937,0.363091
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/batch_multi_vector.cpp.o,Ginkgo,3.362,3.336,242.0,1,3.343505,1.289815,0.589528,0.438056,0.68035,0.512684,2.033798,0.83723,0.837715
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/block_operator.cpp.o,Ginkgo,1.759,1.743,212.0,1,1.741636,1.02376,0.602105,0.344396,0.422123,0.400898,0.701824,0.226839,0.226993
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/combination.cpp.o,Ginkgo,2.578,2.559,238.0,1,2.557304,1.325544,0.637354,0.57325,0.680572,0.524846,1.211293,0.443736,0.444063
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/composition.cpp.o,Ginkgo,2.908,2.886,242.0,1,2.884671,1.354382,0.625151,0.571186,0.69108,0.542762,1.50889,0.562031,0.56244
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/dense_cache.cpp.o,Ginkgo,1.512,1.4969999999999999,206.0,1,1.49617,1.007063,0.574744,0.322472,0.447426,0.410591,0.473024,0.16899,0.169112
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/device_matrix_data.cpp.o,Ginkgo,4.805,4.769,260.0,1,4.777866,1.459165,0.516966,0.593059,0.83547,0.544828,3.29418,1.268659,1.269713
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/executor.cpp.o,Ginkgo,0.668,0.66,150.0,1,0.655018,0.571076,0.491987,0.071598,0.11585,0.162736,0.074704,0.025918,0.025936
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/index_set.cpp.o,Ginkgo,1.309,1.297,160.0,1,1.289455,0.694094,0.523343,0.124323,0.189861,0.20451,0.582444,0.268293,0.268445
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/memory.cpp.o,Ginkgo,0.462,0.456,139.90234375,1,0.446971,0.375094,0.342867,0.028021,0.046433,0.074501,0.065491,0.0204,0.020417
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/mpi.cpp.o,Ginkgo,0.71,0.7020000000000001,150.0,1,0.692151,0.605535,0.514839,0.084243,0.129798,0.171413,0.077142,0.028071,0.028092
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/mtx_io.cpp.o,Ginkgo,7.887,7.833,300.0,1,7.856002,1.872463,0.636527,0.925099,1.055418,0.51686,5.95516,1.941311,1.942532
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/perturbation.cpp.o,Ginkgo,2.383,2.363,236.0,1,2.368,1.223049,0.598189,0.468165,0.61441,0.478612,1.126001,0.44849,0.448791
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/segmented_array.cpp.o,Ginkgo,1.982,1.9649999999999999,172.0,1,1.966595,0.781161,0.50578,0.18483,0.265086,0.24408,1.172056,0.517084,0.51738
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/timer.cpp.o,Ginkgo,0.677,0.667,156.0,1,0.663374,0.608854,0.487952,0.084684,0.14067,0.193285,0.044525,0.013721,0.013734
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/base/version.cpp.o,Ginkgo,0.293,0.28700000000000003,123.89453125,1,0.280718,0.256457,0.226716,0.026164,0.038873,0.041772,0.018805,0.00535,0.005361
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/components/range_minimum_query.cpp.o,Ginkgo,1.629,1.614,164.0,1,1.615069,0.999394,0.511272,0.434832,0.499721,0.218037,0.604079,0.212119,0.212214
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/config.cpp.o,Ginkgo,0.926,0.915,172.0,1,0.911858,0.815435,0.654624,0.151887,0.211984,0.266211,0.082816,0.028354,0.028376
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/config_helper.cpp.o,Ginkgo,1.419,1.405,190.0,1,1.40236,0.907469,0.627029,0.212102,0.290785,0.299243,0.481148,0.170903,0.171012
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/factorization_config.cpp.o,Ginkgo,13.476,13.383,506.9765625,1,13.436022,3.66101,0.634361,2.449122,2.50775,1.464169,9.718864,3.876133,3.880281
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/multigrid_config.cpp.o,Ginkgo,3.748,3.721,248.0,1,3.726569,1.379969,0.689294,0.570491,0.635826,0.500781,2.324151,0.933472,0.934264
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/preconditioner_config.cpp.o,Ginkgo,8.442,8.383000000000001,369.71875,1,8.413635,2.402625,0.682664,1.39076,1.456396,0.935316,5.974081,2.362673,2.365357
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/preconditioner_ilu_config.cpp.o,Ginkgo,4.208,4.173,266.0,1,4.183536,1.587373,0.697973,0.730829,0.796968,0.582832,2.571447,1.039286,1.040211
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/preconditioner_isai_config.cpp.o,Ginkgo,10.477,10.406,408.69921875,1,10.443598,2.822558,0.623857,1.75708,1.814906,1.174463,7.557959,3.06485,3.068335
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/property_tree.cpp.o,Ginkgo,0.573,0.5660000000000001,137.86328125,1,0.560607,0.410122,0.357176,0.039992,0.06139,0.083157,0.143159,0.047944,0.047973
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/registry.cpp.o,Ginkgo,1.014,1.004,182.0,1,0.998244,0.830516,0.618483,0.161833,0.236125,0.27577,0.154131,0.04594,0.04597
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/schwarz_config.cpp.o,Ginkgo,4.515,4.48,302.0,1,4.492879,1.749509,0.672838,0.921372,0.985374,0.745552,2.715677,1.139673,1.140804
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/solver_config.cpp.o,Ginkgo,27.254,27.072,773.46484375,1,27.190698,5.886268,0.741839,4.119099,4.184737,2.419343,21.212096,9.173075,9.18188
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/stop_config.cpp.o,Ginkgo,3.96,3.928,266.0,1,3.93968,1.535691,0.655495,0.734695,0.80139,0.634709,2.380724,0.931502,0.932325
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/config/type_descriptor.cpp.o,Ginkgo,0.523,0.515,137.87109375,1,0.511103,0.398213,0.362639,0.029191,0.049643,0.076917,0.105773,0.046055,0.046085
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/assembly.cpp.o,Ginkgo,3.143,3.119,186.0,1,3.123826,0.870359,0.563015,0.199179,0.322608,0.254698,2.237116,1.023409,1.023939
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/collective_communicator.cpp.o,Ginkgo,0.755,0.747,162.0,1,0.736896,0.683161,0.570452,0.10395,0.159165,0.209618,0.042885,0.013863,0.01388
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/dense_communicator.cpp.o,Ginkgo,1.252,1.239,176.0,1,1.236081,0.79328,0.570797,0.153029,0.238362,0.261716,0.429349,0.150932,0.15102
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/index_map.cpp.o,Ginkgo,1.324,1.311,166.0,1,1.307801,0.70977,0.532888,0.131704,0.203413,0.213214,0.586052,0.270634,0.270776
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/matrix.cpp.o,Ginkgo,9.912,9.843,390.953125,1,9.879722,2.534535,0.650851,0.979478,1.713079,1.074112,7.305781,3.372314,3.375732
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/neighborhood_communicator.cpp.o,Ginkgo,1.478,1.465,194.0,1,1.462846,0.914205,0.634951,0.200279,0.295597,0.298621,0.535007,0.192335,0.192438
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/partition.cpp.o,Ginkgo,1.829,1.8119999999999998,178.0,1,1.811324,0.794784,0.523847,0.187592,0.280812,0.25441,1.003018,0.422158,0.422417
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/partition_helpers.cpp.o,Ginkgo,1.29,1.278,172.0,1,1.272826,0.766274,0.569017,0.150094,0.234478,0.235517,0.49453,0.202183,0.202286
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/preconditioner/schwarz.cpp.o,Ginkgo,9.475,9.409,436.43359375,1,9.444888,2.887231,0.71584,1.396512,1.865757,1.245467,6.513012,2.780262,2.783273
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/row_gatherer.cpp.o,Ginkgo,2.416,2.398,244.0,1,2.394739,1.286671,0.624422,0.535637,0.658601,0.533187,1.087761,0.425113,0.425406
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/vector.cpp.o,Ginkgo,4.057,4.026,260.0,1,4.03391,1.436808,0.620434,0.499567,0.775144,0.573457,2.576318,1.139313,1.140374
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/distributed/vector_cache.cpp.o,Ginkgo,1.845,1.83,216.0,1,1.827713,1.085654,0.610386,0.336712,0.474952,0.419278,0.724586,0.285104,0.285313
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/cholesky.cpp.o,Ginkgo,4.438,4.405,303.65234375,1,4.412315,1.794964,0.681682,0.690089,0.995597,0.753236,2.588455,1.020399,1.02126
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/elimination_forest.cpp.o,Ginkgo,2.07,2.053,232.0,1,2.054829,1.196094,0.592784,0.448844,0.611309,0.516104,0.839357,0.297888,0.298035
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/factorization.cpp.o,Ginkgo,4.537,4.501,258.0,1,4.515268,1.448371,0.579036,0.512619,0.812115,0.573149,3.043554,1.345547,1.346831
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/ic.cpp.o,Ginkgo,6.796,6.745,321.40234375,1,6.770292,1.960416,0.667297,0.792939,1.064443,0.764065,4.779495,1.960998,1.963101
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/ilu.cpp.o,Ginkgo,6.484,6.438,308.0,1,6.454767,1.875248,0.648781,0.759804,1.007502,0.730889,4.550563,1.934664,1.937699
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/lu.cpp.o,Ginkgo,4.476,4.444999999999999,297.9921875,1,4.449376,1.787075,0.671828,0.686663,0.985876,0.764588,2.634846,1.062688,1.063619
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/par_ic.cpp.o,Ginkgo,6.204,6.161,320.0703125,1,6.174333,2.015015,0.676884,0.833932,1.1162,0.813222,4.127844,1.646755,1.648497
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/par_ict.cpp.o,Ginkgo,7.589,7.534,335.50390625,1,7.56393,2.080684,0.660898,0.920591,1.171833,0.783739,5.450879,2.184867,2.187304
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/par_ilu.cpp.o,Ginkgo,6.286,6.247000000000001,323.07421875,1,6.261189,2.015453,0.682677,0.805604,1.106997,0.827578,4.214174,1.710938,1.712874
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/par_ilut.cpp.o,Ginkgo,8.425,8.366,342.87109375,1,8.395582,2.134301,0.657364,0.951511,1.211621,0.80814,6.227275,2.556075,2.558794
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/factorization/symbolic.cpp.o,Ginkgo,5.248,5.211,282.0,1,5.225567,1.588631,0.602315,0.592191,0.939226,0.625722,3.611639,1.461167,1.462333
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/batch_logger.cpp.o,Ginkgo,1.285,1.272,178.0,1,1.270487,0.794996,0.558907,0.173738,0.26224,0.260701,0.462586,0.1775,0.177602
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/convergence.cpp.o,Ginkgo,1.92,1.9020000000000001,234.0,1,1.902785,1.189916,0.673963,0.404702,0.558276,0.495773,0.694919,0.287185,0.287368
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/logger.cpp.o,Ginkgo,0.418,0.41300000000000003,116.0,1,0.404597,0.395451,0.366014,0.028422,0.048345,0.07704,0.001633,0.000219,0.000238
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/performance_hint.cpp.o,Ginkgo,0.82,0.811,142.0,1,0.805575,0.517119,0.406108,0.08957,0.110946,0.111005,0.279408,0.055583,0.055613
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/profiler_hook.cpp.o,Ginkgo,1.101,1.0899999999999999,188.0,1,1.087453,0.868433,0.665542,0.173619,0.244526,0.288213,0.205228,0.081419,0.081472
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/profiler_hook_summary.cpp.o,Ginkgo,1.37,1.357,180.0,1,1.357389,0.802856,0.537164,0.179697,0.240802,0.279852,0.541707,0.142515,0.142577
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/profiler_hook_summary_writer.cpp.o,Ginkgo,1.113,1.102,162.0,1,1.096648,0.701462,0.561203,0.102527,0.165552,0.209749,0.383821,0.109201,0.109255
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/record.cpp.o,Ginkgo,1.381,1.369,188.0,1,1.364739,0.861433,0.597086,0.194952,0.271382,0.284742,0.489408,0.156962,0.157061
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/solver_progress.cpp.o,Ginkgo,1.385,1.3719999999999999,200.0,1,1.370272,0.965741,0.606287,0.308461,0.378846,0.366658,0.389425,0.087264,0.087328
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/stream.cpp.o,Ginkgo,2.106,2.089,220.0,1,2.088431,1.13778,0.596594,0.38723,0.539513,0.428884,0.932547,0.44917,0.449463
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/tau.cpp.o,Ginkgo,0.694,0.686,154.0,1,0.681295,0.598876,0.523209,0.071036,0.120929,0.190912,0.072411,0.025948,0.025966
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/log/vtune.cpp.o,Ginkgo,0.686,0.678,154.0,1,0.671074,0.595971,0.520077,0.070283,0.119867,0.187659,0.064822,0.021246,0.021266
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/batch_csr.cpp.o,Ginkgo,4.057,4.025,266.0,1,4.039119,1.46201,0.605726,0.535289,0.814236,0.592716,2.555432,1.052244,1.052981
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/batch_dense.cpp.o,Ginkgo,4.098,4.067,274.0,1,4.07962,1.523934,0.556244,0.618198,0.910117,0.631964,2.530926,1.014001,1.014736
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/batch_ell.cpp.o,Ginkgo,4.071,4.039000000000001,272.0,1,4.049314,1.509072,0.60584,0.550885,0.860545,0.627255,2.517181,1.021628,1.022314
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/batch_identity.cpp.o,Ginkgo,1.911,1.8940000000000001,212.0,1,1.895561,1.051126,0.565842,0.339166,0.487769,0.390953,0.828243,0.319866,0.320053
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/coo.cpp.o,Ginkgo,9.7,9.635,378.00390625,1,9.669313,2.470283,0.621775,1.119812,1.639908,0.989135,7.160438,2.972011,2.97505
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/csr.cpp.o,Ginkgo,32.784,32.572,813.48046875,1,32.686643,6.14892,0.627779,2.800598,4.660129,2.360577,26.321665,10.598061,10.609013
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/csr_lookup.cpp.o,Ginkgo,1.223,1.211,180.0,1,1.204539,0.848652,0.623775,0.161879,0.276394,0.279869,0.343269,0.134129,0.134206
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/dense.cpp.o,Ginkgo,22.957,22.819,680.32421875,1,22.895896,4.952786,0.624569,3.007174,3.763076,1.997176,17.87154,7.363308,7.371464
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/diagonal.cpp.o,Ginkgo,6.114,6.074,336.2578125,1,6.082252,2.095388,0.627825,1.009684,1.330603,0.877686,3.954258,1.504537,1.506095
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/ell.cpp.o,Ginkgo,8.781,8.72,392.44140625,1,8.74618,2.508541,0.605499,1.120582,1.693193,1.0582,6.196973,2.470033,2.474142
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/fbcsr.cpp.o,Ginkgo,8.804,8.745999999999999,385.7265625,1,8.770353,2.507622,0.623411,1.16607,1.688366,1.039545,6.223998,2.529796,2.532493
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/fft.cpp.o,Ginkgo,1.663,1.647,182.0,1,1.648075,0.820348,0.554806,0.184298,0.250743,0.260912,0.814604,0.309219,0.309376
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/hybrid.cpp.o,Ginkgo,9.853,9.788,435.98046875,1,9.819896,2.891436,0.607034,1.393471,2.023612,1.267649,6.877178,2.751172,2.755399
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/identity.cpp.o,Ginkgo,2.579,2.5589999999999997,266.0,1,2.56355,1.465371,0.594616,0.739319,0.840665,0.636191,1.075843,0.373485,0.373787
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/permutation.cpp.o,Ginkgo,2.352,2.332,236.0,1,2.333586,1.265099,0.645571,0.515018,0.624742,0.504243,1.048145,0.404025,0.40429
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/row_gatherer.cpp.o,Ginkgo,1.378,1.365,182.0,1,1.361034,0.837354,0.560564,0.199035,0.295687,0.286662,0.509355,0.193901,0.194041
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/scaled_permutation.cpp.o,Ginkgo,4.481,4.447,290.11328125,1,4.459948,1.689155,0.606517,0.749078,0.990581,0.67338,2.745381,1.07129,1.072216
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/sellp.cpp.o,Ginkgo,7.582,7.532,374.67578125,1,7.554638,2.383691,0.628262,1.095762,1.578687,1.00313,5.134287,2.015283,2.017493
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/matrix/sparsity_csr.cpp.o,Ginkgo,7.04,6.989,328.0,1,7.012583,2.073563,0.618689,0.847294,1.292142,0.808328,4.907345,2.042283,2.044713
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/mpi/exception.cpp.o,Ginkgo,0.309,0.30400000000000005,124.0,1,0.297435,0.267506,0.229373,0.025726,0.038581,0.041528,0.024587,0.006437,0.006448
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/multigrid/fixed_coarsening.cpp.o,Ginkgo,4.686,4.648,278.0,1,4.664918,1.600519,0.558713,0.680987,0.881991,0.658022,3.03874,1.268565,1.269857
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/multigrid/pgm.cpp.o,Ginkgo,10.488,10.417000000000002,437.7109375,1,10.458048,3.002521,0.703163,1.365894,2.013796,1.340689,7.41124,3.349736,3.352818
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/preconditioner/batch_jacobi.cpp.o,Ginkgo,3.277,3.253,254.0,1,3.257728,1.375587,0.66609,0.469578,0.652272,0.540405,1.860373,0.774744,0.77537
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/preconditioner/gauss_seidel.cpp.o,Ginkgo,4.274,4.243,270.0,1,4.248059,1.583595,0.623429,0.604452,0.822645,0.580056,2.63913,1.073009,1.073966
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/preconditioner/ic.cpp.o,Ginkgo,10.185,10.119,438.6953125,1,10.151159,3.033389,0.682962,1.462452,2.008896,1.297655,7.068695,2.814542,2.817559
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/preconditioner/ilu.cpp.o,Ginkgo,15.467,15.372,555.84765625,1,15.423265,4.051577,0.691592,1.937807,2.783429,1.68233,11.308474,4.716127,4.721039
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/preconditioner/isai.cpp.o,Ginkgo,29.378,29.206999999999997,766.1484375,1,29.299674,5.973535,0.699883,2.88764,4.210624,2.393243,23.235785,9.919642,9.928732
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/preconditioner/jacobi.cpp.o,Ginkgo,11.208,11.135,425.609375,1,11.170508,2.8243,0.689798,1.283717,1.830656,1.113996,8.301361,3.22592,3.230185
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/preconditioner/sor.cpp.o,Ginkgo,9.738,9.664,401.9921875,1,9.708808,2.610376,0.667964,1.174765,1.65486,1.055786,7.058449,2.954868,2.958124
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/reorder/amd.cpp.o,Ginkgo,2.142,2.124,218.0,1,2.12631,1.103153,0.592419,0.332573,0.499938,0.412974,1.005765,0.372008,0.372221
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/reorder/mc64.cpp.o,Ginkgo,5.996,5.952,304.0,1,5.972413,1.823822,0.639346,0.756609,1.0418,0.728061,4.120447,1.700258,1.701815
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/reorder/rcm.cpp.o,Ginkgo,4.48,4.447,294.1484375,1,4.459682,1.683148,0.608653,0.672756,0.934824,0.726062,2.749973,1.136799,1.137772
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/reorder/scaled_reordered.cpp.o,Ginkgo,4.498,4.465999999999999,296.0,1,4.470517,1.751833,0.614284,0.783178,0.973673,0.702,2.69062,1.100746,1.101603
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/batch_bicgstab.cpp.o,Ginkgo,4.616,4.585,260.0,1,4.592626,1.497453,0.625976,0.649605,0.757275,0.550209,3.071349,1.352179,1.353768
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/batch_cg.cpp.o,Ginkgo,4.47,4.438,260.0,1,4.447593,1.451767,0.599052,0.637801,0.741107,0.535712,2.972221,1.307632,1.309
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/bicg.cpp.o,Ginkgo,6.423,6.382,350.44140625,1,6.397179,2.208686,0.666301,1.166174,1.353454,0.908933,4.154646,1.624335,1.625981
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/bicgstab.cpp.o,Ginkgo,6.671,6.622999999999999,350.7421875,1,6.645314,2.168605,0.69279,1.165448,1.306514,0.865635,4.444218,1.650303,1.652146
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/cb_gmres.cpp.o,Ginkgo,8.122,8.064,338.0,1,8.094137,2.122427,0.658026,1.084214,1.239579,0.809471,5.939436,2.423558,2.42619
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/cg.cpp.o,Ginkgo,6.161,6.117,345.5234375,1,6.13787,2.12821,0.688537,1.143151,1.282536,0.864081,3.976732,1.483425,1.484754
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/cgs.cpp.o,Ginkgo,6.529,6.483,348.390625,1,6.504785,2.16696,0.702797,1.154811,1.303132,0.879173,4.304886,1.730705,1.7324
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/chebyshev.cpp.o,Ginkgo,6.796,6.748,357.1484375,1,6.769037,2.272722,0.723882,1.214977,1.387428,0.901089,4.46343,1.775906,1.777904
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/direct.cpp.o,Ginkgo,10.112,10.044,444.28125,1,10.083316,3.018406,0.657893,1.529207,1.948156,1.273377,6.993801,2.70538,2.708334
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/fcg.cpp.o,Ginkgo,6.21,6.1690000000000005,348.4375,1,6.184721,2.238167,0.756689,1.176578,1.325494,0.91328,3.913175,1.490018,1.491728
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/gcr.cpp.o,Ginkgo,6.646,6.603,351.11328125,1,6.616822,2.284189,0.72771,1.224882,1.371992,0.909452,4.295734,1.691835,1.693649
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/gmres.cpp.o,Ginkgo,7.613,7.5600000000000005,357.93359375,1,7.58681,2.34593,0.750019,1.238203,1.39282,0.929339,5.205519,2.042472,2.044602
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/idr.cpp.o,Ginkgo,6.004,5.963,327.1328125,1,5.97286,2.009068,0.707978,1.000443,1.154082,0.779789,3.931664,1.538253,1.539863
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/ir.cpp.o,Ginkgo,6.855,6.8069999999999995,355.04296875,1,6.823635,2.222641,0.713349,1.100321,1.345323,0.886256,4.566286,1.756822,1.759372
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/lower_trs.cpp.o,Ginkgo,7.669,7.614000000000001,369.21875,1,7.642841,2.352479,0.678552,1.093977,1.436741,0.990962,5.25382,2.184267,2.186685
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/minres.cpp.o,Ginkgo,6.611,6.566,350.80859375,1,6.579056,2.22113,0.707429,1.197316,1.342154,0.87181,4.323601,1.669663,1.671537
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/multigrid.cpp.o,Ginkgo,21.737,21.613999999999997,655.484375,1,21.682216,5.167756,0.851487,3.40988,3.663528,2.206914,16.439578,6.250387,6.255912
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/pipe_cg.cpp.o,Ginkgo,6.842,6.792000000000001,353.4921875,1,6.81308,2.204258,0.718293,1.16903,1.314783,0.881888,4.573849,1.867247,1.870078
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/solver/upper_trs.cpp.o,Ginkgo,7.629,7.577999999999999,368.8515625,1,7.596519,2.375792,0.673073,1.115104,1.458514,0.998695,5.183562,2.137858,2.140276
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/stop/combined.cpp.o,Ginkgo,1.229,1.216,176.0,1,1.212394,0.777558,0.562952,0.169719,0.227145,0.243597,0.420705,0.13713,0.137215
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/stop/criterion.cpp.o,Ginkgo,0.772,0.762,162.0,1,0.755866,0.697168,0.556312,0.136364,0.189604,0.210806,0.046227,0.016533,0.016549
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/stop/iteration.cpp.o,Ginkgo,1.528,1.515,184.0,1,1.509241,0.866412,0.605274,0.213792,0.274008,0.286263,0.629018,0.224463,0.224627
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/stop/residual_norm.cpp.o,Ginkgo,5.204,5.165,332.0,1,5.180486,1.986521,0.647307,1.014749,1.190637,0.846203,3.161967,1.213953,1.214971
+_deps/ginkgo-build/core/CMakeFiles/ginkgo.dir/stop/time.cpp.o,Ginkgo,1.188,1.176,172.0,1,1.171935,0.768988,0.565154,0.172533,0.229795,0.237289,0.389756,0.132389,0.132471
+_deps/ginkgo-build/core/device_hooks/CMakeFiles/ginkgo_cuda.dir/cuda_hooks.cpp.o,Ginkgo,7.548,7.497,264.0,1,7.515449,1.356203,1.138812,0.1923,0.487321,0.382201,6.137922,3.085327,3.088496
+_deps/ginkgo-build/core/device_hooks/CMakeFiles/ginkgo_dpcpp.dir/dpcpp_hooks.cpp.o,Ginkgo,7.57,7.508,260.0,1,7.542356,1.323079,1.115982,0.186673,0.477654,0.351326,6.198668,3.150214,3.15334
+_deps/ginkgo-build/core/device_hooks/CMakeFiles/ginkgo_hip.dir/hip_hooks.cpp.o,Ginkgo,7.622,7.57,264.0,1,7.593136,1.392908,1.17154,0.196305,0.496215,0.39483,6.179158,3.047803,3.050917
+_deps/ginkgo-build/devices/CMakeFiles/ginkgo_device.dir/device.cpp.o,Ginkgo,0.297,0.29100000000000004,115.95703125,1,0.284069,0.274431,0.256369,0.016292,0.039641,0.050063,0.004376,0.002031,0.002041
+_deps/ginkgo-build/devices/CMakeFiles/ginkgo_device.dir/machine_topology.cpp.o,Ginkgo,0.518,0.489,139.921875,1,0.50504,0.478325,0.431885,0.041198,0.07243,0.097115,0.019437,0.00385,0.00386
+_deps/ginkgo-build/devices/cuda/CMakeFiles/ginkgo_cuda_device.dir/executor.cpp.o,Ginkgo,0.782,0.772,150.0,1,0.764836,0.597814,0.5109,0.075307,0.121189,0.172598,0.157397,0.044797,0.044827
+_deps/ginkgo-build/devices/dpcpp/CMakeFiles/ginkgo_dpcpp_device.dir/executor.cpp.o,Ginkgo,0.761,0.753,150.0,1,0.747955,0.585549,0.50206,0.073276,0.118651,0.169124,0.153394,0.043773,0.043802
+_deps/ginkgo-build/devices/hip/CMakeFiles/ginkgo_hip_device.dir/executor.cpp.o,Ginkgo,0.761,0.753,150.0,1,0.744486,0.57598,0.49204,0.072994,0.117006,0.165084,0.159225,0.045862,0.045899
+_deps/ginkgo-build/devices/omp/CMakeFiles/ginkgo_omp_device.dir/executor.cpp.o,Ginkgo,0.769,0.761,148.0,1,0.753841,0.584741,0.498711,0.074623,0.119539,0.166038,0.15989,0.048072,0.048104
+_deps/ginkgo-build/devices/reference/CMakeFiles/ginkgo_reference_device.dir/dummy.cpp.o,Ginkgo,0.012,0.009000000000000001,58.0,1,0.004009,0.000305,0.0,6e-06,0.0,0.0,0.001116,8.9e-05,9.8e-05
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/base/device_matrix_data_kernels.cpp.o,Ginkgo,0.993,0.9730000000000001,180.0,1,0.976952,0.800225,0.573737,0.138749,0.267096,0.278523,0.164487,0.064784,0.064822
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/base/index_set_kernels.cpp.o,Ginkgo,0.77,0.756,166.0,1,0.755288,0.716856,0.569207,0.127507,0.19747,0.222632,0.028085,0.008914,0.008924
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/components/absolute_array_kernels.cpp.o,Ginkgo,0.817,0.801,164.0,1,0.802312,0.715037,0.576311,0.132725,0.188536,0.211551,0.076437,0.032461,0.032479
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/components/fill_array_kernels.cpp.o,Ginkgo,0.931,0.918,166.0,1,0.914841,0.757214,0.60466,0.142762,0.201953,0.224773,0.146764,0.061206,0.061321
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/components/format_conversion_kernels.cpp.o,Ginkgo,0.854,0.8400000000000001,164.0,1,0.838319,0.718001,0.578761,0.132316,0.189477,0.217916,0.109647,0.042185,0.042209
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/components/precision_conversion_kernels.cpp.o,Ginkgo,0.78,0.767,164.0,1,0.764084,0.712576,0.578055,0.130038,0.185838,0.213981,0.041196,0.014724,0.014738
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/components/range_minimum_query_kernels.cpp.o,Ginkgo,1.412,1.395,174.0,1,1.392604,1.093785,0.597439,0.455877,0.544535,0.261712,0.286359,0.096036,0.096086
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/components/reduce_array_kernels.cpp.o,Ginkgo,1.051,1.034,174.0,1,1.036405,0.783344,0.587708,0.140973,0.237336,0.259968,0.241324,0.080989,0.081041
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/distributed/assembly_kernels.cpp.o,Ginkgo,0.902,0.887,168.0,1,0.886151,0.747073,0.578314,0.132161,0.219577,0.246967,0.126481,0.051355,0.051392
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/distributed/partition_helpers_kernels.cpp.o,Ginkgo,1.013,0.997,168.0,1,0.998681,0.747358,0.574816,0.143743,0.210523,0.231529,0.23959,0.08131,0.08136
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/distributed/partition_kernels.cpp.o,Ginkgo,1.216,1.198,178.0,1,1.20038,0.794887,0.583722,0.177326,0.243827,0.256823,0.3928,0.144069,0.14415
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/coo_kernels.cpp.o,Ginkgo,1.005,0.989,172.0,1,0.991397,0.803007,0.575431,0.184692,0.270565,0.247594,0.176496,0.079565,0.079611
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/csr_kernels.cpp.o,Ginkgo,1.99,1.967,218.0,1,1.970042,1.082357,0.618376,0.272833,0.486387,0.421521,0.870417,0.342916,0.34307
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/dense_kernels.instantiate.cpp.o,Ginkgo,76.952,76.492,669.5,1,76.775822,3.799581,0.594762,2.079126,2.210922,0.282785,72.931393,19.870634,19.881269
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/diagonal_kernels.cpp.o,Ginkgo,3.574,3.543,200.0,1,3.550723,0.960616,0.587312,0.251856,0.376441,0.289596,2.575217,1.111673,1.111989
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/ell_kernels.cpp.o,Ginkgo,11.269,11.182,274.9375,1,11.233977,1.359443,0.579128,0.517917,0.642895,0.299872,9.856922,3.331861,3.333544
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/hybrid_kernels.cpp.o,Ginkgo,3.163,3.1310000000000002,226.0,1,3.143917,1.089453,0.575635,0.288967,0.508921,0.392777,2.036723,0.638142,0.638354
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/permutation_kernels.cpp.o,Ginkgo,0.788,0.772,170.0,1,0.774192,0.725708,0.596972,0.124708,0.185644,0.227078,0.03719,0.013308,0.013321
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/scaled_permutation_kernels.cpp.o,Ginkgo,0.914,0.89,166.0,1,0.896643,0.735501,0.585135,0.13933,0.198843,0.218931,0.149523,0.067494,0.067538
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/sellp_kernels.cpp.o,Ginkgo,1.668,1.647,190.0,1,1.65072,0.907882,0.589849,0.207101,0.342081,0.302321,0.728457,0.277648,0.277771
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/matrix/sparsity_csr_kernels.cpp.o,Ginkgo,1.069,1.0519999999999998,176.0,1,1.052739,0.749109,0.55599,0.135772,0.23224,0.23654,0.292366,0.11093,0.110988
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/multigrid/pgm_kernels.cpp.o,Ginkgo,1.528,1.507,188.0,1,1.513125,0.871838,0.585897,0.204687,0.31072,0.26652,0.627941,0.22462,0.224727
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/preconditioner/jacobi_kernels.cpp.o,Ginkgo,5.958,5.905,226.0,1,5.935991,1.097741,0.635821,0.319805,0.442577,0.323101,4.820993,2.071636,2.072419
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/bicg_kernels.cpp.o,Ginkgo,5.773,5.726,191.609375,1,5.744566,0.898305,0.578717,0.24139,0.307836,0.227785,4.832284,2.110916,2.112181
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/bicgstab_kernels.cpp.o,Ginkgo,8.376,8.31,216.40625,1,8.348232,0.997458,0.57848,0.298577,0.366629,0.221765,7.335024,3.062373,3.063595
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/cg_kernels.cpp.o,Ginkgo,4.588,4.5489999999999995,190.0,1,4.562268,0.892038,0.585575,0.23243,0.299707,0.227504,3.656505,1.453441,1.454007
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/cgs_kernels.cpp.o,Ginkgo,7.553,7.501,206.0,1,7.524259,0.922131,0.559141,0.26547,0.329837,0.212538,6.587168,2.827874,2.829004
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/chebyshev_kernels.cpp.o,Ginkgo,3.262,3.233,192.0,1,3.239214,0.910892,0.634286,0.2355,0.295003,0.270653,2.314092,0.958591,0.958834
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/common_gmres_kernels.cpp.o,Ginkgo,2.525,2.496,178.0,1,2.507534,0.768872,0.568542,0.167118,0.225486,0.205811,1.725999,0.636751,0.6369
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/fcg_kernels.cpp.o,Ginkgo,4.792,4.751,196.0,1,4.771044,0.856204,0.555844,0.226969,0.290067,0.215753,3.901569,1.56994,1.570494
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/gcr_kernels.cpp.o,Ginkgo,3.88,3.847,186.0,1,3.853293,0.848489,0.564902,0.223474,0.281809,0.212172,2.991097,1.068668,1.069032
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/gmres_kernels.cpp.o,Ginkgo,5.948,5.9030000000000005,202.0,1,5.920242,0.956344,0.58923,0.279552,0.341041,0.22347,4.948551,2.033851,2.034693
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/ir_kernels.cpp.o,Ginkgo,0.737,0.723,160.0,1,0.721957,0.696249,0.558709,0.128496,0.18303,0.208742,0.014971,0.003889,0.003899
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/minres_kernels.cpp.o,Ginkgo,4.256,4.221,193.4296875,1,4.23224,0.8474,0.562941,0.21669,0.280974,0.21756,3.371175,1.520176,1.520764
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/__/common/unified/solver/pipe_cg_kernels.cpp.o,Ginkgo,6.871,6.829,208.30859375,1,6.842761,0.945459,0.562021,0.278998,0.345033,0.2151,5.882034,2.499714,2.500623
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/base/batch_multi_vector_kernels.cpp.o,Ginkgo,1.219,1.2,176.0,1,1.205022,0.808354,0.586942,0.176277,0.266595,0.260964,0.384285,0.178381,0.178424
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/base/device_matrix_data_kernels.cpp.o,Ginkgo,3.828,3.7939999999999996,202.0,1,3.81004,1.051509,0.570226,0.327859,0.446121,0.291095,2.743313,0.934592,0.934971
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/base/event_kernels.cpp.o,Ginkgo,0.683,0.665,150.0,1,0.666973,0.630681,0.536738,0.086416,0.135003,0.187448,0.026191,0.006818,0.006833
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/base/executor.cpp.o,Ginkgo,0.642,0.63,148.0,1,0.628191,0.580984,0.502282,0.073699,0.118713,0.165998,0.037856,0.010216,0.010228
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/base/index_set_kernels.cpp.o,Ginkgo,1.295,1.2790000000000001,166.0,1,1.277106,0.724845,0.563129,0.117952,0.188444,0.218813,0.540272,0.181393,0.181495
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/base/scoped_device_id.cpp.o,Ginkgo,0.26,0.253,115.96484375,1,0.248582,0.235338,0.210875,0.018082,0.033314,0.047611,0.007725,0.001517,0.001527
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/base/version.cpp.o,Ginkgo,0.278,0.27,119.921875,1,0.265972,0.257074,0.230148,0.026034,0.038919,0.041568,0.003878,0.001081,0.001089
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/components/prefix_sum_kernels.cpp.o,Ginkgo,0.848,0.8340000000000001,158.0,1,0.834621,0.627657,0.530023,0.081186,0.131911,0.174243,0.196933,0.060315,0.060349
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/distributed/assembly_kernels.cpp.o,Ginkgo,1.827,1.805,180.0,1,1.812504,0.795542,0.584677,0.146948,0.240862,0.244959,1.004091,0.361222,0.361356
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/distributed/index_map_kernels.cpp.o,Ginkgo,1.635,1.6159999999999999,184.0,1,1.617478,0.836317,0.586946,0.123944,0.257583,0.232542,0.768131,0.229656,0.229764
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/distributed/matrix_kernels.cpp.o,Ginkgo,1.901,1.8800000000000001,188.0,1,1.886508,0.853456,0.577287,0.177867,0.286253,0.258587,1.019841,0.344046,0.344193
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/distributed/partition_helpers_kernels.cpp.o,Ginkgo,1.119,1.103,160.0,1,1.104354,0.637582,0.493,0.110528,0.169301,0.182665,0.456666,0.114314,0.114346
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/distributed/partition_kernels.cpp.o,Ginkgo,0.968,0.9520000000000001,164.0,1,0.955046,0.686305,0.565279,0.089461,0.161828,0.208529,0.258097,0.068916,0.068957
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/distributed/vector_kernels.cpp.o,Ginkgo,0.887,0.871,172.0,1,0.874578,0.768278,0.576626,0.155783,0.245344,0.254066,0.094576,0.03196,0.03198
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/cholesky_kernels.cpp.o,Ginkgo,1.913,1.889,192.0,1,1.895423,0.876984,0.615856,0.151787,0.284942,0.278516,1.005071,0.326934,0.327059
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/elimination_forest_kernels.cpp.o,Ginkgo,1.699,1.678,190.0,1,1.684431,0.888256,0.602107,0.189286,0.313338,0.296285,0.782695,0.266988,0.267096
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/factorization_kernels.cpp.o,Ginkgo,2.487,2.462,204.0,1,2.470819,0.977674,0.613195,0.251625,0.367064,0.298899,1.478229,0.562745,0.563005
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/ic_kernels.cpp.o,Ginkgo,0.88,0.864,172.0,1,0.864642,0.777682,0.628541,0.144224,0.200404,0.244082,0.07514,0.026706,0.026727
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/ilu_kernels.cpp.o,Ginkgo,0.868,0.8520000000000001,174.0,1,0.85559,0.767549,0.621343,0.141312,0.197299,0.240341,0.076616,0.027197,0.027215
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/lu_kernels.cpp.o,Ginkgo,1.364,1.347,184.0,1,1.3486,0.827239,0.618973,0.144545,0.249322,0.263604,0.508437,0.172975,0.173039
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/par_ic_kernels.cpp.o,Ginkgo,1.008,0.991,188.0,1,0.991835,0.855639,0.637195,0.150085,0.265647,0.302651,0.122734,0.047144,0.047166
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/par_ict_kernels.cpp.o,Ginkgo,1.395,1.3760000000000001,194.0,1,1.377582,0.915036,0.649532,0.164441,0.294407,0.315063,0.448118,0.154809,0.154884
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/par_ilu_kernels.cpp.o,Ginkgo,0.967,0.9520000000000001,188.0,1,0.95016,0.848091,0.635605,0.148828,0.261004,0.296417,0.088764,0.031568,0.031587
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/factorization/par_ilut_kernels.cpp.o,Ginkgo,3.012,2.981,220.0,1,2.99306,1.117234,0.64668,0.267868,0.45472,0.367234,1.85926,0.659249,0.659566
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/batch_csr_kernels.cpp.o,Ginkgo,1.132,1.115,182.0,1,1.114598,0.84683,0.594377,0.198865,0.297583,0.272763,0.254537,0.097984,0.098019
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/batch_dense_kernels.cpp.o,Ginkgo,1.158,1.143,180.0,1,1.140716,0.825074,0.590192,0.18695,0.280357,0.263773,0.302637,0.120455,0.120497
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/batch_ell_kernels.cpp.o,Ginkgo,1.118,1.104,182.0,1,1.103546,0.820108,0.575662,0.193799,0.289552,0.266712,0.271507,0.105931,0.105962
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/coo_kernels.cpp.o,Ginkgo,1.769,1.7510000000000001,176.0,1,1.754996,0.757366,0.579159,0.152912,0.21007,0.204445,0.98681,0.471992,0.472148
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/csr_kernels.cpp.o,Ginkgo,7.912,7.853000000000001,302.8046875,1,7.886549,1.791125,0.662355,0.480919,0.987066,0.568226,6.070053,2.003376,2.004719
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/dense_kernels.cpp.o,Ginkgo,2.001,1.9809999999999999,214.0,1,1.982898,1.087908,0.605755,0.237528,0.502773,0.441119,0.880642,0.395347,0.395501
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/diagonal_kernels.cpp.o,Ginkgo,0.937,0.926,180.0,1,0.922998,0.819566,0.571735,0.1763,0.291085,0.274359,0.091291,0.034215,0.034236
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/ell_kernels.cpp.o,Ginkgo,2.033,2.016,180.0,1,2.015162,0.834064,0.593898,0.194673,0.259387,0.22278,1.167967,0.475078,0.475227
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/fbcsr_kernels.cpp.o,Ginkgo,6.085,6.044,248.74609375,1,6.059547,1.321471,0.606932,0.394148,0.639368,0.401886,4.718461,1.362789,1.363257
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/fft_kernels.cpp.o,Ginkgo,1.237,1.226,172.0,1,1.221709,0.770805,0.61008,0.136579,0.201722,0.23026,0.438159,0.166321,0.166389
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/sellp_kernels.cpp.o,Ginkgo,2.022,2.006,186.0,1,2.00486,0.820444,0.569411,0.166729,0.270905,0.255042,1.171373,0.472956,0.473124
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/matrix/sparsity_csr_kernels.cpp.o,Ginkgo,1.165,1.153,176.0,1,1.150304,0.758571,0.559903,0.128911,0.235848,0.241975,0.380018,0.151748,0.151814
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/multigrid/pgm_kernels.cpp.o,Ginkgo,0.922,0.912,172.0,1,0.90807,0.73881,0.570081,0.124598,0.209831,0.223013,0.158476,0.043779,0.0438
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/preconditioner/batch_jacobi_kernels.cpp.o,Ginkgo,1.145,1.1320000000000001,186.0,1,1.129992,0.865005,0.58846,0.225725,0.317815,0.286004,0.251191,0.084437,0.084466
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/preconditioner/isai_kernels.cpp.o,Ginkgo,2.027,2.006,202.0,1,2.004865,0.944648,0.625826,0.198728,0.33638,0.311063,1.043469,0.39862,0.398783
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/preconditioner/jacobi_kernels.cpp.o,Ginkgo,4.499,4.4670000000000005,212.0,1,4.478739,1.072695,0.656557,0.220192,0.408121,0.335629,3.389758,1.742971,1.743324
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/preconditioner/sor_kernels.cpp.o,Ginkgo,1.031,1.022,188.0,1,1.014132,0.862344,0.631209,0.211439,0.275584,0.300773,0.138092,0.047973,0.048003
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/reorder/rcm_kernels.cpp.o,Ginkgo,2.158,2.125,210.0,1,2.136069,1.108931,0.610864,0.28671,0.363607,0.303924,1.005265,0.316485,0.31674
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/solver/batch_bicgstab_kernels.cpp.o,Ginkgo,8.247,8.194,222.0,1,8.222256,1.111022,0.609274,0.407552,0.476963,0.326334,7.09362,3.716821,3.718374
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/solver/batch_cg_kernels.cpp.o,Ginkgo,5.254,5.218,220.0,1,5.233823,1.076447,0.585154,0.406956,0.475253,0.315895,4.140339,2.018597,2.019438
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/solver/cb_gmres_kernels.cpp.o,Ginkgo,3.838,3.8080000000000003,212.0,1,3.817141,1.066991,0.630693,0.295849,0.414415,0.285636,2.734233,0.976059,0.976414
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/solver/idr_kernels.cpp.o,Ginkgo,1.507,1.493,178.0,1,1.490706,0.77908,0.585724,0.145822,0.217097,0.225191,0.699284,0.310382,0.3105
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/solver/lower_trs_kernels.cpp.o,Ginkgo,0.977,0.9660000000000001,186.0,1,0.962235,0.855104,0.632776,0.145503,0.272358,0.312897,0.094134,0.035173,0.03519
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/solver/multigrid_kernels.cpp.o,Ginkgo,0.841,0.8320000000000001,164.0,1,0.827046,0.710663,0.573815,0.12811,0.188151,0.214361,0.105369,0.051592,0.051617
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/solver/upper_trs_kernels.cpp.o,Ginkgo,0.982,0.9720000000000001,190.0,1,0.967762,0.8564,0.636393,0.144068,0.271108,0.313395,0.098591,0.036848,0.03687
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/stop/criterion_kernels.cpp.o,Ginkgo,0.647,0.639,150.0,1,0.631491,0.59395,0.511629,0.075097,0.12418,0.178895,0.02709,0.013983,0.013997
+_deps/ginkgo-build/omp/CMakeFiles/ginkgo_omp.dir/stop/residual_norm_kernels.cpp.o,Ginkgo,0.833,0.8230000000000001,166.0,1,0.818401,0.716669,0.574448,0.12748,0.188304,0.21601,0.090465,0.045248,0.045268
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/base/batch_multi_vector_kernels.cpp.o,Ginkgo,1.135,1.121,172.0,1,1.11987,0.787497,0.566409,0.17794,0.268078,0.251613,0.320207,0.13866,0.138701
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/base/device_matrix_data_kernels.cpp.o,Ginkgo,3.659,3.6270000000000002,206.0,1,3.640231,1.041371,0.518187,0.332226,0.49056,0.315714,2.582941,0.891483,0.891797
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/base/event_kernels.cpp.o,Ginkgo,0.621,0.613,150.0,1,0.609316,0.578605,0.493223,0.078841,0.12336,0.169232,0.0217,0.005823,0.005835
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/base/index_set_kernels.cpp.o,Ginkgo,1.23,1.2169999999999999,160.0,1,1.216522,0.694125,0.534192,0.11195,0.184462,0.204913,0.511458,0.175757,0.175838
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/base/scoped_device_id.cpp.o,Ginkgo,0.257,0.252,115.90625,1,0.244498,0.23135,0.207206,0.017743,0.032904,0.046813,0.008219,0.001872,0.001882
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/base/version.cpp.o,Ginkgo,0.275,0.27,122.0,1,0.262331,0.253659,0.226786,0.025766,0.038537,0.041962,0.003711,0.001093,0.001102
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/components/absolute_array_kernels.cpp.o,Ginkgo,0.624,0.616,150.0,1,0.608552,0.574023,0.496645,0.073006,0.119533,0.165937,0.024881,0.011472,0.011485
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/components/fill_array_kernels.cpp.o,Ginkgo,0.661,0.653,150.0,1,0.645989,0.572467,0.492025,0.072353,0.121686,0.16537,0.064532,0.021689,0.021701
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/components/format_conversion_kernels.cpp.o,Ginkgo,0.664,0.656,150.0,1,0.651194,0.594495,0.517446,0.072829,0.120216,0.171226,0.047889,0.022637,0.022651
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/components/precision_conversion_kernels.cpp.o,Ginkgo,0.628,0.62,150.0,1,0.613404,0.570007,0.490742,0.071492,0.121188,0.165313,0.034554,0.007006,0.007016
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/components/prefix_sum_kernels.cpp.o,Ginkgo,0.66,0.652,150.0,1,0.6467,0.563991,0.485966,0.072232,0.117078,0.162889,0.073687,0.025821,0.02584
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/components/range_minimum_query_kernels.cpp.o,Ginkgo,1.098,1.087,154.0,1,1.084091,0.922372,0.506194,0.069217,0.460471,0.200848,0.151627,0.045962,0.045979
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/components/reduce_array_kernels.cpp.o,Ginkgo,0.656,0.649,156.0,1,0.641118,0.601201,0.489123,0.071679,0.153812,0.195371,0.030177,0.009024,0.009036
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/distributed/assembly_kernels.cpp.o,Ginkgo,1.828,1.813,178.0,1,1.809394,0.828738,0.610092,0.152768,0.256515,0.261389,0.96686,0.358335,0.35851
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/distributed/index_map_kernels.cpp.o,Ginkgo,1.342,1.329,170.0,1,1.322519,0.754354,0.559773,0.115489,0.223304,0.22569,0.555718,0.161088,0.161166
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/distributed/matrix_kernels.cpp.o,Ginkgo,1.434,1.395,180.0,1,1.417392,0.821146,0.58659,0.160282,0.269178,0.260271,0.582864,0.174026,0.174112
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/distributed/partition_helpers_kernels.cpp.o,Ginkgo,1.222,1.2089999999999999,162.0,1,1.206979,0.67773,0.501513,0.121,0.196037,0.194625,0.518136,0.131023,0.131062
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/distributed/partition_kernels.cpp.o,Ginkgo,0.894,0.885,162.0,1,0.878158,0.666176,0.528695,0.112255,0.179322,0.20277,0.200919,0.061041,0.061072
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/distributed/vector_kernels.cpp.o,Ginkgo,0.852,0.8440000000000001,168.0,1,0.835627,0.755883,0.570122,0.15117,0.241666,0.254204,0.06748,0.019897,0.019913
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/cholesky_kernels.cpp.o,Ginkgo,1.938,1.9200000000000002,186.0,1,1.921656,0.867846,0.603815,0.153303,0.293235,0.271919,1.040053,0.351668,0.351818
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/elimination_forest_kernels.cpp.o,Ginkgo,1.608,1.5919999999999999,188.0,1,1.59235,0.873545,0.591908,0.18608,0.314803,0.288542,0.705007,0.241098,0.241177
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/factorization_kernels.cpp.o,Ginkgo,2.07,2.0509999999999997,198.0,1,2.053587,0.949589,0.609297,0.235391,0.357042,0.309155,1.089854,0.402537,0.402714
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/ic_kernels.cpp.o,Ginkgo,1.026,1.013,188.0,1,1.011906,0.851451,0.631514,0.146378,0.268309,0.301752,0.146834,0.045008,0.045034
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/ilu_kernels.cpp.o,Ginkgo,1.037,1.026,188.0,1,1.021086,0.854775,0.636971,0.146219,0.267074,0.303028,0.152892,0.045382,0.045407
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/lu_kernels.cpp.o,Ginkgo,1.33,1.3179999999999998,182.0,1,1.313594,0.82197,0.613701,0.14411,0.253568,0.267818,0.478784,0.16265,0.162708
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/par_ic_kernels.cpp.o,Ginkgo,0.944,0.933,184.0,1,0.929063,0.827567,0.613854,0.144473,0.264071,0.290139,0.088723,0.032692,0.032711
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/par_ict_kernels.cpp.o,Ginkgo,1.278,1.264,192.0,1,1.260149,0.871432,0.624589,0.154654,0.283072,0.303249,0.375195,0.124295,0.124351
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/par_ilu_kernels.cpp.o,Ginkgo,0.923,0.912,180.0,1,0.908488,0.829789,0.626279,0.144007,0.25627,0.2958,0.065767,0.021199,0.021287
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/factorization/par_ilut_kernels.cpp.o,Ginkgo,2.74,2.715,212.0,1,2.722848,1.081221,0.631606,0.256369,0.448459,0.36067,1.625646,0.595562,0.59582
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/batch_csr_kernels.cpp.o,Ginkgo,1.058,1.046,180.0,1,1.044173,0.828874,0.581161,0.196432,0.295951,0.27341,0.202613,0.068466,0.06849
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/batch_dense_kernels.cpp.o,Ginkgo,1.08,1.067,176.0,1,1.064194,0.808108,0.576287,0.185217,0.27957,0.259149,0.24391,0.09094,0.090971
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/batch_ell_kernels.cpp.o,Ginkgo,1.068,1.0539999999999998,180.0,1,1.052922,0.82104,0.574511,0.195699,0.294286,0.273176,0.219046,0.07669,0.076715
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/coo_kernels.cpp.o,Ginkgo,1.079,1.0659999999999998,176.0,1,1.061694,0.779422,0.563547,0.1681,0.261058,0.239303,0.27089,0.132087,0.132139
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/csr_kernels.cpp.o,Ginkgo,6.09,6.0409999999999995,298.0,1,6.061444,1.708527,0.62828,0.40012,0.996454,0.607019,4.327789,1.507455,1.508149
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/dense_kernels.cpp.o,Ginkgo,3.237,3.21,224.0,1,3.215791,1.151123,0.593194,0.236863,0.572099,0.447835,2.04948,0.95468,0.954959
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/diagonal_kernels.cpp.o,Ginkgo,1.083,1.0699999999999998,180.0,1,1.069643,0.821356,0.567048,0.173378,0.298198,0.272292,0.235658,0.104705,0.104743
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/ell_kernels.cpp.o,Ginkgo,1.351,1.335,184.0,1,1.334493,0.861892,0.575624,0.176717,0.327513,0.293543,0.458718,0.217635,0.21771
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/fbcsr_kernels.cpp.o,Ginkgo,6.532,6.477,250.65234375,1,6.504623,1.413948,0.633703,0.477623,0.706729,0.435965,5.067607,1.362975,1.363419
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/fft_kernels.cpp.o,Ginkgo,1.222,1.2089999999999999,170.0,1,1.204583,0.780325,0.620656,0.13813,0.20658,0.231016,0.412118,0.148599,0.148666
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/hybrid_kernels.cpp.o,Ginkgo,1.16,1.1440000000000001,202.0,1,1.14461,0.96371,0.567229,0.222886,0.437859,0.393302,0.164784,0.055634,0.055652
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/permutation_kernels.cpp.o,Ginkgo,0.768,0.756,164.0,1,0.754688,0.728447,0.601629,0.12514,0.186884,0.230425,0.014465,0.007003,0.007014
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/scaled_permutation_kernels.cpp.o,Ginkgo,0.755,0.743,158.0,1,0.741399,0.687264,0.556996,0.125413,0.181456,0.202247,0.043342,0.020754,0.020767
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/sellp_kernels.cpp.o,Ginkgo,1.371,1.354,186.0,1,1.356182,0.860854,0.573821,0.180085,0.330643,0.296086,0.481957,0.190277,0.190342
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/matrix/sparsity_csr_kernels.cpp.o,Ginkgo,1.205,1.188,172.0,1,1.188647,0.757459,0.557558,0.12752,0.24154,0.241284,0.419332,0.170097,0.170163
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/multigrid/pgm_kernels.cpp.o,Ginkgo,1.374,1.357,188.0,1,1.356694,0.877215,0.603922,0.169529,0.303277,0.273384,0.466087,0.156719,0.15679
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/preconditioner/batch_jacobi_kernels.cpp.o,Ginkgo,1.12,1.101,184.0,1,1.105847,0.875987,0.610416,0.22723,0.31269,0.291237,0.216581,0.073801,0.073829
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/preconditioner/isai_kernels.cpp.o,Ginkgo,1.845,1.823,194.0,1,1.828431,0.937206,0.627852,0.193431,0.335624,0.310131,0.876844,0.334131,0.334257
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/preconditioner/jacobi_kernels.cpp.o,Ginkgo,5.562,5.514,220.0,1,5.540662,1.200638,0.65725,0.297837,0.531223,0.369788,4.322123,2.033511,2.034103
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/preconditioner/sor_kernels.cpp.o,Ginkgo,0.987,0.9720000000000001,184.0,1,0.970019,0.85178,0.625417,0.207151,0.273378,0.295765,0.104501,0.028367,0.028386
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/reorder/rcm_kernels.cpp.o,Ginkgo,1.179,1.163,176.0,1,1.162194,0.789466,0.605238,0.156576,0.223674,0.238182,0.360454,0.130956,0.131025
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/batch_bicgstab_kernels.cpp.o,Ginkgo,7.733,7.676,218.0,1,7.70896,1.097288,0.607583,0.400818,0.469978,0.322608,6.593608,3.472748,3.47391
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/batch_cg_kernels.cpp.o,Ginkgo,4.798,4.756,212.0,1,4.774556,1.077265,0.607634,0.390928,0.460605,0.325202,3.679956,1.776258,1.776865
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/bicg_kernels.cpp.o,Ginkgo,0.857,0.8380000000000001,164.0,1,0.836857,0.69796,0.55746,0.124771,0.186133,0.213303,0.127835,0.050842,0.05086
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/bicgstab_kernels.cpp.o,Ginkgo,0.913,0.9,164.0,1,0.896849,0.711223,0.565561,0.126143,0.19121,0.213981,0.174654,0.0701,0.070126
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/cb_gmres_kernels.cpp.o,Ginkgo,2.086,2.061,180.0,1,2.067251,0.838019,0.570748,0.170371,0.288315,0.241433,1.215862,0.538612,0.538742
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/cg_kernels.cpp.o,Ginkgo,0.823,0.81,164.0,1,0.804649,0.701308,0.561414,0.12432,0.18573,0.215859,0.092587,0.039613,0.039635
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/cgs_kernels.cpp.o,Ginkgo,0.869,0.855,164.0,1,0.853673,0.690459,0.550002,0.123452,0.185293,0.206114,0.15298,0.061869,0.061891
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/chebyshev_kernels.cpp.o,Ginkgo,0.895,0.881,180.0,1,0.877385,0.813144,0.632556,0.174465,0.235163,0.26948,0.052178,0.023001,0.023023
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/common_gmres_kernels.cpp.o,Ginkgo,0.999,0.9810000000000001,176.0,1,0.984165,0.801862,0.643835,0.14761,0.212407,0.255182,0.169927,0.074706,0.074734
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/fcg_kernels.cpp.o,Ginkgo,0.817,0.804,160.0,1,0.801235,0.692015,0.553017,0.123459,0.184467,0.212676,0.098729,0.042359,0.042377
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/gcr_kernels.cpp.o,Ginkgo,0.892,0.878,174.0,1,0.875592,0.781855,0.629797,0.14388,0.208092,0.253982,0.081071,0.038531,0.038552
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/gmres_kernels.cpp.o,Ginkgo,0.915,0.899,170.0,1,0.900431,0.759398,0.611071,0.139701,0.202081,0.243148,0.128683,0.064012,0.064046
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/idr_kernels.cpp.o,Ginkgo,1.139,1.124,170.0,1,1.125919,0.728249,0.564207,0.131447,0.205186,0.212003,0.386259,0.18318,0.183232
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/ir_kernels.cpp.o,Ginkgo,0.623,0.612,150.0,1,0.609435,0.59426,0.510815,0.077005,0.124575,0.178758,0.005612,0.00144,0.001449
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/lower_trs_kernels.cpp.o,Ginkgo,1.021,1.007,186.0,1,1.00172,0.9119,0.672262,0.155381,0.297091,0.337911,0.075677,0.026359,0.02638
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/minres_kernels.cpp.o,Ginkgo,0.883,0.868,166.0,1,0.869514,0.720817,0.563713,0.132825,0.201727,0.215165,0.138093,0.059816,0.05984
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/multigrid_kernels.cpp.o,Ginkgo,0.823,0.809,162.0,1,0.807888,0.707545,0.569129,0.130712,0.190685,0.216449,0.089063,0.042626,0.042645
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/pipe_cg_kernels.cpp.o,Ginkgo,0.963,0.9480000000000001,162.0,1,0.948993,0.724959,0.575025,0.129651,0.195828,0.220138,0.212806,0.107571,0.107598
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/solver/upper_trs_kernels.cpp.o,Ginkgo,0.961,0.946,186.0,1,0.943812,0.852675,0.636074,0.141632,0.270504,0.309851,0.077938,0.028408,0.028428
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/stop/criterion_kernels.cpp.o,Ginkgo,0.644,0.631,150.0,1,0.628266,0.597743,0.517546,0.073585,0.122325,0.179075,0.021253,0.011293,0.011307
+_deps/ginkgo-build/reference/CMakeFiles/ginkgo_reference.dir/stop/residual_norm_kernels.cpp.o,Ginkgo,0.771,0.757,162.0,1,0.756832,0.711482,0.569025,0.130657,0.191371,0.221296,0.034225,0.013,0.013012
+_deps/kokkos-build/CMakeFiles/impl_git_version.dir/generated/Kokkos_Version_Info.cpp.o,Kokkos,0.176,0.16799999999999998,108.0,1,0.163914,0.144526,0.13058,0.011679,0.022009,0.032516,0.01514,0.002709,0.002719
+_deps/kokkos-build/algorithms/src/CMakeFiles/kokkosalgorithms.dir/KokkosAlgorithms_dummy.cpp.o,Kokkos,0.024,0.017,68.0,1,0.012202,0.00095,0.0,7e-06,0.0,0.0,0.008196,0.001447,0.00146
+_deps/kokkos-build/containers/src/CMakeFiles/kokkoscontainers.dir/impl/Kokkos_UnorderedMap_impl.cpp.o,Kokkos,0.894,0.8500000000000001,174.0,1,0.879846,0.837228,0.752634,0.080411,0.136167,0.182492,0.030733,0.006457,0.006468
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/OpenMP/Kokkos_OpenMP.cpp.o,Kokkos,0.812,0.795,158.0,1,0.796088,0.691262,0.589517,0.089795,0.129724,0.150214,0.094188,0.020657,0.020674
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/OpenMP/Kokkos_OpenMP_Instance.cpp.o,Kokkos,0.952,0.931,172.0,1,0.934199,0.822442,0.724467,0.081258,0.135489,0.178558,0.099281,0.027734,0.027752
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/Serial/Kokkos_Serial.cpp.o,Kokkos,0.956,0.926,178.0,1,0.942176,0.825985,0.709594,0.102968,0.157316,0.193037,0.103974,0.02313,0.023148
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Abort.cpp.o,Kokkos,0.289,0.274,117.84375,1,0.276927,0.263765,0.233588,0.015755,0.030317,0.06046,0.006873,0.001502,0.001511
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_CPUDiscovery.cpp.o,Kokkos,0.188,0.177,110.0,1,0.175208,0.142789,0.120188,0.011319,0.021462,0.031233,0.024862,0.00613,0.006144
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Command_Line_Parsing.cpp.o,Kokkos,2.123,2.092,158.0,1,2.104891,0.70737,0.376424,0.250058,0.271391,0.173275,1.382324,0.439827,0.44003
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Core.cpp.o,Kokkos,2.858,2.811,222.0,1,2.83804,1.237341,0.804902,0.315857,0.377257,0.300874,1.58235,0.516853,0.517103
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Error.cpp.o,Kokkos,0.914,0.8919999999999999,170.0,1,0.899702,0.818327,0.723383,0.085439,0.1376,0.179828,0.066414,0.016309,0.016326
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_ExecPolicy.cpp.o,Kokkos,0.875,0.8550000000000001,168.0,1,0.857146,0.787934,0.700683,0.080429,0.133931,0.173653,0.05352,0.007916,0.007928
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_HostBarrier.cpp.o,Kokkos,0.353,0.331,130.0,1,0.340884,0.319581,0.297483,0.019272,0.047613,0.061573,0.014152,0.003663,0.003674
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_HostSpace.cpp.o,Kokkos,0.617,0.5990000000000001,139.890625,1,0.60179,0.525733,0.466571,0.052019,0.085031,0.10641,0.063439,0.02538,0.025402
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_HostSpace_deepcopy.cpp.o,Kokkos,1.121,1.087,174.0,1,1.106043,0.835847,0.707982,0.106938,0.165148,0.189206,0.257748,0.076675,0.076719
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_HostThreadTeam.cpp.o,Kokkos,0.366,0.356,127.8828125,1,0.351545,0.297449,0.277388,0.01467,0.032176,0.05964,0.04436,0.013254,0.013269
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_MemoryPool.cpp.o,Kokkos,0.254,0.24,108.0,1,0.242017,0.20251,0.179878,0.014987,0.026496,0.039263,0.034445,0.006562,0.006573
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Profiling.cpp.o,Kokkos,2.23,2.199,180.0,1,2.214836,0.865549,0.538784,0.253346,0.292907,0.208639,1.335949,0.452497,0.452716
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_SharedAlloc.cpp.o,Kokkos,0.909,0.876,172.0,1,0.893884,0.811534,0.723166,0.080397,0.134134,0.17506,0.067889,0.012207,0.012221
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_Stacktrace.cpp.o,Kokkos,0.413,0.397,121.89453125,1,0.400568,0.273806,0.240284,0.018506,0.032999,0.062106,0.119674,0.033524,0.033542
+_deps/kokkos-build/core/src/CMakeFiles/kokkoscore.dir/impl/Kokkos_hwloc.cpp.o,Kokkos,0.907,0.889,172.0,1,0.890959,0.805968,0.712514,0.082454,0.135696,0.182479,0.068661,0.013209,0.013223
+_deps/kokkos-build/simd/src/CMakeFiles/kokkossimd.dir/Kokkos_SIMD_dummy.cpp.o,Kokkos,0.025,0.017,66.0,1,0.013298,0.001103,0.0,1.4e-05,0.0,0.0,0.009199,0.001451,0.001463
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_abbrev.c.o,other,0.044,0.041,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_alloc.c.o,other,0.066,0.061,90.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_arange.c.o,other,0.056,0.053,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_crc.c.o,other,0.024,0.020999999999999998,82.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_crc32.c.o,other,0.028,0.026,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_debug_sup.c.o,other,0.026,0.025,82.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_debugaddr.c.o,other,0.046,0.043,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_debuglink.c.o,other,0.07,0.066,90.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_debugnames.c.o,other,0.115,0.111,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_die_deliv.c.o,other,0.179,0.17400000000000002,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_dsc.c.o,other,0.041,0.039,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_elf_load_headers.c.o,other,0.142,0.137,92.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_elf_rel_detector.c.o,other,0.02,0.018,80.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_elfread.c.o,other,0.056,0.05399999999999999,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_error.c.o,other,0.03,0.027,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_fill_in_attr_form.c.o,other,0.028,0.026000000000000002,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_find_sigref.c.o,other,0.036,0.033,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_fission_to_cu.c.o,other,0.038,0.035,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_form.c.o,other,0.113,0.111,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_form_class_names.c.o,other,0.021,0.019,80.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_frame.c.o,other,0.22,0.21600000000000003,96.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_frame2.c.o,other,0.103,0.09999999999999999,92.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_gdbindex.c.o,other,0.051,0.048,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_generic_init.c.o,other,0.038,0.035,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_global.c.o,other,0.099,0.09599999999999999,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_gnu_index.c.o,other,0.068,0.065,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_groups.c.o,other,0.043,0.040999999999999995,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_harmless.c.o,other,0.039,0.036000000000000004,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_init_finish.c.o,other,0.108,0.10099999999999999,92.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_leb.c.o,other,0.036,0.033,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_line.c.o,other,0.242,0.23800000000000002,94.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_loc.c.o,other,0.102,0.09899999999999999,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_locationop_read.c.o,other,0.056,0.053,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_loclists.c.o,other,0.093,0.09,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_machoread.c.o,other,0.111,0.107,90.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_macro.c.o,other,0.041,0.038,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_macro5.c.o,other,0.106,0.103,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_memcpy_swap.c.o,other,0.019,0.017,82.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_names.c.o,other,0.084,0.081,82.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_object_detector.c.o,other,0.071,0.068,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_object_read_common.c.o,other,0.022,0.019,82.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_peread.c.o,other,0.066,0.063,90.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_print_lines.c.o,other,0.171,0.167,94.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_query.c.o,other,0.127,0.123,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_ranges.c.o,other,0.042,0.039,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_rnglists.c.o,other,0.099,0.097,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_safe_arithmetic.c.o,other,0.03,0.024,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_safe_strcpy.c.o,other,0.02,0.015,82.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_secname_ck.c.o,other,0.023,0.02,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_seekr.c.o,other,0.028,0.025,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_setup_sections.c.o,other,0.06,0.045,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_str_offsets.c.o,other,0.05,0.047,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_string.c.o,other,0.087,0.08399999999999999,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_stringsection.c.o,other,0.027,0.024,82.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_tied.c.o,other,0.033,0.03,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_tsearchhash.c.o,other,0.055,0.052,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_util.c.o,other,0.09,0.087,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/libdwarf-build/src/lib/libdwarf/CMakeFiles/dwarf.dir/dwarf_xu_index.c.o,other,0.063,0.060000000000000005,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/umpire-build/src/tpl/umpire/camp/CMakeFiles/camp.dir/src/errors.cpp.o,Umpire,0.229,0.225,112.0,1,0.216867,0.207507,0.19557,0.011036,0.014268,0.028446,0.004662,0.001861,0.001869
+_deps/umpire-build/src/tpl/umpire/judy/CMakeFiles/umpire_tpl_judy.dir/judy.c.o,Umpire,0.17,0.166,90.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/umpire-build/src/umpire/CMakeFiles/umpire.dir/Allocator.cpp.o,Umpire,0.95,0.9400000000000001,166.0,1,0.934194,0.82743,0.472917,0.343526,0.367915,0.186603,0.095988,0.030669,0.030692
+_deps/umpire-build/src/umpire/CMakeFiles/umpire.dir/ResourceManager.cpp.o,Umpire,4.122,4.089,198.0,1,4.097793,1.094164,0.493254,0.419551,0.447283,0.228564,2.987374,1.054567,1.055093
+_deps/umpire-build/src/umpire/CMakeFiles/umpire.dir/Umpire.cpp.o,Umpire,2.373,2.347,186.0,1,2.355925,0.966057,0.539081,0.35843,0.38746,0.239772,1.376241,0.481601,0.481778
+_deps/umpire-build/src/umpire/event/CMakeFiles/umpire_event.dir/event_store_recorder.cpp.o,Umpire,0.325,0.32,115.890625,1,0.311447,0.298853,0.272365,0.025181,0.032218,0.054793,0.006651,0.002966,0.002978
+_deps/umpire-build/src/umpire/event/CMakeFiles/umpire_event.dir/json_file_store.cpp.o,Umpire,3.637,3.6069999999999998,228.0,1,3.613308,1.319498,0.566583,0.550514,0.575232,0.40408,2.275913,0.778134,0.778507
+_deps/umpire-build/src/umpire/event/CMakeFiles/umpire_event.dir/quest_database.cpp.o,Umpire,0.395,0.388,128.0,1,0.381299,0.314315,0.268794,0.023944,0.036223,0.059784,0.061112,0.013726,0.01374
+_deps/umpire-build/src/umpire/event/CMakeFiles/umpire_event.dir/recorder_factory.cpp.o,Umpire,0.157,0.15300000000000002,106.0,1,0.14376,0.124315,0.109462,0.010385,0.011728,0.016415,0.015695,0.005074,0.005087
+_deps/umpire-build/src/umpire/op/CMakeFiles/umpire_op.dir/GenericReallocateOperation.cpp.o,Umpire,0.919,0.908,162.0,1,0.904189,0.847691,0.487236,0.353699,0.38046,0.18954,0.046087,0.013988,0.014002
+_deps/umpire-build/src/umpire/op/CMakeFiles/umpire_op.dir/HostCopyOperation.cpp.o,Umpire,0.294,0.28700000000000003,113.87890625,1,0.278754,0.268369,0.248146,0.019171,0.025736,0.043988,0.005005,0.001984,0.001995
+_deps/umpire-build/src/umpire/op/CMakeFiles/umpire_op.dir/HostMemsetOperation.cpp.o,Umpire,0.29,0.28500000000000003,111.8828125,1,0.276267,0.26596,0.246053,0.018822,0.025333,0.043172,0.005017,0.001975,0.001986
+_deps/umpire-build/src/umpire/op/CMakeFiles/umpire_op.dir/HostReallocateOperation.cpp.o,Umpire,2.104,2.087,172.0,1,2.086757,0.866248,0.472008,0.352713,0.378536,0.192582,1.20843,0.416735,0.416892
+_deps/umpire-build/src/umpire/op/CMakeFiles/umpire_op.dir/MemoryOperation.cpp.o,Umpire,0.626,0.618,133.87890625,1,0.610697,0.507334,0.35236,0.143819,0.163938,0.059148,0.096246,0.030808,0.03083
+_deps/umpire-build/src/umpire/op/CMakeFiles/umpire_op.dir/MemoryOperationRegistry.cpp.o,Umpire,1.98,1.962,155.84765625,1,1.963659,0.634715,0.373497,0.184732,0.214798,0.10427,1.319232,0.440315,0.440478
+_deps/umpire-build/src/umpire/resource/CMakeFiles/umpire_resource.dir/FileMemoryResource.cpp.o,Umpire,1.907,1.888,151.7265625,1,1.890708,0.607294,0.376854,0.170584,0.194188,0.075331,1.274556,0.444138,0.444301
+_deps/umpire-build/src/umpire/resource/CMakeFiles/umpire_resource.dir/FileMemoryResourceFactory.cpp.o,Umpire,0.568,0.561,135.87890625,1,0.553708,0.53352,0.372493,0.148493,0.175023,0.071508,0.013235,0.004226,0.004236
+_deps/umpire-build/src/umpire/resource/CMakeFiles/umpire_resource.dir/HostResourceFactory.cpp.o,Umpire,2.128,2.108,174.0,1,2.112639,0.887145,0.48362,0.353761,0.385969,0.203102,1.213709,0.421201,0.421358
+_deps/umpire-build/src/umpire/resource/CMakeFiles/umpire_resource.dir/MemoryResource.cpp.o,Umpire,0.273,0.267,117.91796875,1,0.260589,0.24257,0.227193,0.013219,0.01953,0.039633,0.012769,0.003199,0.003209
+_deps/umpire-build/src/umpire/resource/CMakeFiles/umpire_resource.dir/MemoryResourceRegistry.cpp.o,Umpire,1.933,1.913,149.83203125,1,1.913216,0.627579,0.379815,0.174469,0.210556,0.091896,1.276087,0.429966,0.430125
+_deps/umpire-build/src/umpire/resource/CMakeFiles/umpire_resource.dir/NullMemoryResource.cpp.o,Umpire,1.844,1.8259999999999998,149.81640625,1,1.829051,0.571909,0.365695,0.160356,0.180817,0.068994,1.248738,0.434142,0.434294
+_deps/umpire-build/src/umpire/resource/CMakeFiles/umpire_resource.dir/NullMemoryResourceFactory.cpp.o,Umpire,0.577,0.5700000000000001,133.9296875,1,0.561626,0.534221,0.367874,0.152628,0.179283,0.071665,0.020261,0.005346,0.005359
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/AlignedAllocator.cpp.o,Umpire,0.754,0.7000000000000001,137.74609375,1,0.740577,0.639874,0.471137,0.156978,0.178634,0.078114,0.093235,0.030881,0.030899
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/AllocationAdvisor.cpp.o,Umpire,0.922,0.911,162.0,1,0.903056,0.864638,0.496006,0.364341,0.391438,0.20828,0.027564,0.010627,0.010643
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/AllocationPrefetcher.cpp.o,Umpire,0.898,0.888,162.0,1,0.88369,0.847527,0.494184,0.349621,0.376352,0.204872,0.025135,0.008574,0.008586
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/AllocationStrategy.cpp.o,Umpire,0.329,0.323,121.9921875,1,0.317122,0.273954,0.248919,0.018976,0.02536,0.044698,0.037737,0.011788,0.011799
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/DynamicPoolList.cpp.o,Umpire,2.408,2.387,182.0,1,2.389837,0.932467,0.488096,0.3779,0.407499,0.217144,1.444466,0.50981,0.509998
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/FixedPool.cpp.o,Umpire,0.923,0.911,149.6953125,1,0.906247,0.606001,0.391397,0.164765,0.185902,0.073971,0.291709,0.041818,0.041842
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/MixedPool.cpp.o,Umpire,0.724,0.7160000000000001,143.69921875,1,0.707635,0.59983,0.403462,0.17741,0.204566,0.103881,0.099247,0.025289,0.025309
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/MonotonicAllocationStrategy.cpp.o,Umpire,2.194,2.164,172.0,1,2.174241,0.88737,0.48304,0.360183,0.386553,0.19541,1.274922,0.448314,0.448475
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/NamedAllocationStrategy.cpp.o,Umpire,0.583,0.5760000000000001,135.69921875,1,0.567985,0.543519,0.385688,0.155154,0.175772,0.069874,0.016837,0.005634,0.005647
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/NamingShim.cpp.o,Umpire,0.601,0.5930000000000001,137.7265625,1,0.586912,0.545316,0.388251,0.153373,0.174273,0.069936,0.034054,0.008838,0.00885
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/QuickPool.cpp.o,Umpire,2.185,2.16,157.76171875,1,2.169521,0.687008,0.396726,0.196614,0.224761,0.11985,1.466189,0.505906,0.506108
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/ResourceAwarePool.cpp.o,Umpire,2.733,2.7110000000000003,194.0,1,2.712722,1.04099,0.509669,0.404828,0.447187,0.251431,1.657355,0.570591,0.570827
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/SizeLimiter.cpp.o,Umpire,0.937,0.928,164.0,1,0.919949,0.832443,0.475908,0.348214,0.374258,0.182943,0.07702,0.023135,0.023151
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/SlotPool.cpp.o,Umpire,1.815,1.799,147.88671875,1,1.796076,0.585071,0.390013,0.153339,0.173841,0.070922,1.202622,0.413561,0.413693
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/ThreadSafeAllocator.cpp.o,Umpire,0.862,0.8530000000000001,164.0,1,0.848277,0.822458,0.47436,0.34553,0.371245,0.189679,0.015691,0.005027,0.005038
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/mixins/AlignedAllocation.cpp.o,Umpire,0.317,0.312,119.9140625,1,0.305413,0.294314,0.265123,0.027964,0.03723,0.055799,0.005387,0.001571,0.001581
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/mixins/AllocateNull.cpp.o,Umpire,0.875,0.8660000000000001,164.0,1,0.86053,0.842182,0.480158,0.360427,0.386578,0.192204,0.007434,0.00353,0.003542
+_deps/umpire-build/src/umpire/strategy/CMakeFiles/umpire_strategy.dir/mixins/Inspector.cpp.o,Umpire,2.09,2.072,172.0,1,2.074157,0.863157,0.473729,0.349539,0.375321,0.183372,1.199032,0.412316,0.412473
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/AllocationMap.cpp.o,Umpire,1.899,1.881,151.87109375,1,1.884383,0.572521,0.355385,0.160299,0.180709,0.071778,1.303864,0.464739,0.464899
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/FixedMallocPool.cpp.o,Umpire,0.608,0.6,135.8671875,1,0.592509,0.484597,0.322745,0.14738,0.1671,0.056694,0.101522,0.029325,0.029347
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/Logger.cpp.o,Umpire,0.213,0.209,112.0,1,0.199423,0.168999,0.153689,0.010885,0.013733,0.025111,0.026347,0.007718,0.00773
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/MPI.cpp.o,Umpire,1.838,1.822,145.9140625,1,1.821075,0.578809,0.381609,0.15454,0.17518,0.071222,1.233913,0.424178,0.424328
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/OutputBuffer.cpp.o,Umpire,0.134,0.13,102.0,1,0.122642,0.106251,0.093263,0.010701,0.011901,0.015625,0.012978,0.005187,0.0052
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/allocation_statistics.cpp.o,Umpire,0.258,0.253,116.0,1,0.246589,0.235795,0.21618,0.016368,0.019293,0.034282,0.005745,0.001382,0.001392
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/detect_vendor.cpp.o,Umpire,0.099,0.094,92.0,1,0.085619,0.078489,0.068037,0.009664,0.010787,0.012541,0.003319,0.001051,0.001062
+_deps/umpire-build/src/umpire/util/CMakeFiles/umpire_util.dir/io.cpp.o,Umpire,1.84,1.8219999999999998,151.890625,1,1.824004,0.571953,0.365929,0.158767,0.179975,0.066401,1.243542,0.431769,0.431936
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/debug.c.o,other,0.013,0.011,62.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/entropy_common.c.o,other,0.076,0.07200000000000001,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/error_private.c.o,other,0.03,0.028,80.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/fse_decompress.c.o,other,0.116,0.112,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/pool.c.o,other,0.054,0.051000000000000004,90.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/threading.c.o,other,0.019,0.016,66.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/xxhash.c.o,other,0.074,0.071,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/zstd_common.c.o,other,0.039,0.036,84.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/fse_compress.c.o,other,0.108,0.104,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/hist.c.o,other,0.066,0.063,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/huf_compress.c.o,other,0.342,0.337,92.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress.c.o,other,0.667,0.658,100.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress_literals.c.o,other,0.075,0.057999999999999996,86.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress_sequences.c.o,other,0.101,0.09799999999999999,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress_superblock.c.o,other,0.109,0.106,90.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_double_fast.c.o,other,0.588,0.5680000000000001,102.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_fast.c.o,other,0.561,0.555,98.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_lazy.c.o,other,2.112,2.081,108.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_ldm.c.o,other,0.14,0.138,92.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_opt.c.o,other,0.549,0.543,96.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstdmt_compress.c.o,other,0.197,0.19299999999999998,94.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/huf_decompress.c.o,other,0.564,0.558,94.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/zstd_ddict.c.o,other,0.052,0.048,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/zstd_decompress.c.o,other,0.219,0.214,94.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/zstd_decompress_block.c.o,other,0.639,0.632,102.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/cover.c.o,other,0.149,0.14500000000000002,88.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/divsufsort.c.o,other,0.451,0.445,96.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/fastcover.c.o,other,0.103,0.1,94.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/zdict.c.o,other,0.215,0.21100000000000002,94.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+examples/neoIcoFoam/CMakeFiles/neoIcoFoam.dir/neoIcoFoam.cpp.o,NeoFOAM examples,23.843,23.677000000000003,1161.16796875,1,23.775427,10.5036,4.827878,4.959287,5.807587,4.002241,13.136724,4.635859,4.640498
+examples/neoPimpleFoam/CMakeFiles/neoPimpleFoam.dir/neoPimpleFoam.cpp.o,NeoFOAM examples,23.311,23.152,1160.28515625,1,23.251008,9.785605,4.485454,4.502659,5.398417,3.583513,13.352586,4.683833,4.688588
+examples/neoPisoFoam/CMakeFiles/neoPisoFoam.dir/neoPisoFoam.cpp.o,NeoFOAM examples,23.97,23.8,1160.8359375,1,23.900113,9.822904,4.494119,4.545401,5.43265,3.671925,13.955103,4.689414,4.694366
+examples/neoSimpleFoam/CMakeFiles/neoSimpleFoam.dir/neoSimpleFoam.cpp.o,NeoFOAM examples,23.159,23.009,1161.27734375,1,23.097109,10.093291,4.627974,4.669024,5.582705,3.781982,12.8841,4.48746,4.492055
+src/CMakeFiles/NeoFOAM.dir/algorithms/pressureVelocityCoupling.cpp.o,NeoFOAM lib,13.533,13.363,891.0078125,1,13.490547,7.346855,3.722413,3.165111,3.945759,2.706152,6.051656,1.989935,1.992317
+src/CMakeFiles/NeoFOAM.dir/auxiliary/bound.cpp.o,NeoFOAM lib,12.901,12.812000000000001,788.50390625,1,12.859932,6.299063,2.990832,2.899577,3.602603,2.470377,6.471104,2.214688,2.217242
+src/CMakeFiles/NeoFOAM.dir/auxiliary/comparison.cpp.o,NeoFOAM lib,13.042,12.946,942.625,1,12.998975,8.052763,4.400689,3.312697,4.104618,2.983698,4.848176,1.691255,1.693341
+src/CMakeFiles/NeoFOAM.dir/auxiliary/convert.cpp.o,NeoFOAM lib,12.765,12.622,942.59765625,1,12.725028,7.849171,4.317208,3.213023,3.976759,2.866019,4.781616,1.672441,1.674709
+src/CMakeFiles/NeoFOAM.dir/auxiliary/foamDictionary.cpp.o,NeoFOAM lib,13.255,13.164000000000001,943.41015625,1,13.209027,8.284747,4.270322,3.653312,4.416761,3.1058,4.806556,1.683767,1.68599
+src/CMakeFiles/NeoFOAM.dir/auxiliary/setup.cpp.o,NeoFOAM lib,14.933,14.821,960.89453125,1,14.886732,8.312265,4.445195,3.450035,4.226522,3.039869,6.471965,2.210892,2.21344
+src/CMakeFiles/NeoFOAM.dir/auxiliary/writers.cpp.o,NeoFOAM lib,14.583,14.485,959.80078125,1,14.527137,8.006419,4.268225,3.341057,4.113786,2.909219,6.42367,2.341068,2.345418
+src/CMakeFiles/NeoFOAM.dir/compatibility/fvSchemes.cpp.o,NeoFOAM lib,12.801,12.706,787.26171875,1,12.756049,6.169609,3.018487,2.76817,3.472396,2.418887,6.509029,2.285433,2.287998
+src/CMakeFiles/NeoFOAM.dir/compatibility/fvSolution.cpp.o,NeoFOAM lib,15.391,15.289000000000001,892.2421875,1,15.344365,7.209759,3.68844,3.019461,3.78497,2.755172,8.043561,2.791955,2.794943
+src/CMakeFiles/NeoFOAM.dir/datastructures/databaseWrapper.cpp.o,NeoFOAM lib,11.606,11.522,811.89453125,1,11.567196,6.80106,3.230898,3.128628,3.830377,2.72654,4.677319,1.615907,1.617962
+src/CMakeFiles/NeoFOAM.dir/datastructures/meshAdapter.cpp.o,NeoFOAM lib,13.488,13.394,947.953125,1,13.441718,8.213581,4.467476,3.382039,4.151935,3.003766,5.122393,1.771293,1.773575
+src/CMakeFiles/NeoFOAM.dir/datastructures/pde.cpp.o,NeoFOAM lib,12.764,12.676,862.8359375,1,12.716548,7.314469,3.64099,3.320234,4.061252,2.870611,5.274852,1.831929,1.834883
+src/CMakeFiles/NeoFOAM.dir/functionObjects/forceCoeffs.cpp.o,NeoFOAM lib,12.502,12.418,901.0546875,1,12.459101,7.306527,3.84013,3.104775,3.845929,2.706629,5.060173,1.726779,1.728841
+src/CMakeFiles/NeoFOAM.dir/functionObjects/forces.cpp.o,NeoFOAM lib,13.346,13.246,911.0,1,13.29429,7.316945,3.770081,3.137285,3.860817,2.753058,5.884229,2.112605,2.116331
+src/CMakeFiles/NeoFOAM.dir/functionObjects/functionObjectIO.cpp.o,NeoFOAM lib,12.051,11.969,813.53125,1,12.005189,7.041351,3.327827,3.361171,4.060703,2.920763,4.842464,1.687106,1.689276
+src/CMakeFiles/NeoFOAM.dir/fvcc/operators/viscousStressOperator.cpp.o,NeoFOAM lib,12.336,12.258,807.87890625,1,12.291845,6.409452,3.032456,2.942654,3.699068,2.516026,5.798559,1.968,1.970509
+src/CMakeFiles/NeoFOAM.dir/solutionControl/pimpleControl.cpp.o,NeoFOAM lib,11.98,11.897,860.01171875,1,11.93549,6.990166,3.682911,2.971031,3.71542,2.699678,4.858574,1.69292,1.694993
+src/CMakeFiles/NeoFOAM.dir/turbulenceModels/kEpsilon.cpp.o,NeoFOAM lib,18.985,18.848,1070.359375,1,18.930894,9.080608,4.451753,3.914044,4.88474,3.315392,9.742064,3.304359,3.307916
+src/CMakeFiles/NeoFOAM.dir/turbulenceModels/kOmegaSST.cpp.o,NeoFOAM lib,18.611,18.493,1064.50390625,1,18.556278,8.958649,4.35718,3.961824,4.818651,3.336629,9.493829,3.286143,3.289542
+src/CMakeFiles/NeoFOAM.dir/turbulenceModels/kOmegaSSTKernels.cpp.o,NeoFOAM lib,12.391,12.302,886.421875,1,12.349133,7.141957,3.676642,3.037227,3.854382,2.876124,5.116656,1.749696,1.751919
+src/CMakeFiles/NeoFOAM.dir/turbulenceModels/laminar.cpp.o,NeoFOAM lib,13.097,12.999,874.25390625,1,13.043769,7.407358,3.708417,3.307129,4.0598,2.85811,5.4985,1.975443,1.978863
+src/CMakeFiles/NeoFOAM.dir/turbulenceModels/spalartAllmarasDDES.cpp.o,NeoFOAM lib,18.301,18.183,1070.015625,1,18.247391,8.799244,4.311701,3.803317,4.700682,3.227854,9.342307,3.181397,3.184836
+src/CMakeFiles/NeoFOAM.dir/turbulenceModels/turbulenceModel.cpp.o,NeoFOAM lib,12.509,12.42,874.921875,1,12.466503,7.377167,3.661537,3.349306,4.109929,2.9267,4.977539,1.719109,1.721378
+test/CMakeFiles/neofoam_test_advection.dir/advection.cpp.o,NeoFOAM tests,19.367,19.229000000000003,1099.46484375,1,19.294734,9.367803,4.59198,4.171777,5.049216,3.443398,9.813147,3.594016,3.600233
+test/CMakeFiles/neofoam_test_backwardDdtScheme.dir/backwardDdtScheme.cpp.o,NeoFOAM tests,17.785,17.667,1065.78515625,1,17.73141,9.456462,4.798614,4.148284,5.007122,3.456837,8.156879,2.847739,2.851175
+test/CMakeFiles/neofoam_test_bound.dir/bound.cpp.o,NeoFOAM tests,15.983,15.875,1039.3203125,1,15.932513,8.817175,4.600425,3.76793,4.609758,3.287725,7.007451,2.440861,2.443819
+test/CMakeFiles/neofoam_test_cavity.dir/test_cavity.cpp.o,NeoFOAM tests,21.0,20.834,1123.828125,1,20.943552,9.32398,4.490746,4.185633,5.034433,3.450895,11.5091,3.88004,3.883757
+test/CMakeFiles/neofoam_test_compatibility.dir/compatibility.cpp.o,NeoFOAM tests,16.754,16.639000000000003,1055.3515625,1,16.706548,8.906977,4.569092,3.779516,4.62379,3.284887,7.692692,2.742634,2.745766
+test/CMakeFiles/neofoam_test_continuityError.dir/continuityError.cpp.o,NeoFOAM tests,18.32,18.189999999999998,1060.86328125,1,18.268407,9.026683,4.544162,3.943621,4.80812,3.307094,9.131372,3.131603,3.134853
+test/CMakeFiles/neofoam_test_ddtFluxCorr.dir/ddtFluxCorr.cpp.o,NeoFOAM tests,22.084,21.92,1144.16015625,1,22.030106,9.888729,4.640166,4.582885,5.427171,3.71039,12.023233,4.276465,4.280905
+test/CMakeFiles/neofoam_test_drivaer.dir/test_drivaer.cpp.o,NeoFOAM tests,20.07,19.934,1099.7890625,1,20.01624,9.429449,4.567991,4.187731,5.063621,3.570516,10.476956,3.513677,3.517319
+test/CMakeFiles/neofoam_test_forceCoeffs.dir/forceCoeffs.cpp.o,NeoFOAM tests,19.473,19.314,1095.5234375,1,19.414438,10.149663,4.893046,4.64556,5.516076,3.840561,9.101644,3.202796,3.206388
+test/CMakeFiles/neofoam_test_geometricFields.dir/geometricFields.cpp.o,NeoFOAM tests,17.769,17.651,1086.80078125,1,17.716662,9.164957,4.566623,3.921013,4.938415,3.462264,8.445111,2.913915,2.91731
+test/CMakeFiles/neofoam_test_implicitOperators.dir/implicitOperators.cpp.o,NeoFOAM tests,21.123,20.971999999999998,1111.7109375,1,21.05714,10.350023,4.691618,4.894113,5.882441,3.882418,10.563245,3.939213,3.945348
+test/CMakeFiles/neofoam_test_juneCellBasedTypes.dir/juneCellBasedTypes.cpp.o,NeoFOAM tests,20.996,20.847,1118.47265625,1,20.940321,9.486232,4.558155,4.206505,5.074083,3.567928,11.280245,3.698714,3.702429
+test/CMakeFiles/neofoam_test_junePiso.dir/junePiso.cpp.o,NeoFOAM tests,23.819,23.657999999999998,1167.8984375,1,23.750199,10.055399,4.67271,4.665245,5.532071,3.706117,13.570893,4.42357,4.42798
+test/CMakeFiles/neofoam_test_juneStrategies.dir/juneStrategies.cpp.o,NeoFOAM tests,20.344,20.144000000000002,1122.6171875,1,20.284703,9.559834,4.661175,4.244276,5.118104,3.586367,10.604953,3.613764,3.617677
+test/CMakeFiles/neofoam_test_momentum.dir/momentum.cpp.o,NeoFOAM tests,23.001,22.841,1149.28125,1,22.93872,10.47904,4.771963,4.988497,5.887433,4.031705,12.325703,4.207651,4.21201
+test/CMakeFiles/neofoam_test_operators.dir/operators.cpp.o,NeoFOAM tests,20.345,20.194000000000003,1121.09375,1,20.296679,9.63442,4.578596,4.274287,5.301337,3.560721,10.544229,3.815492,3.81942
+test/CMakeFiles/neofoam_test_pimpleControl.dir/pimpleControl.cpp.o,NeoFOAM tests,20.979,20.831,1103.94921875,1,20.919389,10.198528,4.697526,4.842003,5.72323,3.885902,10.568521,3.613798,3.617443
+test/CMakeFiles/neofoam_test_pimpleParity.dir/pimpleParity.cpp.o,NeoFOAM tests,24.092,23.921,1174.328125,1,24.03355,10.065898,4.614904,4.712671,5.560804,3.750173,13.844318,4.640405,4.644775
+test/CMakeFiles/neofoam_test_pressureVelocityCoupling.dir/pressureVelocityCoupling.cpp.o,NeoFOAM tests,26.034,25.854,1186.625,1,25.972772,10.834609,4.569633,5.398816,6.279693,4.080911,14.993625,5.389802,5.394855
+test/CMakeFiles/neofoam_test_readDict.dir/readDict.cpp.o,NeoFOAM tests,16.249,16.142,1041.02734375,1,16.19761,8.925176,4.675344,3.796124,4.648571,3.337815,7.166882,2.469995,2.473053
+test/CMakeFiles/neofoam_test_residual.dir/residual.cpp.o,NeoFOAM tests,23.715,23.554,1171.0859375,1,23.654431,10.688138,4.800875,4.98711,5.988687,4.14051,12.834724,4.394293,4.398576
+test/CMakeFiles/neofoam_test_setConstraints.dir/setConstraints.cpp.o,NeoFOAM tests,19.983,19.832,1103.12109375,1,19.923858,9.338369,4.574256,4.157507,5.023461,3.497189,10.47719,3.627891,3.631566
+test/CMakeFiles/neofoam_test_setReference.dir/setReference.cpp.o,NeoFOAM tests,20.466,20.326,1111.87890625,1,20.396746,9.427705,4.550678,4.260802,5.123918,3.489175,10.853094,3.833533,3.839916
+test/CMakeFiles/neofoam_test_snGrad.dir/snGrad.cpp.o,NeoFOAM tests,18.568,18.424000000000003,1084.22265625,1,18.513441,9.608861,4.616661,4.248943,5.300635,3.626249,8.781803,3.077029,3.080418
+test/CMakeFiles/neofoam_test_stencils.dir/stencils.cpp.o,NeoFOAM tests,16.797,16.68,1041.2578125,1,16.748055,9.562068,4.712572,4.380513,5.233402,3.606326,7.049561,2.380959,2.383943
+test/CMakeFiles/neofoam_test_unstructuredMesh.dir/unstructuredMesh.cpp.o,NeoFOAM tests,16.187,16.07,1046.12109375,1,16.139115,8.843932,4.551959,3.834248,4.664948,3.322388,7.188743,2.464137,2.467014
+test/catch2/CMakeFiles/neofoam_catch_main.dir/test_main.cpp.o,NeoFOAM tests,15.453,15.337,1030.53515625,1,15.395453,8.594958,4.551408,3.630964,4.493278,3.275128,6.690665,2.276163,2.280487
+test/catch2/CMakeFiles/neofoam_catch_main_mpi.dir/mpiGlobals.cpp.o,NeoFOAM tests,0.024,0.02,68.0,1,0.015032,0.010431,0.0,5e-06,0.0,0.0,0.001113,0.000126,0.000134
+test/catch2/CMakeFiles/neofoam_catch_main_mpi.dir/mpiReporter.cpp.o,NeoFOAM tests,0.483,0.474,137.98046875,1,0.467107,0.385435,0.003342,0.027857,0.058515,0.084505,0.074397,0.022432,0.022454
+test/catch2/CMakeFiles/neofoam_catch_main_mpi.dir/mpiSerialization.cpp.o,NeoFOAM tests,0.374,0.368,134.0,1,0.362349,0.334181,0.297251,0.022675,0.053634,0.077921,0.022242,0.004247,0.004257
+test/catch2/CMakeFiles/neofoam_catch_main_mpi.dir/test_main_mpi.cpp.o,NeoFOAM tests,16.028,15.91,1034.609375,1,15.982551,8.669874,4.538216,3.681798,4.527348,3.263687,7.206062,2.497657,2.500201
+test/distributed/CMakeFiles/neofoam_test_distributedBound.dir/bound.cpp.o,NeoFOAM tests,16.319,16.207,1060.796875,1,16.270876,8.848691,4.589894,3.722995,4.646964,3.337484,7.318003,2.569107,2.571923
+test/distributed/CMakeFiles/neofoam_test_distributedMomentum.dir/momentum.cpp.o,NeoFOAM tests,22.417,22.253,1145.3046875,1,22.363356,9.748564,4.536852,4.51112,5.379502,3.593611,12.500862,4.361881,4.366187
+test/distributed/CMakeFiles/neofoam_test_distributedPressureVelocityCoupling.dir/pressureVelocityCoupling.cpp.o,NeoFOAM tests,26.78,26.576999999999998,1188.05859375,1,26.712057,10.85928,4.611695,5.424295,6.305861,3.969871,15.694188,5.841036,5.846136
+test/distributed/CMakeFiles/neofoam_test_distributedResidual.dir/residual.cpp.o,NeoFOAM tests,21.128,20.995,1128.3359375,1,21.070232,9.358167,4.550701,4.155889,5.026292,3.397816,11.597028,3.900891,3.904978
+test/distributed/CMakeFiles/neofoam_test_distributedSnGrad.dir/snGrad.cpp.o,NeoFOAM tests,17.53,17.421,1067.7890625,1,17.471461,9.470473,4.527186,4.301315,5.259749,3.536233,7.867038,2.705093,2.70822
+test/distributed/CMakeFiles/neofoam_test_distributedUnstructuredMesh.dir/unstructuredMesh.cpp.o,NeoFOAM tests,15.68,15.577,1041.93359375,1,15.636435,8.687366,4.572916,3.685766,4.523792,3.168485,6.843167,2.386811,2.389614
+test/turbulence/CMakeFiles/neofoam_test_epsilonWallFunction.dir/epsilonWallFunction.cpp.o,NeoFOAM tests,22.039,21.9,1171.05078125,1,21.976555,9.739141,4.501157,4.463219,5.367609,3.504523,12.120098,4.181814,4.185999
+test/turbulence/CMakeFiles/neofoam_test_kEpsilon.dir/kEpsilon.cpp.o,NeoFOAM tests,23.409,23.271,1177.5859375,1,23.344841,10.352174,4.869043,4.688543,5.667452,3.891833,12.820679,4.5054,4.509686
+test/turbulence/CMakeFiles/neofoam_test_kOmegaSST.dir/kOmegaSST.cpp.o,NeoFOAM tests,23.954,23.805,1188.54296875,1,23.887021,10.137292,4.59247,4.732222,5.64583,3.698591,13.622443,4.822821,4.827343
+test/turbulence/CMakeFiles/neofoam_test_kqRWallFunction.dir/kqRWallFunction.cpp.o,NeoFOAM tests,17.071,16.962,1059.6171875,1,17.011207,9.374276,4.516924,4.299964,5.204379,3.507488,7.500601,2.723953,2.728609
+test/turbulence/CMakeFiles/neofoam_test_omegaWallFunction.dir/omegaWallFunction.cpp.o,NeoFOAM tests,18.443,17.423000000000002,1074.52734375,1,18.390769,10.473843,5.883299,3.996045,4.940768,3.623789,7.800116,2.714203,2.71727
+test/turbulence/CMakeFiles/neofoam_test_spalartAllmarasDDES.dir/spalartAllmarasDDES.cpp.o,NeoFOAM tests,27.691,26.382,1233.19140625,1,27.615757,12.013911,5.941184,5.124629,6.061534,3.993493,15.469715,5.613898,5.619031

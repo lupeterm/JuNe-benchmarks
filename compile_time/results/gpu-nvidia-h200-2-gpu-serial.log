@@ -1,0 +1,388 @@
+[0/2] Re-checking globbed directories...
+[1/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/primitives/vec3.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[2/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/stencil/geometryScheme.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[3/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/primitives/tensor.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[4/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/primitives/symmTensor.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[5/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/time.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[6/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/vector/vector.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[7/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/vector/vectorFreeFunctions.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[8/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/database/database.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[9/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/database/collection.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[10/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/database/document.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[11/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/database/fieldCollection.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[12/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/database/oldTimeCollection.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+In file included from /storage/home/lupeterm/NeoN/src/core/database/oldTimeCollection.cpp:5:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for sm_90.
+In file included from /storage/home/lupeterm/NeoN/src/core/database/oldTimeCollection.cpp:5:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for host.
+[13/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/backendInfo.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[14/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/memory/umpire.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[15/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/memory/kokkos.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[16/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/dictionary.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[17/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/demangle.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[18/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/tokenList.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[19/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/logging.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[20/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/dsl/coeff.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[21/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/dsl/explicit.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+In file included from /storage/home/lupeterm/NeoN/src/dsl/explicit.cpp:5:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/dsl/explicit.hpp:9:
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:184:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  184 |         std::string juliaOP() { return concreteOp_.juliaOP(); }
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:46: note: in instantiation of template class 'NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>' requested here
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:29: note: while substituting deduced template arguments into function template '__test_aux' [with _To1 = NeoN::dsl::SpatialOperator<double>::OperatorConcept *]
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1444:2: note: in instantiation of default argument for '__test<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, NeoN::dsl::SpatialOperator<double>::OperatorConcept *>' required here
+ 1444 |         __test(int);
+      |         ^~~~~~~~~~~
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1451:24: note: while substituting deduced template arguments into function template '__test' [with _From1 = NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, _To1 = NeoN::dsl::SpatialOperator<double>::OperatorConcept *, $2 = (no value)]
+ 1451 |       typedef decltype(__test<_From, _To>(0)) type;
+      |                        ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1458:14: note: in instantiation of template class 'std::__is_convertible_helper<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, NeoN::dsl::SpatialOperator<double>::OperatorConcept *>' requested here
+ 1458 |     : public __is_convertible_helper<_From, _To>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:153:26: note: (skipping 2 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  153 |     : public conditional<_B1::value, _B2, _B1>::type
+      |                          ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:2209:36: note: in instantiation of template class 'std::__and_<std::__and_<std::is_convertible<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, NeoN::dsl::SpatialOperator<double>::OperatorConcept *>, std::__not_<std::is_array<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>>>, std::is_convertible<std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>, std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorConcept>>>' requested here
+ 2209 |     using _Require = __enable_if_t<__and_<_Cond...>::value>;
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:335:55: note: in instantiation of template type alias '_Require' requested here
+  335 |       template<typename _Up, typename _Ep, typename = _Require<
+      |                                                       ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:340:2: note: in instantiation of default argument for 'unique_ptr<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>, std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>>' required here
+  340 |         unique_ptr(unique_ptr<_Up, _Ep>&& __u) noexcept
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  341 |         : _M_t(__u.release(), std::forward<_Ep>(__u.get_deleter()))
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  342 |         { }
+      |         ~~~
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:73:37: note: while substituting deduced template arguments into function template 'unique_ptr' [with _Up = NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>, _Ep = std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>, $2 = (no value)]
+   73 |     SpatialOperator(T cls) : model_(std::make_unique<OperatorModel<T>>(std::move(cls)))
+      |                                     ^
+/storage/home/lupeterm/NeoN/src/dsl/explicit.cpp:13:12: note: in instantiation of function template specialization 'NeoN::dsl::SpatialOperator<double>::SpatialOperator<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>' requested here
+   13 |     return SpatialOperator<scalar>(fvcc::SurfaceIntegrate<scalar>(flux));
+      |            ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:150:29: note: overridden virtual function is here
+  150 |         virtual std::string juliaOP() = 0;
+      |                             ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:185:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  185 |         std::string juliaOP() const { return concreteOp_.juliaOP(); }
+      |                     ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:152:29: note: overridden virtual function is here
+  152 |         virtual std::string juliaOP() const = 0;
+      |                             ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:184:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  184 |         std::string juliaOP() { return concreteOp_.juliaOP(); }
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:46: note: in instantiation of template class 'NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>' requested here
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:29: note: while substituting deduced template arguments into function template '__test_aux' [with _To1 = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *]
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1444:2: note: in instantiation of default argument for '__test<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *>' required here
+ 1444 |         __test(int);
+      |         ^~~~~~~~~~~
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1451:24: note: while substituting deduced template arguments into function template '__test' [with _From1 = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, _To1 = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *, $2 = (no value)]
+ 1451 |       typedef decltype(__test<_From, _To>(0)) type;
+      |                        ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1458:14: note: in instantiation of template class 'std::__is_convertible_helper<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *>' requested here
+ 1458 |     : public __is_convertible_helper<_From, _To>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:153:26: note: (skipping 2 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  153 |     : public conditional<_B1::value, _B2, _B1>::type
+      |                          ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:2209:36: note: in instantiation of template class 'std::__and_<std::__and_<std::is_convertible<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *>, std::__not_<std::is_array<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>>>, std::is_convertible<std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>, std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept>>>' requested here
+ 2209 |     using _Require = __enable_if_t<__and_<_Cond...>::value>;
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:335:55: note: in instantiation of template type alias '_Require' requested here
+  335 |       template<typename _Up, typename _Ep, typename = _Require<
+      |                                                       ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:340:2: note: in instantiation of default argument for 'unique_ptr<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>, std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>>' required here
+  340 |         unique_ptr(unique_ptr<_Up, _Ep>&& __u) noexcept
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  341 |         : _M_t(__u.release(), std::forward<_Ep>(__u.get_deleter()))
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  342 |         { }
+      |         ~~~
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:73:37: note: while substituting deduced template arguments into function template 'unique_ptr' [with _Up = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>, _Ep = std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>, $2 = (no value)]
+   73 |     SpatialOperator(T cls) : model_(std::make_unique<OperatorModel<T>>(std::move(cls)))
+      |                                     ^
+/storage/home/lupeterm/NeoN/src/dsl/explicit.cpp:18:12: note: in instantiation of function template specialization 'NeoN::dsl::SpatialOperator<NeoN::Vec3>::SpatialOperator<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>' requested here
+   18 |     return SpatialOperator<NeoN::Vec3>(
+      |            ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:150:29: note: overridden virtual function is here
+  150 |         virtual std::string juliaOP() = 0;
+      |                             ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:185:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  185 |         std::string juliaOP() const { return concreteOp_.juliaOP(); }
+      |                     ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:152:29: note: overridden virtual function is here
+  152 |         virtual std::string juliaOP() const = 0;
+      |                             ^
+4 warnings generated when compiling for sm_90.
+In file included from /storage/home/lupeterm/NeoN/src/dsl/explicit.cpp:5:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/dsl/explicit.hpp:9:
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:184:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  184 |         std::string juliaOP() { return concreteOp_.juliaOP(); }
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:46: note: in instantiation of template class 'NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>' requested here
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:29: note: while substituting deduced template arguments into function template '__test_aux' [with _To1 = NeoN::dsl::SpatialOperator<double>::OperatorConcept *]
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1444:2: note: in instantiation of default argument for '__test<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, NeoN::dsl::SpatialOperator<double>::OperatorConcept *>' required here
+ 1444 |         __test(int);
+      |         ^~~~~~~~~~~
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1451:24: note: while substituting deduced template arguments into function template '__test' [with _From1 = NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, _To1 = NeoN::dsl::SpatialOperator<double>::OperatorConcept *, $2 = (no value)]
+ 1451 |       typedef decltype(__test<_From, _To>(0)) type;
+      |                        ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1458:14: note: in instantiation of template class 'std::__is_convertible_helper<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, NeoN::dsl::SpatialOperator<double>::OperatorConcept *>' requested here
+ 1458 |     : public __is_convertible_helper<_From, _To>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:153:26: note: (skipping 2 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  153 |     : public conditional<_B1::value, _B2, _B1>::type
+      |                          ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:2209:36: note: in instantiation of template class 'std::__and_<std::__and_<std::is_convertible<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>> *, NeoN::dsl::SpatialOperator<double>::OperatorConcept *>, std::__not_<std::is_array<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>>>, std::is_convertible<std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>, std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorConcept>>>' requested here
+ 2209 |     using _Require = __enable_if_t<__and_<_Cond...>::value>;
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:335:55: note: in instantiation of template type alias '_Require' requested here
+  335 |       template<typename _Up, typename _Ep, typename = _Require<
+      |                                                       ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:340:2: note: in instantiation of default argument for 'unique_ptr<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>, std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>>' required here
+  340 |         unique_ptr(unique_ptr<_Up, _Ep>&& __u) noexcept
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  341 |         : _M_t(__u.release(), std::forward<_Ep>(__u.get_deleter()))
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  342 |         { }
+      |         ~~~
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:73:37: note: while substituting deduced template arguments into function template 'unique_ptr' [with _Up = NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>, _Ep = std::default_delete<NeoN::dsl::SpatialOperator<double>::OperatorModel<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>>, $2 = (no value)]
+   73 |     SpatialOperator(T cls) : model_(std::make_unique<OperatorModel<T>>(std::move(cls)))
+      |                                     ^
+/storage/home/lupeterm/NeoN/src/dsl/explicit.cpp:13:12: note: in instantiation of function template specialization 'NeoN::dsl::SpatialOperator<double>::SpatialOperator<NeoN::finiteVolume::cellCentred::SurfaceIntegrate<double>>' requested here
+   13 |     return SpatialOperator<scalar>(fvcc::SurfaceIntegrate<scalar>(flux));
+      |            ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:150:29: note: overridden virtual function is here
+  150 |         virtual std::string juliaOP() = 0;
+      |                             ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:185:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  185 |         std::string juliaOP() const { return concreteOp_.juliaOP(); }
+      |                     ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:152:29: note: overridden virtual function is here
+  152 |         virtual std::string juliaOP() const = 0;
+      |                             ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:184:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  184 |         std::string juliaOP() { return concreteOp_.juliaOP(); }
+      |                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:46: note: in instantiation of template class 'NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>' requested here
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                                     ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1442:29: note: while substituting deduced template arguments into function template '__test_aux' [with _To1 = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *]
+ 1442 |                typename = decltype(__test_aux<_To1>(std::declval<_From1>()))>
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1444:2: note: in instantiation of default argument for '__test<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *>' required here
+ 1444 |         __test(int);
+      |         ^~~~~~~~~~~
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1451:24: note: while substituting deduced template arguments into function template '__test' [with _From1 = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, _To1 = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *, $2 = (no value)]
+ 1451 |       typedef decltype(__test<_From, _To>(0)) type;
+      |                        ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:1458:14: note: in instantiation of template class 'std::__is_convertible_helper<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *>' requested here
+ 1458 |     : public __is_convertible_helper<_From, _To>::type
+      |              ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:153:26: note: (skipping 2 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  153 |     : public conditional<_B1::value, _B2, _B1>::type
+      |                          ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/type_traits:2209:36: note: in instantiation of template class 'std::__and_<std::__and_<std::is_convertible<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>> *, NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept *>, std::__not_<std::is_array<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>>>, std::is_convertible<std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>, std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorConcept>>>' requested here
+ 2209 |     using _Require = __enable_if_t<__and_<_Cond...>::value>;
+      |                                    ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:335:55: note: in instantiation of template type alias '_Require' requested here
+  335 |       template<typename _Up, typename _Ep, typename = _Require<
+      |                                                       ^
+/usr/lib/gcc/x86_64-redhat-linux/11/../../../../include/c++/11/bits/unique_ptr.h:340:2: note: in instantiation of default argument for 'unique_ptr<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>, std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>>' required here
+  340 |         unique_ptr(unique_ptr<_Up, _Ep>&& __u) noexcept
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  341 |         : _M_t(__u.release(), std::forward<_Ep>(__u.get_deleter()))
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  342 |         { }
+      |         ~~~
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:73:37: note: while substituting deduced template arguments into function template 'unique_ptr' [with _Up = NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>, _Ep = std::default_delete<NeoN::dsl::SpatialOperator<NeoN::Vec3>::OperatorModel<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>>, $2 = (no value)]
+   73 |     SpatialOperator(T cls) : model_(std::make_unique<OperatorModel<T>>(std::move(cls)))
+      |                                     ^
+/storage/home/lupeterm/NeoN/src/dsl/explicit.cpp:18:12: note: in instantiation of function template specialization 'NeoN::dsl::SpatialOperator<NeoN::Vec3>::SpatialOperator<NeoN::finiteVolume::cellCentred::GradOperator<NeoN::Vec3>>' requested here
+   18 |     return SpatialOperator<NeoN::Vec3>(
+      |            ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:150:29: note: overridden virtual function is here
+  150 |         virtual std::string juliaOP() = 0;
+      |                             ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:185:21: warning: 'juliaOP' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  185 |         std::string juliaOP() const { return concreteOp_.juliaOP(); }
+      |                     ^
+/storage/home/lupeterm/NeoN/include/NeoN/dsl/spatialOperator.hpp:152:29: note: overridden virtual function is here
+  152 |         virtual std::string juliaOP() const = 0;
+      |                             ^
+4 warnings generated when compiling for host.
+[22/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/dsl/spatialOperator.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[23/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/dsl/temporalOperator.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[24/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/executor/CPUExecutor.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[25/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/executor/GPUExecutor.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[26/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/executor/serialExecutor.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[27/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/utilities.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[28/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/matrix.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[29/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/ginkgo/ginkgo.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[30/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/ginkgo/ginkgoL1Stop.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[31/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/faceToMatrixAddress.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[32/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/cooSparsityPattern.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[33/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/csrSparsityPattern.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[34/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/meshIterationStrategies.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[35/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/boundaryMesh.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[36/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/unstructuredMesh.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[37/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/uniformMeshDataGenerator.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[38/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/stencil/basicGeometryScheme.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[39/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/stencil/cellToFaceStencil.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[40/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/boundary.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[41/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/boundaryContext.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[42/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/surface/processor.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[43/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/limitedLinear.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[44/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/boundary/volume/processor.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[45/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/ddtOperator.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+In file included from /storage/home/lupeterm/NeoN/src/finiteVolume/cellCentred/operators/ddtOperator.cpp:6:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for sm_90.
+In file included from /storage/home/lupeterm/NeoN/src/finiteVolume/cellCentred/operators/ddtOperator.cpp:6:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for host.
+[46/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/fields/volumeField.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[47/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenGrad.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[48/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/cellLimitedGrad.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[49/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenDiv.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[50/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/boundedDiv.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[51/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenLaplacian.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[52/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenDivLaplacian.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[53/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/gaussGreenDdtDivLaplacian.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+In file included from /storage/home/lupeterm/NeoN/src/finiteVolume/cellCentred/operators/gaussGreenDdtDivLaplacian.cpp:7:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for sm_90.
+In file included from /storage/home/lupeterm/NeoN/src/finiteVolume/cellCentred/operators/gaussGreenDdtDivLaplacian.cpp:7:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for host.
+[54/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/sourceTerm.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[55/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/surfaceIntegrate.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[56/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/operators/reconstruct.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[57/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/linear.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[58/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/upwind.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[59/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/interpolation/linearUpwind.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[60/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/faceNormalGradient/corrected.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[61/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/faceNormalGradient/limitedCorrected.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[62/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/faceNormalGradient/uncorrected.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[63/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/finiteVolume/cellCentred/auxiliary/coNum.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[64/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/timeIntegration/timeIntegration.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+In file included from /storage/home/lupeterm/NeoN/src/timeIntegration/timeIntegration.cpp:5:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/timeIntegration/timeIntegration.hpp:11:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/dsl/expression.hpp:29:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/dsl/june.hpp:23:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for sm_90.
+In file included from /storage/home/lupeterm/NeoN/src/timeIntegration/timeIntegration.cpp:5:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/timeIntegration/timeIntegration.hpp:11:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/dsl/expression.hpp:29:
+In file included from /storage/home/lupeterm/NeoN/include/NeoN/dsl/june.hpp:23:
+/storage/home/lupeterm/NeoN/include/NeoN/core/database/oldTimeCollection.hpp:22:32: warning: unknown warning group '-Wdangling-reference', ignored [-Wunknown-warning-option]
+   22 | #pragma GCC diagnostic ignored "-Wdangling-reference"
+      |                                ^
+1 warning generated when compiling for host.
+[65/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/timeIntegration/rungeKutta.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[66/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/core/mpi/halfDuplexCommBuffer.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[67/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/communicator.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[68/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/mesh/unstructured/distributedUnstructuredMesh.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[69/70] Building CXX object NeoN/src/CMakeFiles/NeoN.dir/linearAlgebra/ginkgo/ginkgoDistributed.cpp.o
+clang++: warning: CUDA version 12.5 is only partially supported [-Wunknown-cuda-version]
+[70/70] Linking CXX shared library lib/libNeoN.so

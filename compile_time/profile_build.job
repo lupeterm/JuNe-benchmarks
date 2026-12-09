@@ -1,0 +1,57 @@
+#!/bin/bash
+#SBATCH --job-name=compile-profile
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:nvidia:1
+#SBATCH --exclusive
+#SBATCH --mem=400G  # the cluster default is 1920M per CPU; up to 32 CUDA compiles at a time
+#SBATCH --time=08:00:00
+#SBATCH --output=/storage/home/lupeterm/JuNe-benchmarks/compile_time/%x-%N-%j.out
+#
+# Step 2 of the compile-time study (SCOPE.md): where the build time of NeoN and NeoFOAM goes, as an
+# upper bound for what a NeoN without its own implicit assembly (JuNe assembling instead) could save.
+# For the CPU (OpenMP) and the CUDA build of NeoFOAM's xbuild.sh, both with clang 19:
+#   1. a clean full build at -j32 (as xbuild.sh builds), every compile through timeit.py (wall, CPU,
+#      peak memory per object) and with -ftime-trace (front end, back end, template instantiations);
+#   2. the objects of the NeoN library deleted and rebuilt one at a time (-j1), for per-object times
+#      without 31 other compiles competing for the node.
+# Build directories of their own (build/julia-<node>-<mode>-ftrace): the benchmark builds stay as they
+# are. analyze.py writes the csv files into results/<node>-<mode>-{full,serial}_*.csv.
+#   sbatch --nodelist=gpu-nvidia-h200-2 compile_time/profile_build.job
+MODES=${MODES:-"cpu gpu"}
+HERE=/storage/home/lupeterm/JuNe-benchmarks/compile_time
+T=$HERE/timeit.py
+
+cd /storage/home/lupeterm/NeoFOAM
+command -v module > /dev/null || source /etc/profile.d/modules.sh
+source /storage/home/lupeterm/openfoam-OpenFOAM-v2412/etc/bashrc
+node=$(hostname -s)
+mkdir -p "$HERE/results"
+lscpu | grep -E "Model name|Socket|Core|Thread" > "$HERE/results/$node-cpu.txt"
+git -C ../NeoN log --oneline -1 > "$HERE/results/$node-versions.txt"
+git log --oneline -1 >> "$HERE/results/$node-versions.txt"
+{ echo "uncommitted:"; git -C ../NeoN diff --stat | tail -1; git diff --stat | tail -1; } >> "$HERE/results/$node-versions.txt"
+
+for mode in $MODES; do
+    export NEON_DEVICE=$node-$mode-ftrace
+    build=build/julia-$NEON_DEVICE
+    [ -e "$build" ] && { echo "$build exists, not overwriting it"; exit 1; }
+    [ "$mode" = cpu ] && export CC=clang CXX=clang++  # xbuild.sh sets them for gpu only; -ftime-trace needs clang
+    echo "=== $mode: full build at -j32, $(date)"
+    start=$(date +%s)
+    ./xbuild.sh "$mode" -DCMAKE_CXX_FLAGS=-ftime-trace -DCMAKE_CUDA_FLAGS=-ftime-trace \
+        -DCMAKE_C_COMPILER_LAUNCHER="$T" -DCMAKE_CXX_COMPILER_LAUNCHER="$T" -DCMAKE_CUDA_COMPILER_LAUNCHER="$T" \
+        > "$HERE/results/$node-$mode-build.log" 2>&1 || { echo "build failed, see results/$node-$mode-build.log"; exit 1; }
+    echo "$mode full build: $(( $(date +%s) - start )) s wall"
+    python3 -I "$HERE/analyze.py" "$build" "$HERE/results/$node-$mode-full"
+
+    echo "=== $mode: NeoN library, one object at a time, $(date)"
+    find "$build/NeoN/src/CMakeFiles/NeoN.dir" \( -name "*.o" -o -name "*.o.time" -o -name "*.json" \) -delete
+    module purge; module load llvm/19.1.7 cmake openmpi  # what xbuild.sh loads, in its own shell
+    [ "$mode" = gpu ] && module load cuda/12.5.1
+    start=$(date +%s)
+    cmake --build "$build" --target NeoN --parallel 1 > "$HERE/results/$node-$mode-serial.log" 2>&1 \
+        || { echo "serial NeoN build failed, see results/$node-$mode-serial.log"; exit 1; }
+    echo "$mode serial NeoN build: $(( $(date +%s) - start )) s wall"
+    python3 -I "$HERE/analyze.py" "$build" "$HERE/results/$node-$mode-serial" NeoN/src
+done
+echo "done $(date)"

@@ -9,6 +9,9 @@ strategy kind (face-based, cell-based, batched face-based).
                   of absent operators), only the fused ones are used
     JuNe unfused  june_neon/cpu_june_unfused/unfused/..., the same job, 675666 (8 Dec 2026), with the
                   CPU kernels reading absent inputs through readOrZero; every check passed
+    JuNe cell-based, both    june_neon/cpu_june_unfused/cellfix/..., the same job, 691053 (17 Dec 2026),
+                  JuNe ef07ef3: the cell loops of the two runs above allocated arrays for every cell;
+                  their cell-based times are not used
     NeoN fused and unfused   june_neon/cavity_throughput_cpu.csv (14 Nov 2026, the same node)
 
 Both JuNe batched variants use Strategy::Batched (the KernelAbstractions kernel) on the CPU. Five
@@ -44,9 +47,10 @@ def strategy(impl: str, variant: str, kind: str) -> str:
     return "JuNe unfused batched KA" if kind == "batched" else f"JuNe unfused {kind}"
 
 
-def june(variant: str) -> pd.DataFrame:
+def june(run: str, variant: str, kinds) -> pd.DataFrame:
+    """the JuNe times of one variant and the given strategy kinds from the logs of one run"""
     rows = []
-    for log in sorted((HERE / "cpu_june_unfused" / variant).glob(f"h200-cpu-*/cavity_{N}.log")):
+    for log in sorted((HERE / "cpu_june_unfused" / run).glob(f"h200-cpu-*/cavity_{N}.log")):
         threads = int(log.parent.name.rsplit("-", 1)[1])
         text = log.read_text(errors="replace")
         nnz = int(re.search(r"^nnz: (\d+)", text, re.M).group(1))
@@ -54,7 +58,7 @@ def june(variant: str) -> pd.DataFrame:
         for s, r, us in TIME.findall(text):
             if int(r) > 0:  # run 0 compiles JuNe's kernels
                 runs.setdefault(s, []).append(int(us) / 1e3)
-        for kind in KINDS:
+        for kind in kinds:
             name = strategy("JuNe", variant, kind)
             if name in runs:
                 ms = statistics.median(runs[name])
@@ -78,7 +82,10 @@ def neon() -> pd.DataFrame:
 
 
 def table() -> pd.DataFrame:
-    data = pd.concat([june("fused"), june("unfused"), neon()], ignore_index=True)
+    rest = [kind for kind in KINDS if kind != "cell-based"]
+    data = pd.concat([june(variant, variant, rest) for variant in VARIANTS]
+                     + [june("cellfix", variant, ["cell-based"]) for variant in VARIANTS]
+                     + [neon()], ignore_index=True)
     serial = data.loc[data["threads"].eq(1)].set_index("strategy")["time_median_ms"]
     data["speedup"] = data["strategy"].map(serial) / data["time_median_ms"]
     return data.sort_values(["impl", "variant", "kind", "threads"], ignore_index=True)

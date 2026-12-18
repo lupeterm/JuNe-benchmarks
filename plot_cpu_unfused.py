@@ -9,9 +9,9 @@ strategy kind (face-based, cell-based, batched face-based).
                   of absent operators), only the fused ones are used
     JuNe unfused  june_neon/cpu_june_unfused/unfused/..., the same job, 675666 (8 Dec 2026), with the
                   CPU kernels reading absent inputs through readOrZero; every check passed
-    JuNe cell-based, both    june_neon/cpu_june_unfused/cellfix/..., the same job, 691053 (17 Dec 2026),
-                  JuNe ef07ef3: the cell loops of the two runs above allocated arrays for every cell;
-                  their cell-based times are not used
+    JuNe cell-based, both    june_neon/cpu_june_unfused/cellbased/..., job 691323 (18 Dec 2026, --exclusive,
+                  as all other runs here), JuNe ef07ef3: the cell loops of the two runs above allocated
+                  arrays for every cell; their cell-based times are not used
     NeoN fused and unfused   june_neon/cavity_throughput_cpu.csv (14 Nov 2026, the same node)
 
 Both JuNe batched variants use Strategy::Batched (the KernelAbstractions kernel) on the CPU. Five
@@ -84,7 +84,7 @@ def neon() -> pd.DataFrame:
 def table() -> pd.DataFrame:
     rest = [kind for kind in KINDS if kind != "cell-based"]
     data = pd.concat([june(variant, variant, rest) for variant in VARIANTS]
-                     + [june("cellfix", variant, ["cell-based"]) for variant in VARIANTS]
+                     + [june("cellbased", variant, ["cell-based"]) for variant in VARIANTS]
                      + [neon()], ignore_index=True)
     serial = data.loc[data["threads"].eq(1)].set_index("strategy")["time_median_ms"]
     data["speedup"] = data["strategy"].map(serial) / data["time_median_ms"]

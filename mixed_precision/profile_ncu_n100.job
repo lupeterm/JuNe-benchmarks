@@ -1,0 +1,49 @@
+#!/bin/bash
+#SBATCH --job-name=june-ncu-precision
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:nvidia:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=128G
+#SBATCH --time=03:00:00
+#SBATCH --output=/storage/home/lupeterm/NeoFOAM/benchmarks/june/precision/%x-%N-%j.out
+#
+# Nsight Compute profiles (full section set) of JuNe's face-based and cell-based GPU assembly in the four
+# whole-assembly precisions fp64, fp32, fp16 and bf16: the momentum equation ddt + div - laplacian on the
+# 100^3 cavity (1M cells), scalar matrix, as in the precision study (test_cavity.cpp with
+# CAVITY_PRECISION=1 -> JuNe.benchmark_precision, PRECISION_CONFIGS selects the configurations). ncu
+# profiles every kernel inside the NVTX ranges "precision <strategy> <configuration>": one reset and one
+# assembly per configuration, after the timed runs.
+#   sbatch --nodelist=gpu-nvidia-h200-3 profile_ncu_n100.job
+
+N=${N:-100}
+C=/storage/apps/opt/spack/opt/spack/linux-x86_64_v3/cuda-12.5.1-3qn57icowfxzh7tqp6i3ed2syfz5m4ex
+cd /storage/home/lupeterm/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+out="benchmarks/june/precision/ncu_full/h200"
+mkdir -p "$out"
+./xbuild.sh gpu
+bin="$PWD/build/julia-$(hostname -s)-gpu/bin/tests/cavity"
+nvidia-smi --query-gpu=name,memory.total,driver_version,clocks.max.sm,clocks.max.mem --format=csv | tee "$out/gpu.txt"
+$C/bin/ncu --version | tee -a "$out/gpu.txt"
+(cd ~/JuNe.jl && git log -1 --format="JuNe %h %s") | tee -a "$out/gpu.txt"
+grep RmProfilingAdminOnly /proc/driver/nvidia/params
+
+export JUNE_MODULE_INIT=/storage/home/lupeterm/JuNe.jl/init.jl JULIA_NUM_THREADS=1
+export CAVITY_PRECISION=1 CAVITY_DDT=1 CAVITY_MATRIX=scalar CAVITY_RUNS=5
+export CAVITY_ONLY="JuNe face-based,JuNe cell-based" PRECISION_CONFIGS=fp64,fp32,fp16,bf16
+ranges=()
+for s in face-based cell-based; do for p in fp64 fp32 fp16 bf16; do ranges+=(--nvtx-include "precision $s $p/"); done; done
+rep="$out/ncu_full_$N"
+echo "=== ncu --set full ${N}^3, $(date)"
+(cd /storage/home/lupeterm/nobackup/julia/view/base/mesh/$N/case && \
+    $C/bin/ncu --nvtx "${ranges[@]}" --set full -f -o "$OLDPWD/$rep" "$bin") \
+    > "$out/ncu_$N.log" 2>&1; echo "ncu exit $?"
+grep -E "All tests|FAILED|==PROF== (Report|Error)|==ERROR==|==WARNING==" "$out/ncu_$N.log" | sort | uniq -c | head -20
+# text exports of the report: every section and metric per kernel, and the raw metrics, with the NVTX range
+$C/bin/ncu --import "$rep.ncu-rep" --page details --print-nvtx-rename none --print-details all > "${rep}_details.txt" 2>&1 || true
+$C/bin/ncu --import "$rep.ncu-rep" --page details --csv > "${rep}_details.csv" 2>&1 || true
+$C/bin/ncu --import "$rep.ncu-rep" --page raw --csv > "${rep}_raw.csv" 2>&1 || true
+$C/bin/ncu --import "$rep.ncu-rep" --page raw --csv --print-nvtx-rename none --print-units base \
+    --metrics NVTX,gpu__time_duration.sum,dram__bytes_read.sum,dram__bytes_write.sum > "${rep}_kernels.csv" 2>&1 || true
+ls -la "$out"; wc -l "$out"/*.csv
+echo "done $(date)"

@@ -1,0 +1,6 @@
+name, memory.total [MiB], driver_version, clocks.max.sm [MHz], clocks.max.memory [MHz]
+NVIDIA H200 NVL, 143771 MiB, 620.70.10, 1785 MHz, 3201 MHz
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2024 NVIDIA Corporation
+Version 2024.2.1.0 (build 34372528) (public-release)
+JuNe ef07ef3 Fix the per-cell allocations of the CPU ddt and cell loops

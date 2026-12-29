@@ -1,0 +1,6 @@
+51c51,53
+< @inline relaxed_add!(a, i, val) = relaxed_add!(pointer(a, i), convert(eltype(a), val))
+---
+> # NON-ATOMIC BENCHMARK VARIANT: a plain read-modify-write, racy (concurrent updates of the same entry
+> # get lost), only to profile the assembly without any atomic cost
+> @inline relaxed_add!(a, i, val) = (@inbounds a[i] += convert(eltype(a), val); nothing)

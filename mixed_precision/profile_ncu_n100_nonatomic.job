@@ -1,0 +1,53 @@
+#!/bin/bash
+#SBATCH --job-name=june-ncu-nonatomic
+#SBATCH --nodes=1
+#SBATCH --gres=gpu:nvidia:1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=128G
+#SBATCH --time=04:00:00
+#SBATCH --output=/storage/home/lupeterm/NeoFOAM/benchmarks/june/precision/%x-%N-%j.out
+#
+# profile_ncu_n100.job for JuNe face-based without atomics: the same Nsight Compute profiles (full set,
+# 100^3 cavity, ddt + div - laplacian, scalar matrix, fp64, fp32, fp16 and bf16) of a copy of JuNe ef07ef3
+# whose relaxed_add! (src/types.jl, every atomic update of the GPU kernels: matrix and rhs) is a plain
+# read-modify-write. The result is racy and wrong; the check against the reference fails, as it should.
+# The copy is nobackup/june-atomics-v2/nonatomic-ef07ef3, loaded by the atomics build of the cavity
+# test (NEON_DEVICE <node>-atomics, nobackup/june-atomics-v2/init.jl picks JUNE_ATOMICS_VARIANT):
+# ~/JuNe.jl is not touched.
+#   sbatch --nodelist=gpu-nvidia-h200-3 profile_ncu_n100_nonatomic.job
+
+N=${N:-100}
+V=/storage/home/lupeterm/nobackup/june-atomics-v2
+C=/storage/apps/opt/spack/opt/spack/linux-x86_64_v3/cuda-12.5.1-3qn57icowfxzh7tqp6i3ed2syfz5m4ex
+cd /storage/home/lupeterm/NeoFOAM
+source "${WM_PROJECT_DIR:-/storage/home/lupeterm/openfoam-OpenFOAM-v2412}/etc/bashrc"
+out="benchmarks/june/precision/ncu_full_nonatomic/h200"
+mkdir -p "$out"
+NEON_DEVICE=$(hostname -s)-atomics ./xbuild.sh gpu -DJUNE_MODULE_INIT=$V/init.jl > "$out/build.log" 2>&1; rc=$?
+echo "build exit $rc"; [ $rc -eq 0 ] || { tail -20 "$out/build.log"; exit 1; }
+bin="$PWD/build/julia-$(hostname -s)-atomics/bin/tests/cavity"
+strings "$bin" | grep -q "$V/init.jl" && echo "binary loads $V/init.jl" || { echo "binary does not load $V/init.jl"; exit 1; }
+export JUNE_ATOMICS_VARIANT=nonatomic-ef07ef3
+nvidia-smi --query-gpu=name,memory.total,driver_version,clocks.max.sm,clocks.max.mem --format=csv | tee "$out/gpu.txt"
+$C/bin/ncu --version | tee -a "$out/gpu.txt"
+echo "JuNe ef07ef3 with non-atomic relaxed_add! ($V/$JUNE_ATOMICS_VARIANT)" | tee -a "$out/gpu.txt"
+diff <(cd ~/JuNe.jl && git show ef07ef3:src/types.jl) $V/$JUNE_ATOMICS_VARIANT/src/types.jl | tee "$out/types_diff.txt"
+
+export JULIA_NUM_THREADS=1
+export CAVITY_PRECISION=1 CAVITY_DDT=1 CAVITY_MATRIX=scalar CAVITY_RUNS=5
+export CAVITY_ONLY="JuNe face-based" PRECISION_CONFIGS=fp64,fp32,fp16,bf16
+ranges=()
+for p in fp64 fp32 fp16 bf16; do ranges+=(--nvtx-include "precision face-based $p/"); done
+rep="$out/ncu_full_nonatomic_$N"
+echo "=== ncu --set full ${N}^3, $(date)"
+(cd /storage/home/lupeterm/nobackup/julia/view/base/mesh/$N/case && \
+    $C/bin/ncu --nvtx "${ranges[@]}" --set full -f -o "$OLDPWD/$rep" "$bin") \
+    > "$out/ncu_$N.log" 2>&1; echo "ncu exit $? (the test fails: the assembly is racy)"
+grep -E "All tests|FAILED|test cases|==PROF== (Report|Error)|==ERROR==|==WARNING==" "$out/ncu_$N.log" | sort | uniq -c | head -20
+$C/bin/ncu --import "$rep.ncu-rep" --page details --print-nvtx-rename none --print-details all > "${rep}_details.txt" 2>&1 || true
+$C/bin/ncu --import "$rep.ncu-rep" --page details --csv > "${rep}_details.csv" 2>&1 || true
+$C/bin/ncu --import "$rep.ncu-rep" --page raw --csv > "${rep}_raw.csv" 2>&1 || true
+$C/bin/ncu --import "$rep.ncu-rep" --page raw --csv --print-nvtx-rename none --print-units base \
+    --metrics NVTX,gpu__time_duration.sum,dram__bytes_read.sum,dram__bytes_write.sum > "${rep}_kernels.csv" 2>&1 || true
+ls -la "$out"; wc -l "$out"/*.csv
+echo "done $(date)"

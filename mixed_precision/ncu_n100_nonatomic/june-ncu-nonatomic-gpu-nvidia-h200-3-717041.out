@@ -1,0 +1,38 @@
+build exit 0
+binary loads /storage/home/lupeterm/nobackup/june-atomics-v2/init.jl
+name, memory.total [MiB], driver_version, clocks.max.sm [MHz], clocks.max.memory [MHz]
+NVIDIA H200 NVL, 143771 MiB, 620.70.10, 1785 MHz, 3201 MHz
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2024 NVIDIA Corporation
+Version 2024.2.1.0 (build 34372528) (public-release)
+JuNe ef07ef3 with non-atomic relaxed_add! (/storage/home/lupeterm/nobackup/june-atomics-v2/nonatomic-ef07ef3)
+51c51,53
+< @inline relaxed_add!(a, i, val) = relaxed_add!(pointer(a, i), convert(eltype(a), val))
+---
+> # NON-ATOMIC BENCHMARK VARIANT: a plain read-modify-write, racy (concurrent updates of the same entry
+> # get lost), only to profile the assembly without any atomic cost
+> @inline relaxed_add!(a, i, val) = (@inbounds a[i] += convert(eltype(a), val); nothing)
+=== ncu --set full 100^3, Tue Dec 29 13:02:14 CET 2026
+ncu exit 1 (the test fails: the assembly is racy)
+      1 /storage/home/lupeterm/NeoFOAM/test/test_cavity.cpp:310: FAILED:
+      1 ==ERROR== The application returned an error code (1).
+      1 ==PROF== Report: /storage/home/lupeterm/NeoFOAM/benchmarks/june/precision/ncu_full_nonatomic/h200/ncu_full_nonatomic_100.ncu-rep
+      1 ==WARNING== Unable to access the following 6 metrics: ctc__rx_bytes_data_user.sum, ctc__rx_bytes_data_user.sum.pct_of_peak_sustained_elapsed, ctc__rx_bytes_data_user.sum.per_second, ctc__tx_bytes_data_user.sum, ctc__tx_bytes_data_user.sum.pct_of_peak_sustained_elapsed, ctc__tx_bytes_data_user.sum.per_second.
+      1 test cases: 1 | 1 failed
+total 2144
+drwxr-xr-x 2 lupeterm lupeterm      11 Dec 29 13:03 .
+drwxr-xr-x 3 lupeterm lupeterm       3 Dec 29 12:57 ..
+-rw-r--r-- 1 lupeterm lupeterm 2306531 Dec 29 13:02 build.log
+-rw-r--r-- 1 lupeterm lupeterm     400 Dec 29 13:02 gpu.txt
+-rw-r--r-- 1 lupeterm lupeterm    9731 Dec 29 13:03 ncu_100.log
+-rw-r--r-- 1 lupeterm lupeterm 7129284 Dec 29 13:03 ncu_full_nonatomic_100.ncu-rep
+-rw-r--r-- 1 lupeterm lupeterm 1439220 Dec 29 13:03 ncu_full_nonatomic_100_details.csv
+-rw-r--r-- 1 lupeterm lupeterm 2710114 Dec 29 13:03 ncu_full_nonatomic_100_details.txt
+-rw-r--r-- 1 lupeterm lupeterm   14380 Dec 29 13:03 ncu_full_nonatomic_100_kernels.csv
+-rw-r--r-- 1 lupeterm lupeterm  316028 Dec 29 13:03 ncu_full_nonatomic_100_raw.csv
+-rw-r--r-- 1 lupeterm lupeterm     363 Dec 29 13:02 types_diff.txt
+   1829 benchmarks/june/precision/ncu_full_nonatomic/h200/ncu_full_nonatomic_100_details.csv
+     22 benchmarks/june/precision/ncu_full_nonatomic/h200/ncu_full_nonatomic_100_kernels.csv
+     22 benchmarks/june/precision/ncu_full_nonatomic/h200/ncu_full_nonatomic_100_raw.csv
+   1873 total
+done Tue Dec 29 13:03:26 CET 2026
